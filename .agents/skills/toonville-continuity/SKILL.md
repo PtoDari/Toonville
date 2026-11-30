@@ -31,6 +31,8 @@ Dr. Heyes: RIGHT cybernetic hand and forearm, RIGHT bicep Rod of Asclepius; LEFT
 
 ## 3. Choose the lowest-risk operation
 
+**Mandatory surgical-edit gate:** For every amendment, correction, plate revision or composite, follow the [Toonville surgical edit skill](../toonville-surgical-edit/SKILL.md). Freeze the exact source, predeclare and hash the narrow authorized edit mask and protected areas, reuse approved assets, and require zero unauthorized changed pixels. Never use whole-frame generation for a localized change. The user's requested changes are the exclusive allowlist.
+
 1. Reuse an exact approved asset when it fits.
 2. For scale, positioning, masks, flat-grey cleanup, or localized lighting, use deterministic editing/compositing where appropriate; do not regenerate the whole scene.
 3. For new poses intended for locked-plate compositing, generate an isolated character on flat chroma green #00B140, using approved turnaround/pose references and the current README compositing block. If the character or prop contains green that would key out, obtain approval of an alternate key colour before generation. Character sheets, object sheets and standalone medium/action poses retain their own README background rules (normally #808080). Check for green edge spill and lost costume pixels when extracting the character. No scenery, physical background objects, ground shadow, reflection, captions or duplicate figure. For interactions, describe an imaginary contact plane and derive the exact contact position and camera perspective from the actual plate. Do not attach the background plate to a character-only generation.
