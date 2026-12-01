@@ -83,6 +83,8 @@ Production checklist: [WORKFLOW.md — Each shot's stills](WORKFLOW.md#6-each-sh
 
 ## Video spec
 
+**Mandatory animation readiness and motion continuity (2026-12-01):** Review the opening storyboard from its beginning, in story order, and verify all approved keyframes and their transitions before rendering. Follow the [Animation and Motion Continuity Skill](.agents/skills/toonville-animation-motion/SKILL.md) for shot-specific weighted, fluid body mechanics, contact, secondary motion, camera behaviour, and seamless 30-second installment handoffs. Maintain a continuous master timeline; match actual accepted outgoing motion to the next incoming state, without artificial resets or duplicate holds. The [Scene Cohesion Skill](.agents/skills/toonville-scene-cohesion/SKILL.md), continuity and surgical-edit gates remain mandatory. No approved art is changed by this rule. This addition does not alter the existing technical specifications or master style.
+
 Every Toonville video is 30 seconds long, **720p (1280×720)**, 16:9, at **60 frames per second (60 fps): 1,800 frames in all**, for smooth, crisp playback. The user raised it from 24 fps to 30 fps in other work on 2026-11-16, then to 60 fps in this project the same day, and set it to 720p, down from 1080p, the same day. It applies to all upcoming videos and final deliverables. Longer installments are assembled from several of these 30-second clips, as in [WORKFLOW.md](WORKFLOW.md).
 
 - **Everything made for a video follows it:** stills, keyframes, storyboards, background plates, and any turnaround or other sheet that appears in a video are 16:9 and finished at 1920×1080. Generate at the generator's 16:9 size, then scale every image to 1920×1080 the same way. They stay at 1920×1080 with the video at 720p: approved plates and keyframes are locked at that size, and a frame larger than the video scales down to it cleanly.
@@ -1805,6 +1807,8 @@ Emotion follows the same rules. In a sad beat, colours drain toward navy (night)
 - **Space:** backgrounds keep detail at the edges and leave a calm area where the character stands.
 
 ## Sound and music
+
+**Mandatory audio continuity (2026-12-01):** Follow the [Audio Continuity Skill](.agents/skills/toonville-audio-continuity/SKILL.md). Plan dialogue and sound cues before motion, generate animation silently, then build separate dialogue, ambience, foley, effects and music stems on a continuous episode timeline. Preserve character voices, environmental perspective and sound tails across 30-second boundaries. Verify joined playback, synchronization, accessible storytelling and rights before final approval. No new dialogue, soundtrack or render is authorized by this rule.
 
 Toonville's sound is part of its style, as much as the art. There's no audio prompt block yet. These are the rules every scene's sound follows.
 
