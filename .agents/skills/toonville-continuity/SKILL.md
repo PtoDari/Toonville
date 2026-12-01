@@ -9,6 +9,8 @@ Goal: eliminate avoidable retries without sacrificing canon. Do not trade accura
 
 ## 1. Establish the source of truth
 
+**Mandatory animation preparation:** Follow the [Animation and Motion Continuity Skill](../toonville-animation-motion/SKILL.md) during chronological storyboard review and all future authorized motion work, and the [Audio Continuity Skill](../toonville-audio-continuity/SKILL.md) for advance sound planning and joined audio. These gates supplement, not supersede, the stills, plate and approval rules.
+
 Read the current `README.md` (style, characters, objects, locations), `STORY.md` (beats and story state), and `WORKFLOW.md` (production order). Prefer the current repository over old attachments or chat summaries when available; record which versions were consulted. Only the user's explicit approval establishes new canon. If a new approval has not been synchronized, record it as pending synchronization; never silently rewrite existing canon. Written canon wins over reference-sheet errors. Keep frame-specific exceptions local to those exact assets.
 
 For each job, identify the beat, camera/plate ID, asset type, character IDs, outfit, height, equipment state, lighting, action, reference files and approved versions. Reuse existing approved assets wherever they meet the requirements. If a required fact or reference is missing, ask one focused question; do not invent it. Do not re-ask established facts. Current production is stills, not video, until the user changes that instruction.
