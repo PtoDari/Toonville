@@ -38,6 +38,8 @@ A visual FAIL is a failed frame even if every unauthorized background pixel is u
 
 ## 4. Future motion continuity
 
+Apply the [Animation and Motion Continuity Skill](../toonville-animation-motion/SKILL.md) to body mechanics, camera and cross-clip visual handoffs and the [Audio Continuity Skill](../toonville-audio-continuity/SKILL.md) to continuous environmental sound and cue timing. This does not authorize animation or additional visual effects.
+
 When video production is authorized, the same environment-driven illumination must follow the character's movement between real light pools, including entering shadow. No flickering exposure, travelling personal spotlight, drifting rim or self-lit clothing. Review start/end references and intermediate frames for lighting, contact and depth consistency, with the same canon and plate protections.
 
 ## 5. Regression example: CL09 K03
