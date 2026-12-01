@@ -124,6 +124,8 @@ These are the things a character carries, wears, uses or is known by, such as a 
 
 ## 7. Ready for animation
 
+- [ ] **Mandatory chronological re-review:** start at opening beat 1 and move forward shot by shot. Follow the [Animation and Motion Continuity Skill](.agents/skills/toonville-animation-motion/SKILL.md), verify actual source assets and adjacent shots, record motion/lighting/contact continuity and draft timed movement instructions. Existing approvals stay locked. Any necessary correction needs its own authorization.
+
 - [ ] Every shot in the shot list has all of its keyframes.
 - [ ] Every still has the same frame size: 16:9 at 1920×1080.
 - [ ] Every clip runs at 1280×720 and 60 fps (1,800 frames per 30-second clip), and the cut runs 30 seconds.
@@ -132,6 +134,9 @@ These are the things a character carries, wears, uses or is known by, such as a 
 - [ ] A final pass through every scene in order, with each character compared side by side against their sheets.
 
 ## 8. Video generation and sound
+
+- [ ] **Fluid movement and seamless handoffs:** apply the [Animation and Motion Continuity Skill](.agents/skills/toonville-animation-motion/SKILL.md) to every prompt, render and join. Record starting and ending physical states, timed action, weight transfer, follow-through, camera state, and actual accepted endpoint references. Build one continuous master timeline; match consecutive 30-second installments and inspect their joined playback before approval. Resolve technical specification conflicts before rendering. No interpolation can excuse bad source motion.
+- [ ] **Silent render, continuous sound:** apply the [Audio Continuity Skill](.agents/skills/toonville-audio-continuity/SKILL.md). Plan approved dialogue/timing before animation, disable generated audio, preserve separate post-production stems, and check synchronized cue timing, voice identity, ambience, music, rights and uninterrupted sound across boundaries. Obtain separate approval for picture, sound and final assembly.
 
 A storyboard is a continuity and timing map, not a substitute for the character, prop and location references. A multi-panel storyboard may communicate shot order and composition, but generate or supply separate clean references for the character, important props and approved location. Do not expect a video model to reproduce tiny panel details as exact frames.
 
