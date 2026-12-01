@@ -25,6 +25,8 @@ User directive (2026-11-30): All approved frames and plates do not need to be ch
 - Restore original pixels outside the predeclared authorization mask and inside protected submasks by exact compositing. Preserve the original resolution and format; no rescaling the base frame during a local edit. If a new camera or new asset is actually necessary, explain and obtain separate approval.
 
 ## 4. Mandatory verification before delivery
+
+- Apply the [Toonville scene cohesion skill](../toonville-scene-cohesion/SKILL.md) whenever characters or their lighting are involved. Evaluate source-matched illumination, physical integration and absence of independent glow. This gate never expands the user's authorized edit region or permits unsolicited corrections; if additional changes are needed, report them and request separate authorization.
 - Recompute source SHA-256; it must match the recorded original. Verify authorization/protection mask hashes are unchanged. Run ../toonville-continuity/scripts/audit_plate.py on the original source, candidate PNG and predeclared authorization mask (use --kind revision for a local edit). The effective allowed region excludes protected submasks. Check protected pixels independently if needed.
 - Require ZERO changed pixels outside the predeclared effective allowed region. A diff-derived mask, bounding rectangle covering the scene, missing mask, or unverified source is not a pass.
 - Inspect the complete frame and a before/after crop at actual resolution. Confirm every requested change is present and correct, and no other feature has drifted, including inside the authorized region. Check anatomical orientation, trajectory, depth/occlusion, damage timing, vehicle identity, camera and existing signage. No invented text.
