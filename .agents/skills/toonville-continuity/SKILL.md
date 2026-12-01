@@ -31,6 +31,8 @@ Dr. Heyes: RIGHT cybernetic hand and forearm, RIGHT bicep Rod of Asclepius; LEFT
 
 ## 3. Choose the lowest-risk operation
 
+**Mandatory scene-cohesion gate:** Follow the [Toonville scene cohesion skill](../toonville-scene-cohesion/SKILL.md) before prompting, while compositing and at final inspection. The approved environment determines every character's lighting and shading; no independent character glow. A pixel-perfect background does not excuse pasted-on lighting, false contact or mismatched exposure. Preserve all source approvals and separate authorization for any background changes.
+
 **Mandatory surgical-edit gate:** For every amendment, correction, plate revision or composite, follow the [Toonville surgical edit skill](../toonville-surgical-edit/SKILL.md). Freeze the exact source, predeclare and hash the narrow authorized edit mask and protected areas, reuse approved assets, and require zero unauthorized changed pixels. Never use whole-frame generation for a localized change. The user's requested changes are the exclusive allowlist.
 
 1. Reuse an exact approved asset when it fits.
