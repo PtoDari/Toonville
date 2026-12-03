@@ -8,6 +8,14 @@ Work through it top to bottom, because each stage needs the one before it. Tick 
 
 For every generation, edit, inpainting or retry, show the complete prompt in a copyable code block and obtain its own go-ahead. If the prompt changes, show it again for approval. Before sending, check the master style line, all character blocks and the full job block. After generation, report checks view by view, including correct anatomy (five fingers per hand), joints, left/right placement, lettering, object construction, canon style and colours. Reject failures; only the user's explicit final approval makes an asset canon. Save approved files and record known exceptions without changing the written canon.
 
+## Asset relevance gate — mandatory (2026-12-03)
+
+**Asset relevance rule (user confirmed 2026-12-03):** An approved asset's existence does not require its inclusion in every image, reference sheet or scene. Use only assets relevant to the outfit, action, environment and purpose of the image. Respect natural occlusion. Never force an asset into view, duplicate it or change its placement to demonstrate continuity. Canon governs accuracy, not mandatory visibility. Attach only relevant references; do not turn the asset library into a compulsory visible inventory. Do not repeat already approved detail panels unless needed for the sheet's purpose. All required character and job style blocks, anatomy and separate approval gates still apply.
+
+- [ ] Before prompting, identify the purpose, select only required assets and their state, and mark other assets absent or naturally concealed. Do not attach unrelated references.
+- [ ] Reuse approved material; generate only missing views or changes. Keep separate approvals for each generation/edit/retry. Assemble boards and labels in layout editing.
+- [ ] After generation, verify correct relevant details and natural occlusion; reject forced visibility, duplicated props, invented placements and unrelated changes. Existing detail references remain available without having to be reproduced.
+
 ## 1. Setup
 
 Do this once, and again whenever something changes.
@@ -24,7 +32,8 @@ Do this for every main character before they appear in any shot.
 
 - [ ] **Profile:** name, age, height, skin tone and accent colour, hair, face, tattoos and marks, outfits. Hex codes are sampled from reference images, not guessed. The profile goes in the character table and their README entry.
 - [ ] **Style blocks:** their character style block, a sheet note for anything that must stay on one side, and a short backup, all in the README.
-- [ ] **Turnaround sheets:** one for each outfit and hairstyle (turnaround sheet block), with front, three-quarter, side and back views. A character who carries a weapon gets one with it and one without.
+- [ ] **Turnaround sheets:** one for each outfit and hairstyle (turnaround sheet block), with front, three-quarter, both side profiles and back. Separate unarmed and equipped boards for weapon-carrying characters. Use the detailed design board standard, including only purpose-relevant details and reusing approved source panels.
+- [ ] **Ozzy equipped board:** **Dual-state Ozzy equipped sheets (2026-12-03):** Keep the separate unarmed board. Every weapon-equipped outfit board includes both states, not both on one figure: five neutral full-body views (front, three-quarter, both profiles, back) with PROP_001 fully retracted to 30 cm at anatomical left waist, both hands empty; five corresponding orientations with the staff extended to 150 cm in anatomical left hand, naturally held or in combat-ready/attack positions, right hand free for natural posing. No duplicate staff, no waist staff in extended poses, no mirroring, no invented holster, no bending. Natural occlusion is correct. Match scale and lighting; retain the approved staff construction. Include only necessary waist/grip details, reusing existing object and character sheets rather than repeating unrelated panels. For scenes, choose absent, retracted or extended according to the story moment.
 - [ ] **Headshot sheets:** one for each hairstyle (headshot sheet block).
 - [ ] **Expression close-ups:** their default expressions, turned so any one-sided feature faces the camera.
 - [ ] **Object sheets:** one for each object that belongs to them (step 3).
@@ -70,7 +79,7 @@ These are the things a character carries, wears, uses or is known by, such as a 
 - [ ] **Each scene:**
   - its location, and day or night
   - the characters, with their outfits and hairstyles
-  - the objects in play, and each weapon's state: for Ozzy's golden staff, retracted at his left hip, extended in his hand, or absent
+  - only the objects needed in this story moment, and each weapon's state: for Ozzy's golden staff, retracted at his left waist, extended in his left hand, or absent; never force visibility or duplicate an asset
   - its story moment (quiet, tension or climax) from the README's reactive environment table, and the character the scene reacts to, whose accent the location takes on
   - the location's reactive state for that moment, inside and outside where the scene uses both, from the location's README entry
 - [ ] **Shot list:** every shot numbered, with:
@@ -369,3 +378,12 @@ Follow the [Toonville surgical edit skill](.agents/skills/toonville-surgical-edi
 ## Mandatory scene-cohesion gate — 2026-12-01
 
 Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohesion/SKILL.md) for every character in every background, before prompting, during compositing and before presenting the finished frame. Inspect the actual camera plate and record its light sources, direction, colour, intensity, shadow and ambient fill at the character's position. Match the character's lighting, shading, exposure, depth and physical contact to that environment; no independent character glow, halo or spotlight. Only story-authorized emitting effects may glow. Use a separate working character layer for any needed grade and keep approved source artwork immutable. Reject pasted-on lighting or false contact even when the pixel audit passes. Shadows, reflections or spill outside the character mask still require separately authorized and approved plate revisions. Apply the same gate throughout any future authorized animation. Do not revise previous approvals without explicit instruction.
+
+
+## 2026-12-03 — Ozzy reference status and next production step
+
+- [x] Approved unarmed outfit boards and golden staff object sheet retained.
+- [x] Lepus presentation reference, locked eleven-star/thirteen-connection geometry and SKIN_010 white-star/gold-line variant approved.
+- [x] Corrected unarmed SKIN_010 emblem board approved (`Ozzy_SKIN_010_White_Star_Emblem_Corrected.png`); existing documented drawing exceptions do not become canon.
+- [ ] Dual-state SKIN_010 equipped board: prior extended-only, retracted-only and dual-state generated boards rejected. Simplify to relevant staff states and approved armour. First isolate the neutral retracted waist edit; preserve all other approved pixels and the emblem. Then produce only the missing extended poses with separate go-aheads and assemble the board. Include the minimum necessary detail, not the entire asset library. Verify the exact emblem by direct application of the locked variant, correct staff construction, one staff per pose, anatomy and placement. No new art until the full prompt is separately approved.
+- [ ] Remaining equipped outfit boards follow the same process after SKIN_010 approval.
