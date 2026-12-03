@@ -12,6 +12,8 @@ Toonville is a long-form series, told in installments. One installment may run 1
 
 **Asset relevance:** The existence of a canon object, symbol, outfit or ability does not mean it appears in every scene. The story moment determines what is present or naturally visible. Do not introduce props, displays, powers or plot events just to showcase the asset library. Visual specifications remain in [README.md](README.md); no new plot events are implied by reference sheets.
 
+**Visual storytelling (2026-12-03):** The user approved a 90s-cel-dominant hybrid visual direction, with restrained shonen influence for expressive action and power sequences. See README.md for exact prompt wording. Style changes do not establish new plot, powers or character history. Quiet moments remain grounded; scene assets and effects are selected by story need.
+
 ## Central conflict
 
 Greed and control.
@@ -780,3 +782,6 @@ This section records the tribe's established culture from the user's answers. It
 - Open questions are intentionally unresolved; do not treat suggestions or plausible explanations as canon.
 - When the user supplies further answers, add them to the appropriate section and keep unresolved details marked as open questions.
 - Only the user's explicit final approval makes a new cultural decision canon.
+
+
+**Production continuity note (2026-12-03):** The user approved the dual-state SKIN_010 reference board; it documents the already-established armour and stored/deployed staff states only. No new story events, capabilities or costume history are implied.
