@@ -32,13 +32,14 @@ Every prompt is built in this order:
 | Environments and props with no character | All-in-one block | Delete the Characters line. Keep only the Night or Day line. For a night plate set just after the rain, swap the Night line for the [Night line after the rain](#night-line-after-the-rain). For a plate that matches a close-up, over-the-shoulder, POV, standoff or screen shot, swap the Camera line for that shot's line from [Camera lines](#camera-lines). |
 | Edits and inpainting on existing art | Edit block | Fill the hex slots. For background-only edits, swap the Characters line as its notes say. Never on an approved plate or a finished keyframe, and never to add a character to a plate: see Plate lock, below. |
 
-Every one of those blocks opens with the **master style line**, so it appears in every prompt:
+Every one of those blocks opens with the **master style line** and approved **Visual direction** line, so both appear in every prompt:
 
 ```
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
 ```
 
-The user adopted the shonen anime style on 2026-11-23, in place of the earlier comic-book line, and added the 1990s screencap wording to this line the same day, as [The shonen anime style](#the-shonen-anime-style) records. Images made before then, including every approved sheet, plate and keyframe, were made with the earlier lines: they stay approved as they are, and a new result is checked against the line as it reads now.
+**Approved 90s-dominant hybrid style (2026-12-03):** Traditional 1990s cel anime and comic-book inking dominate the visual identity (approximately 80% visual emphasis); restrained shonen influence supports expressions, combat choreography, movement and power effects (approximately 20%, not a generator setting). Use the original master style line followed by the approved Visual direction line, then the applicable job block's remaining lines. Preserve every palette hex, environment, camera and lighting rule. Action effects belong only in appropriate action shots; neutral sheets remain clean, flat mid-grey, without forced effects. Previously approved art remains intact; historical style references are not current prompt instructions.
 
 No prompt rewords, shortens or drops style wording. A style change happens only when it's asked for, and it goes into this README first.
 
@@ -53,10 +54,12 @@ The character, night and day blocks further down are reference copies that spell
 
 ## The shonen anime style
 
+Historical record of the November 23 style, superseded for new prompts by the approved December 3 hybrid. Earlier approved artwork remains approved; use the current master and rendering blocks above for all new work.
+
 On 2026-11-22 the user asked for a style closer to Japanese anime, because the videos read more like a comic book. On 2026-11-23 they set its wording, "shonen anime action frame, bold two-tone cel shading, strong color contrast, dynamic angle, speed lines, sharp ink lines, intense energy", and tested it. They approved three images made in it as canon the same day, Ozzy's plasma charge and his low-angle medium shot and Wave's medium shot in his combat skin, each listed with that character's sheets, and then adopted it for every prompt from then on.
 
-- **What it replaced:** the master style line read `90s cel anime with comic-book inking, grit-shaded line intensity, fine film grain`, before the same palette. The user had added `grit-shaded line intensity` on 2026-11-16, from their Midjourney style reference `--sref 10`. The character lines read `bold black ink #030308, thick tapered contours, thin interiors, hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks`. That comic-book wording is gone from every block.
-- **Where the user's words go:** "shonen anime", "sharp ink lines", "bold two-tone cel shading" and "strong colour contrast" are in the master style line, which keeps the film grain, the palette and every hex code. Later the same day, the user added a 1990s screencap look to it, in their own words: "1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines". The user chose to keep the line as it is, with both "strong colour contrast" and "warm muted color blocks", and both film grain phrases. Every block's character line describes the same look: crisp near-black line art, heavier on the silhouette, with no hatching; a flat base colour and one hard-edged shadow tone, with a small highlight; catchlights in the eyes; and hair in defined clumps with a highlight band.
+- **What it replaced:** the master style line read `90s cel anime with comic-book inking, grit-shaded line intensity, fine film grain`, before the same palette. The user had added `grit-shaded line intensity` on 2026-11-16, from their Midjourney style reference `--sref 10`. The character lines read `bold black ink #030308, thick tapered contours, thin interiors, hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks`. That comic-book wording was removed on November 23; the December 3 hybrid restores dominant 90s cel and selective comic-book inking.
+- **Where the user's words go:** "shonen anime", "sharp ink lines", "bold two-tone cel shading" and "strong colour contrast" are in the master style line, which keeps the film grain, the palette and every hex code. Later the same day, the user added a 1990s screencap look to it, in their own words: "1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines". The user chose to keep the line as it is, with both "strong colour contrast" and "warm muted color blocks", and both film grain phrases. The November 23 character lines used crisp near-black outlines and no hatching. The current hybrid restores selective hatching, tapered contours and flat cel colour; use the current job blocks verbatim.
 - **Action words only in action shots:** "action frame", "dynamic angle", "speed lines" and "intense energy" go only in the two action blocks, because sheets need a straight camera and no effects. Both start with "Shonen anime action frame" and add intense energy and speed lines after the pose. The [action medium shot block](#action-medium-shot-block) takes the all-in-one block's default Camera line, for the dynamic angle, as in the approved plasma charge. The [full-body action pose block](#full-body-action-pose-block) keeps its straight camera, so the whole figure isn't distorted.
 - **Environments:** the Environment, Night and Day lines haven't changed. Environments keep thin tinted lines, never black, light hatching and slightly desaturated colour.
 - **Images made before then:** every sheet, plate and keyframe made before 2026-11-23 is in the earlier style, and stays approved as it is. The plate lock still applies, so locked plates aren't restyled, and new characters are composited onto them as before. Each sheet's entry lists its differences from the style as it read when the entry was written.
@@ -119,8 +122,9 @@ One block (245 words) that merges the character block, both environment blocks a
 The separate blocks further down hold the same rules in more detail.
 
 ```
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Characters: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Characters: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
@@ -185,8 +189,9 @@ It's the all-in-one block, word for word, with one line added, as the user appro
 - **`[SHOT LENGTH]`:** the shot's length in seconds, from the shot list. All the shots in a clip add up to 30 seconds.
 
 ```
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Characters: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Characters: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
@@ -210,8 +215,9 @@ It differs from the story blocks on purpose: a straight eye-level camera (wide-a
 
 ```
 Character turnaround sheet of [CHARACTER DESCRIPTION]. Front, three-quarter, side and back views, full body, same height and scale, aligned on one ground line, relaxed neutral standing pose. Row of three expression close-ups: [EXPRESSION 1], [EXPRESSION 2], [EXPRESSION 3]. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion.
 ```
@@ -224,8 +230,9 @@ It's the character sheet block with one change, asked for: the row of expression
 
 ```
 Character turnaround sheet of [CHARACTER DESCRIPTION]. Front, three-quarter, side and back views, full body, same height and scale, aligned on one ground line, relaxed neutral standing pose. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion.
 ```
@@ -238,8 +245,9 @@ It's the character sheet block with one change, asked for: head-and-shoulders vi
 
 ```
 Headshot turnaround sheet of [CHARACTER DESCRIPTION]. Front, three-quarter, side and back views of the head and shoulders, same size and scale, eyes aligned on one level, relaxed neutral expression. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion.
 ```
@@ -252,8 +260,9 @@ Its style lines are the sheet blocks' lines, word for word: one even light, an e
 
 ```
 Medium shot of [CHARACTER DESCRIPTION]. Single figure, framed from the waist up, [POSE AND EXPRESSION]. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion.
 ```
@@ -266,8 +275,9 @@ It's the medium shot block with three changes. The lighting line lets the power 
 
 ```
 Shonen anime action frame. Medium shot of [CHARACTER DESCRIPTION]. Single figure, framed from the waist up, [POSE AND EXPRESSION], intense energy, speed lines streaking out behind the figure. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left; [GLOW SOURCE] is the only glowing source, with bloom, and its colour becomes the character's rim light on the side facing it.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 ```
@@ -280,8 +290,9 @@ Its style lines are the sheet blocks' lines, word for word: the character ink, s
 
 ```
 Shonen anime action frame. Full-body action pose of [CHARACTER DESCRIPTION]. Single figure, shown head to feet, [POSE AND EXPRESSION], intense energy, speed lines streaking out behind the figure. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion; full figure kept inside the frame.
 ```
@@ -301,8 +312,9 @@ Its style and character lines are the sheet blocks' lines, word for word. It's m
 
 ```
 Character element for compositing: [CHARACTER DESCRIPTION]. Single figure, [POSE AND EXPRESSION], seen as the plate's camera sees them. Flat chroma green #00B140 background, no scenery, no ground shadow or reflection, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: [PLATE'S MAIN LIGHT AND COLOUR] from [DIRECTION], its colour becoming the character's rim light on the side facing it; bloom only on glowing sources.
 Camera: [PLATE'S CAMERA ANGLE AND LENS], matching the plate; full figure kept inside the frame.
 ```
@@ -320,7 +332,8 @@ Its style line is the master style line, word for word. Its Element line takes i
 
 ```
 Glowing element for compositing: [ELEMENT DESCRIPTION], [ITS DIRECTION AND SIZE IN THE FRAME], seen as the plate's camera sees it. Alone on a flat pure black #000000 background, which is removed in compositing; no sky, stars, clouds or scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
 Element: thin tinted lines, never black, light hatching; flat cel colour, one or two hard-edged shadow tones; it's a glowing source, with bloom fading into the black around it.
 Camera: [PLATE'S CAMERA ANGLE AND LENS], matching the plate.
 ```
@@ -333,8 +346,9 @@ Its style lines are the sheet blocks' lines, word for word: the character ink, s
 
 ```
 Object sheet of [OBJECT DESCRIPTION], belonging to [CHARACTER NAME]. Front, side, back and top views of the object alone, same scale, aligned on one ground line, plus one view of it held in [CHARACTER NAME]'s hand to show its size. Flat mid grey #808080 background, no scenery, no labels or captions.
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX].
 Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion.
 ```
@@ -352,12 +366,13 @@ For edits and inpainting on existing Toonville art: write the edit first (what t
 Under the plate lock, near the top of this README, it's never used on an approved plate or a finished keyframe: characters are made on their own and composited over the plate. A background-only edit of an approved plate is a plate revision, which needs the user's go-ahead before it's sent and their approval before it's used.
 
 ```
-Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
-Characters: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Characters: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin [SKIN HEX]; signature accent [ACCENT HEX]. Characters alone own pure black, top highlights, accent.
 Outside the edited area, keep the image exactly as it is: same layout, lighting, camera, line weight and colours.
 ```
 
-Sheets made before 2026-11-23 are in the earlier comic-book style, with hatched shadows and heavier, textured ink. Their colour casts have been corrected by hand (see [Restyled images](#restyled-images)), but line work and shading can't be changed that way, so an edit that carries this block can come out cleaner and flatter than the art around it. Sheets made in the shonen anime style avoid that.
+Sheets made before 2026-11-23 are in the earlier comic-book style, with hatched shadows and heavier, textured ink. Their colour casts have been corrected by hand (see [Restyled images](#restyled-images)), but line work and shading can't be changed that way, so an edit that carries this block can come out cleaner and flatter than the art around it. The December 3 hybrid now restores selective hatched shadows and dominant 90s cel rendering; preserve approved originals.
 
 ## Character block
 
@@ -985,7 +1000,7 @@ A third-party alien species the doctor paid to raid the royal convoy and cause a
 - **Reference:** the user's reference image, `Bounty_hunter.jpeg`, which isn't stored in this repo. It shows the battle-worn armour from the waist up. The user's written description above resolves the design details: full-body armour coverage, copper gloves, the plain guard on the RIGHT forearm, the X-shaped visor and the antenna on the helmet's LEFT side.
 - **Character style line:** 
 ```
-Character: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin #537D90; signature accent #6D4F46.
+Character: bold black ink #030308, thick tapered contours, thin crisp interiors, selective hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks, expressive eyes and defined hair clumps; skin #537D90; signature accent #6D4F46.
 ```
 - **Armour turnaround:** [`characters/bounty-hunter/bounty-hunter-armour.jpg`](characters/bounty-hunter/bounty-hunter-armour.jpg), made by the user and approved by the user as canon on 2026-11-15, at 1671×941, on grey. Its prompt wasn't recorded. It shows front, three-quarter, side and back views, full body, with no weapon in hand, and its three-quarter and side views face the viewer's left. It's the visual reference for their standard armoured design. Every one-sided detail sits on the correct side in every view: the antenna on the helmet's left side, the canister above the left shoulder and the armoured guard on the right forearm. It also shows these details, which the user added to their style block:
   - olive armoured knee guards
@@ -1843,4 +1858,13 @@ Use the [Toonville continuity skill](.agents/skills/toonville-continuity/SKILL.m
 
 - Approved unarmed detailed boards and PROP_001 object sheet remain references; the dedicated Lepus presentation sheet, locked master and corrected unarmed SKIN_010 board are approved as described above.
 - The extended-only `a_highly_detailed_comic_anime_style_character_ref.png`, retracted-only `a_detailed_crisp_comic_anime_style_character_refe.png`, and dual-state `a_highly_detailed_anime_style_character_reference.png` equipped drafts are rejected, not canon. The latest draft duplicates the staff, alters the armour and symbol, misplaces tattoos/chip and changes weapon construction.
-- Restart with the minimum relevant content: the approved armour and stored/deployed staff poses. Build separately from approved source artwork, protect the emblem and assemble the board afterward. Do not regenerate existing detail panels merely to fill space. Obtain a separate full-prompt go-ahead for each new generation, edit or retry.
+- Restart method retained for subsequent outfits: use only the approved outfit and needed weapon states, preserve locked elements and reuse existing details. The SKIN_010 board below is now approved.
+
+
+## 2026-12-03 — Approved hybrid style and equipped SKIN_010
+
+**Approved 90s-dominant hybrid style (2026-12-03):** Traditional 1990s cel anime and comic-book inking dominate the visual identity (approximately 80% visual emphasis); restrained shonen influence supports expressions, combat choreography, movement and power effects (approximately 20%, not a generator setting). Use the original master style line followed by the approved Visual direction line, then the applicable job block's remaining lines. Preserve every palette hex, environment, camera and lighting rule. Action effects belong only in appropriate action shots; neutral sheets remain clean, flat mid-grey, without forced effects. Previously approved art remains intact; historical style references are not current prompt instructions.
+
+**SKIN_010 dual-state equipped board — user-approved 2026-12-03:** Original `ozzy_s_golden_staff_reference_sheet.png`, archived as `Ozzy_SKIN_010_Dual_State_Approved.png`, 1536×1024 PNG, SHA-256 `273ff593429097ae758f651573c832954f3f26786ec6c84afe5152ec03e1a542`. User explicitly said Approved. It shows five neutral views and five extended poses plus waist, grip, prop, emblem and expression details. Approve this specific artwork with known drawing exceptions: retracted staff appears on the camera-facing side of the right profile and is not visible in back; turned extended grip and side need checking against anatomical LEFT; weapon proportions and encrusting are approximate; the enlarged symbol is an approximation of locked Lepus geometry; lettering and small facial details vary. Written anatomy, single-weapon state, exact staff dimensions/construction and locked white-star/gold-line emblem remain authoritative. Do not propagate these deviations. The original artwork is retained in conversation storage; binary upload to GitHub not yet verified. This approval does not change the unarmed sheet, weapon object sheet, emblem master or plot.
+
+Next: remaining weapon-equipped outfit boards, beginning with SKIN_001 masked main outfit, subject to a separately approved full prompt. Use the asset relevance gate; existing unarmed boards and prop references remain available.
