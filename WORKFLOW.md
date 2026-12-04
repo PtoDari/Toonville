@@ -698,5 +698,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] User clarified on 2026-12-04 that the secluded side alley near the Diamond District on the frozen side of Crystal Mountain has no houses built into this section of the mountain. This local rule does not remove the established mountainside luxury estates elsewhere. Surrounding building functions remain unspecified. The hidden entrance remains known only to staff and Ozzy. Exact exterior opening and passage geometry remain TBD.
 - [x] Forward artwork approval interpreted from user's affirmative response with clarification. Original and 1920×1080 resize-only derivative preserved; 57-entry archive verified, prior 54 unchanged.
-- [ ] Next: confirm whether the exterior concealed opening is in the exposed mountain rock face or adjoining architectural wall before preparing the reverse prompt. Full prompt and separate authorization required.
+- [x] Exterior concealed entrance confirmed within the natural mountain rock face, not the adjoining building.
+- [ ] Next: reverse alley establishing reference, closed concealed entrance, full prompt and separate authorization required.
 - [ ] Exterior exit design and connection geometry, hidden exit open state, Wave third-pod reference, matched transitions and final scale/elevation verification remain pending.
+
+## 2026-12-04 — Exterior rock-face placement confirmation
+
+- [x] The user confirmed on 2026-12-04 that the exterior entrance of the Lebensborn hidden exit is concealed within the natural mountain rock face in the secluded side alley near the Diamond District, on the frozen side of Crystal Mountain, rather than in an adjoining architectural wall. No houses are built into this local section of the cliff. Exact location within the rock face, exterior opening dimensions, camouflage construction, exterior activation method and intervening passage geometry remain TBD. The established interior seamless steel panel and its operation, existing access knowledge limited to staff and Ozzy, and the two established routes through the mountain remain unchanged.
+- [ ] Reverse reference must retain forward alley geography with mountain on viewer's left and architecture on viewer's right. No new hardware or exact opening location established.
