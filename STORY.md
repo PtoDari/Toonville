@@ -786,3 +786,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Production continuity note (2026-12-03):** The user approved the dual-state SKIN_010 reference board; it documents the already-established armour and stored/deployed staff states only. No new story events, capabilities or costume history are implied.
+
+
+**Mechanic room:** Located directly below the spire and above the control room. Forward and reverse visual references were approved on 2026-12-03. Its visual aesthetic is recorded in README.md; machinery functions, occupants, access and story use remain TBD. No new plot or technical mechanism is established by the aesthetic approvals.
