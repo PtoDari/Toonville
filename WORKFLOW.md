@@ -791,3 +791,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Cool blue steel (#4E7498) approved for recessed structural supports spaced every 10 metres.
 - [ ] Confirm remaining lighting, finish and connection geometry details; prepare full canonical prompt and obtain separate authorization before each passage reference generation.
 - [ ] Connecting passage references, Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
+
+
+## 2026-12-04 — Consolidated hidden exit design questionnaire approval
+
+- [x] All 28 questionnaire responses received, including brushed steel, rock and floor texture, steel borders, concealed drainage slots, conforming supports, constant dim bilateral vertical guide lights, no extra ceiling lights, subtle haze, damp surfaces, occasional non-emissive crystals, rightward curve, gradual rock-to-steel transition, existing interior panel proportions, rightward exterior panel travel, adjacent biometric recognition, cobalt seam glow, concealed technology/security, pedestrian and small-equipment use, no branches or rooms.
+- [ ] Deferred by explicit user choice: numerical gradient/elevation, support endpoint placement/count, exterior opening dimensions. Resolve during scale/elevation verification; do not guess dimensions.
+- [ ] Prepare full canonical prompts and obtain separate authorization for each connecting passage forward/reverse, rock-to-steel junction, biometric activation and illuminated seam reference. Existing plates remain locked. Matched exterior and interior door-state transitions require independent continuity checks and preservation of pixels outside edit masks.
+- [ ] Wave third-pod reference, previously outstanding matched concealed lift/other door transitions, layout/elevation sheet and final architectural scale verification, backups and repository synchronization remain pending.
+- [ ] Group remaining related design questions together as requested by user; do not treat proposed details as canon without approval.
