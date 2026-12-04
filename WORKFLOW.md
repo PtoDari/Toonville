@@ -567,3 +567,9 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Visual continuity inspection completed; image-specific exceptions documented in README.md. Exact reverse geometry and dimensional scale remain unverified.
 - [ ] Final architectural scale/continuity review as required by the location checklist; preserve written layout and both approved plates.
 - [ ] Next: review Crystal Tower remaining location/reference gaps before declaring the complete backdrop ready; no new generation without a full prompt and separate authorization.
+
+## 2026-12-04 — Opening location clarification
+
+- [x] User confirmed that the opening begins in the existing Lebensborn containment chamber (pod room) on the lowest floor. Opening beats 1 and 2 use the same room, not a separate orphanage establishing room.
+- [ ] Next: prepare additional canon-compliant containment chamber references, preserving the approved originals and written eight-pod layout, Wave's third pod on the right, lighting, dimensions, doors, gallery and lift placement. Show the full prompt and obtain separate authorization before any generation.
+- [ ] Remaining Lebensborn areas and connections are still TBD; no existing location is removed and no new room is established by this clarification.
