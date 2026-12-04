@@ -549,4 +549,13 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Reverse establishing view user-approved; both original camera references locked, forward original checksum reverified.
 - [x] Both 1920×1080 derivatives and six-entry combined corridor backup verified; earlier cumulative backup unavailable.
 - [ ] Remaining corridor scale, exact light and reactive-state specifications TBD; newly visible double doors are approved visually only, not as a new connection.
-- [ ] Next visual development: medical wing forward establishing view, using its existing approved layout and canonical camera position. Show full prompt and obtain separate authorization before generation.
+- [x] Medical wing forward establishing view: separately authorized and user-approved 2026-12-04; see record below.
+
+## 2026-12-04 — Medical wing forward approval
+
+- [x] Forward establishing view separately authorized, generated and user-approved; immutable original and 1920×1080 derivative saved and verified.
+- [x] Representative main surgical lamp colour sampled from approved source: `#FDF5E1`.
+- [x] Image-specific discrepancies recorded in README.md; written four-table/four-lamp/four-bench/four-monitor/four-cell layout and ceiling-light rule remain authoritative.
+- [x] Nine-entry combined corridor and medical wing backup verified; prior 71-entry archive unavailable.
+- [ ] Reverse establishing view, from near the lift-corridor door looking back toward the opposite supply cabinets; show full prompt and obtain separate authorization. Preserve written counts and sides relative to the reversed camera. No new entrances or equipment.
+- [ ] Final location continuity and scale review.
