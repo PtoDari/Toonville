@@ -826,3 +826,5 @@ This section records the tribe's established culture from the user's answers. It
 **Concealed ground-floor lift — closed-panel reference:** Exact artwork user-approved 2026-12-04. Existing staff-only right-wall lift concealment, key-card access and basement connections remain unchanged. No new access hardware, exact panel bay or story event established.
 
 **Concealed ground-floor lift — open-state reference:** User approved the prominent foreground right-wall panel bay and exact open-state image on 2026-12-04. Both individual references are locked, with matched-state architectural differences documented in README.md. Existing access rules and destinations remain unchanged; no new mechanism or plot established.
+
+**Containment chamber entrance doors — closed-state reference:** User-approved 2026-12-04. Exact artwork locked. Written sliding-door dimensions, front-wall placement, observation gallery and hidden corridor connection unchanged. Visual exceptions recorded in README.md; no new story events or mechanisms.
