@@ -762,3 +762,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Gentle downward slope toward Lebensborn approved; no stairs. Numerical gradient and elevation difference remain TBD, subject to scale verification.
 - [ ] Establish floor material and remaining connection geometry; prepare full canonical prompt and obtain separate authorization before generating connecting passage references.
 - [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
+
+
+## 2026-12-04 — Hidden exit connecting passage flooring and drainage
+
+- [x] Hybrid flooring: smoothed natural rock, engineered borders and integrated drainage approved.
+- [x] Twin continuous edge drains approved.
+- [ ] Remaining connection geometry and support details; prepare full canonical prompt and obtain separate authorization before generating passage references.
+- [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
