@@ -888,3 +888,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — rock-to-steel transition reference (2026-12-04):** The user explicitly approved the separate artwork depicting the gradual transition from the natural mountain passage to the passage-facing side of the closed concealed steel panel leading into Lebensborn. Existing dimensions, materials, lighting and access rules remain authoritative. No new story event, lighting system or connection geometry established; see README.md for visual exceptions. Previously approved plates remain immutable.
+
+
+**Diamond District hidden exit — biometric activation visual reference (2026-12-04):** User approved the final close-up showing Ozzy's left palm contacting the rock with localized cobalt blue recognition glow. This is a mechanism demonstration, not a new story event or a permanent requirement to use the left hand. Existing exterior activation sequence and access rules remain authoritative. Character tattoo and implant canon unchanged; see README.md for asset-specific exceptions.
