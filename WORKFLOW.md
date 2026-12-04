@@ -733,3 +733,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Gradually descending connecting passage without stairs approved.
 - [ ] Confirm horizontal alignment, dimensions and connection geometry; prepare and approve connecting passage reference artwork using the full canonical prompt and separate generation authorization.
 - [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain outstanding.
+
+
+## 2026-12-04 — Hidden exit connecting passage alignment
+
+- [x] Gradually curving and descending connecting passage without stairs approved.
+- [ ] Establish passage dimensions and exact connection geometry; prepare full canonical prompt and obtain separate authorization before generating passage references.
+- [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
