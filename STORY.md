@@ -817,4 +817,6 @@ This section records the tribe's established culture from the user's answers. It
 
 **Lebensborn main lift interior:** Exact open-threshold artwork user-approved 2026-12-04. Existing lift dimensions, destinations and access rules unchanged. No new operating hardware or story events established; see README.md for visual details and exceptions.
 
-**Medical wing connecting corridor — forward reference:** User-approved 2026-12-04. Exact artwork locked; existing connection from the main lift to the wing's right end wall remains unchanged. Visual details and limitations recorded in README.md. No new access mechanisms, rooms or story events. Reverse view pending.
+**Medical wing connecting corridor — forward reference:** User-approved 2026-12-04. Exact artwork locked; existing connection from the main lift to the wing's right end wall remains unchanged. Visual details and limitations recorded in README.md. No new access mechanisms, rooms or story events. Reverse view subsequently approved.
+
+**Medical wing connecting corridor — reverse reference:** User-approved 2026-12-04. Both camera references locked; existing connection and story remain unchanged. Exact geometry unverified; see README.md. No new mechanisms or rooms.
