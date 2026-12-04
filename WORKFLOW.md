@@ -587,11 +587,21 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Reverse establishing reference separately authorized, generated and user-approved; exact original locked, 1920×1080 resize-only derivative saved, combined 18-entry backup verified; all 15 prior entries unchanged.
 - [x] Gallery and front entrance visually established in reverse view; image-specific exceptions documented in README.md. Written lighting, geometry and equipment rules remain authoritative.
 - [x] Observation gallery viewpoint separately authorized and user-approved 2026-12-04; see record below. Elevation verification remains outstanding.
-- [ ] Dedicated correct lift and entrance-door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending. No existing artwork to be altered.
+- [x] Dedicated correct lift placement reference user-approved; see correction record below.
+- [ ] Entrance-door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending. No existing artwork to be altered.
 
 ## 2026-12-04 — Medical observation gallery approval
 
 - [x] Gallery viewpoint separately authorized, generated and user-approved; exact original locked, 1920×1080 resize-only derivative saved, combined 21-entry backup verified; all 18 prior entries unchanged.
 - [x] Eight pods and eight ceiling lights visually verified; glass railing visible. Perspective/elevation, incorrectly positioned lift-like door, simplified controller dock and scale exceptions documented in README.md. Written layout remains authoritative.
-- [ ] Next: dedicated containment chamber main lift entrance reference on the right side wall near the rear corner, opposite the controller panel. Show complete prompt and obtain separate authorization. No new controls, entrances or mechanisms.
+- [x] Dedicated lift placement artwork and correction user-approved 2026-12-04; see record below.
 - [ ] Lift interior, medical wing connecting corridor, concealed ground-floor stop, containment entrance doors, hidden exit corridor, correct third-pod Wave reference, scale/elevation verification and final backdrop review remain pending.
+
+## 2026-12-04 — Main lift entrance correction approval
+
+- [x] Initial oblique image approved but failed placement QC; preserved unchanged.
+- [x] Corrected image approved; right-side-wall placement and sealed back wall visually pass. Preferred lift-placement reference established. Five right-side recessed fixtures and unverified measured scale/controller opposition remain documented exceptions; written eight-light rule authoritative.
+- [x] Both versions archived; 27-entry combined archive verified, prior 24 entries unchanged.
+- [ ] Next: main lift interior, 2.5 m wide × 3 m deep × 3 m ceiling, cool blue steel #4E7498, white ceiling panels #EFEEF0. Show full prompt and obtain separate authorization.
+- [ ] Medical wing connecting corridor, concealed ground-floor lift stop, containment entrance doors, hidden exit corridor, Wave third-pod reference and scale/elevation review still outstanding.
+- Process exception: the correction was generated before showing a revised full prompt; result subsequently approved. Future generation/edit requests require full prompt and separate go-ahead.
