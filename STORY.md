@@ -852,3 +852,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — connecting passage elevation (2026-12-04):** The user approved a gradual descent without stairs from the concealed exterior rock entrance toward Lebensborn's existing hidden interior steel panel. Exact length, gradient and horizontal alignment remain TBD. This does not establish a third route through Crystal Mountain or change existing access rules.
+
+
+**Lebensborn hidden exit — connecting passage alignment (2026-12-04):** The user approved a gradually curving and descending passage without stairs connecting the concealed mountain entrance to Lebensborn's hidden interior steel panel. The curve conceals the opposite entrance from view. Exact dimensions and geometry remain TBD; no change to access rules or established routes through the mountain.
