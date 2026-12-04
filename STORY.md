@@ -832,3 +832,5 @@ This section records the tribe's established culture from the user's answers. It
 **Containment chamber entrance — open-state reference:** User-approved 2026-12-04. Both exact artworks locked. The open reference shows the existing dim corridor connection, but fails matched-state and clean-background continuity; exceptions documented in README.md. Visible silhouettes do not establish new characters, identities or events. Written architecture, Wave's pod and access remain unchanged.
 
 **Lebensborn hidden exit corridor — forward reference:** User-approved 2026-12-04. Exact artwork locked. Existing concealed exit, access knowledge, unmarked activation and silent sliding operation unchanged. No new destination, connection or plot established; visual exceptions recorded in README.md.
+
+**Lebensborn hidden exit corridor — reverse reference:** User-approved 2026-12-04. Both exact artworks locked, existing containment chamber connection and hidden exit rules unchanged. Visual deviations recorded in README.md. No new destination, hardware or plot established.
