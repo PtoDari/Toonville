@@ -858,3 +858,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — connecting passage width (2026-12-04):** The user approved a width of 2.5 metres (approximately 8.2 ft) for the gradually curving and descending stairless connecting passage. Existing access rules and established routes remain unchanged; remaining dimensions and exact geometry are TBD.
+
+
+**Lebensborn hidden exit — connecting passage ceiling height (2026-12-04):** The user approved a ceiling height of 5 metres (approximately 16.4 ft) for the previously approved 2.5-metre-wide, gradually curving and descending stairless connecting passage. Existing access rules and established routes remain unchanged; length and exact connection geometry remain TBD.
