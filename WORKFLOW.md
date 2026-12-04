@@ -645,4 +645,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Foreground right-wall panel bay expressly authorized; open-state artwork separately authorized and user-approved.
 - [x] Original and resize-only production derivative saved; 42-entry archive verified, prior 39 entries byte-identical; closed original hash reverified.
 - [ ] Matched closed-to-open transition QC failed (ceiling fixtures, end wall, framing and opening proportions); separate matched open-state plate needed before animation. Preserve both approved originals.
-- [ ] Next location development: containment chamber entrance doors, then hidden exit corridor, Wave third-pod reference and final scale/elevation review. Full prompt and separate authorization required for every generation.
+- [x] Containment entrance closed-state reference approved; see record below.
+- [ ] Open-state entrance, hidden exit corridor, Wave third-pod reference and final scale/elevation review remain pending.
+
+## 2026-12-04 — Containment entrance closed-state approval
+
+- [x] Closed-state image separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 45-entry backup verified.
+- [x] Visual deviations recorded; written corridor lighting, gallery geometry and door specifications remain authoritative.
+- [ ] Next: matching open-state entrance reference, preserving closed original and camera framing; separate full prompt authorization required.
+- [ ] Hidden exit corridor, Wave third-pod reference, concealed lift matched transition and final scale/elevation review remain outstanding.
