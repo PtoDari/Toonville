@@ -15,3 +15,47 @@ Sent by the user and approved by the user as canon on 2026-11-23, at 1448x1086. 
 
 pod-room-panel-night-16x9.jpg
 The panel view cropped to 1448x814 from 110 px down, then scaled to 1920x1080 in this project, with no other change.
+
+2026-12-04 — Additional forward establishing reference, separately authorized and user-approved. Actual generator: ChatGPT image generation, 1672×941 RGB PNG. Internal effective prompt, seed and settings unavailable. 1920×1080 derivative is a Lanczos resize only. The following is the authorized user-facing prompt, not a verified internal generator transcript. See README.md for exceptions and hashes.
+Prompt:
+Forward establishing wide shot of the Lebensborn containment chamber, the cryogenic pod room in the hidden basement of the Crystal Tower in Daiya.
+
+Use the existing approved Lebensborn pod room artwork as the architectural reference, preserving its established pod design, control consoles, steel architecture and central floor grates. Where the earlier artwork differs from the current written specifications, follow the written specifications.
+
+Position the camera low near the front entrance, looking straight along the central walkway toward the sealed back wall. The front entrance doors and elevated medical observation gallery are behind the camera.
+
+A monumental rectangular underground containment chamber, exactly 20 m wide and 30 m deep, with a ceiling 9 m high. Clearly convey the full architectural height and spacious proportions.
+
+The walls consist of cool blue steel panels #4E7498. The sealed back wall is #2A5177, with a central vent grille and one upright light on either side.
+
+Exactly eight cryogenic containment pods line the side walls, four evenly arranged along the left wall and four along the right wall. Preserve the established tall rounded pod windows and integrated lower control consoles.
+
+Every pod contains fluid illuminated in pale powder blue #A8CEE0. Above each pod is one violet light strip #8D58CF. Below each pod is its control console, with a blue screen #204590 set into lavender panels #646CA0.
+
+This is the clean environmental reference for future character compositing. All eight pods remain closed. Do not render visible occupants or establish a story event in which the pods are empty. Reserve the third pod on the right, counted from the front doorway, for Wave's separately composited character reference.
+
+The ceiling is covered with established vented steel ducts. Exactly eight small round pale-yellow ceiling lights #FFFFDB are recessed flush into the ceiling, one directly above each pod. Four ceiling lights on the left and four on the right. No additional ceiling lights, rectangular light panels or suspended ring lights.
+
+The pale powder-blue pod illumination is brighter than the pale-yellow ceiling lights. Keep their colours clearly distinct. Violet light strips provide restrained secondary illumination.
+
+The glossy pale blue floor #7190BB softly reflects the pod illumination, pale-yellow ceiling lights and violet strips #9484DA. A continuous row of navy floor grates #081D36 runs down the centre of the chamber, leaving a spacious unobstructed walkway.
+
+On the left wall near the last pod is the existing containment control panel and bypass-controller docking station, matching the approved corrected docking reference. The surrounding wall is #486AA6, the panel frame is light steel #949FC9, and its faces are dark navy #0A1E3B. One upright white light strip #FEFEFE stands on either side of the panel. Preserve the approved controls, cradle and controller design without adding new functions or lettering.
+
+Across from the control panel, near the back corner of the right wall, is the closed main lift sliding door, 2.44 m tall and 1.52 m wide, matching the cool blue steel wall panels #4E7498. Use this door as an architectural scale reference.
+
+The centred front entrance consists of the established automatic sliding glass doors, 3.05 m tall and 1.83 m wide, with lightly tinted reinforced glass #EAD6B3 and metal frames #8E8E8E. These doors remain behind the camera.
+
+The medical observation gallery runs across the full 20 m width of the front wall, extending 3 m into the chamber, with its underside 4 m above the chamber floor and a glass-panel railing in a steel frame. The gallery remains behind the forward camera's field of view.
+
+Clinical, industrial and mysterious atmosphere. Quiet environmental state. Underground interior at night, no windows, no rain inside.
+
+No gold architectural trim, decorative crystals, additional entrances, additional pods, new machinery, characters, lettering, signs, labels or action effects.
+
+Single cinematic 16:9 establishing composition, low wide-angle camera, showing both rows of four pods, the central floor grates, the full ceiling height and sealed back wall.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
