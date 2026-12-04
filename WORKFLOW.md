@@ -675,11 +675,16 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Reverse establishing reference separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 54-entry archive verified; prior 51 entries byte-identical.
 - [x] Six ceiling lights and two closed glass panels visually verified; light colour, insufficient reversed gradient, apparent handles, line weight and unverified geometry recorded.
-- [x] Hidden exit destination confirmed: outside to an unseen part of Crystal Mountain.
+- [x] Hidden exit destination confirmed: outside to an unseen part of the frozen side of Crystal Mountain.
 - [ ] Hidden exit open-state reference pending exterior design and passage geometry approval.
 - [ ] Wave third-pod reference, matched entrance and concealed lift transitions, final scale/elevation review remain outstanding. Full prompt and separate authorization required for each generation.
 
 ## 2026-12-04 — Hidden exit destination
 
-- [x] The user confirmed on 2026-12-04 that this hidden exit from Lebensborn leads outside to an unseen part of Crystal Mountain. The exact mountain side, terrain, exterior appearance, intervening passage geometry and relationship to the two established routes through the mountain remain TBD. This is an exit to the mountain exterior, not confirmation of a third route through the mountain. Existing concealed-panel operation and knowledge limited to staff and Ozzy remain unchanged.
+- [x] The user confirmed on 2026-12-04 that this hidden exit from Lebensborn leads outside to an unseen part of Crystal Mountain. The user further confirmed on 2026-12-04 that the exit is on the frozen side of Crystal Mountain, not the lush far side. Exact terrain, exterior appearance, intervening passage geometry and relationship to the two established routes through the mountain remain TBD. This is an exit to the mountain exterior, not confirmation of a third route through the mountain. Existing concealed-panel operation and knowledge limited to staff and Ozzy remain unchanged.
 - [ ] Next: define the exterior terrain and visible transition before preparing a full generation prompt. No new artwork authorized.
+
+## 2026-12-04 — Frozen-side exit confirmation
+
+- [x] Hidden mountain exit is on the frozen side, as explicitly confirmed by the user.
+- [ ] Establish exterior landscape reference; exact opening and route geometry remain TBD. Full prompt and separate authorization required.
