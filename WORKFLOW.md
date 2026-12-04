@@ -541,5 +541,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Forward establishing view user-approved as visual canon; immutable original and 1920×1080 derivative saved and verified, as documented in README.md.
 - [x] Incremental 3-entry backup verified; prior 71-entry cumulative archive unavailable, so no cumulative archive claimed.
-- [ ] Reverse establishing view: show the complete canonical prompt and obtain separate generation authorization, then inspect and obtain final approval. Maintain the same fixtures, wall panels, palette and reflective floor. Do not establish additional access points, lift hardware or exact dimensions.
+- [x] Reverse establishing view: separately authorized and approved 2026-12-04. Maintain the same fixtures, wall panels, palette and reflective floor. Do not establish additional access points, lift hardware or exact dimensions.
 - [ ] Complete corridor location scale, main-light and reactive-state details where still TBD, with user approval. Keep hidden key-card lift canon unchanged.
+
+## 2026-12-04 — Staff-only back corridor reverse approval
+
+- [x] Reverse establishing view user-approved; both original camera references locked, forward original checksum reverified.
+- [x] Both 1920×1080 derivatives and six-entry combined corridor backup verified; earlier cumulative backup unavailable.
+- [ ] Remaining corridor scale, exact light and reactive-state specifications TBD; newly visible double doors are approved visually only, not as a new connection.
+- [ ] Next visual development: medical wing forward establishing view, using its existing approved layout and canonical camera position. Show full prompt and obtain separate authorization before generation.
