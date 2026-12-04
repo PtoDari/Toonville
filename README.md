@@ -2178,3 +2178,8 @@ The user approved a gradually descending connecting passage without stairs, from
 ### Lebensborn hidden exit — connecting passage alignment (2026-12-04)
 
 The user approved a gradually curving and descending connecting passage without stairs. Its horizontal alignment follows the mountain contours and prevents direct visibility between the concealed exterior rock entrance and interior steel panel. Existing hybrid rock and engineered support construction and recessed cobalt-blue (#2F91DB) guide lights remain authoritative. Exact curve direction, radius, length, gradient, dimensions and connection geometry remain TBD. No approved artwork altered.
+
+
+### Lebensborn hidden exit — connecting passage width (2026-12-04)
+
+The user approved a connecting passage width of 2.5 metres (approximately 8.2 ft), allowing two people to walk comfortably alongside each other. The gradually curving, descending, stairless hybrid passage and recessed cobalt-blue (#2F91DB) guide lights remain unchanged. Height, length, gradient, curve direction and exact connection geometry remain TBD. No approved artwork altered.
