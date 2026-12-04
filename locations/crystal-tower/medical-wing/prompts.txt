@@ -82,3 +82,36 @@ Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostal
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+2026-12-04 — Medical wing connecting corridor reverse establishing reference, separately authorized and user-approved. ChatGPT image generation, 1672×941 original, 1920×1080 Lanczos production derivative. Internal effective prompt and seed unavailable. Authorized user-facing prompt follows.
+
+Prompt:
+Reverse-angle establishing wide shot of the existing short steel corridor connecting the medical wing to the main restricted lift in the hidden basement of the Crystal Tower in Daiya.
+
+Use the newly approved forward corridor artwork as the primary architectural reference, together with the approved main lift entrance and interior references.
+
+Position the camera at the medical wing entrance threshold, facing back along the same corridor toward the main restricted lift.
+
+Preserve the established cool blue steel wall and ceiling panels #4E7498, glossy pale blue tiled flooring #7190BB, horizontal metallic wall trim and exactly three rectangular white ceiling light panels #EFEEF0.
+
+Maintain consistent wall-panel spacing, corridor proportions, floor tiling, ceiling fixture placement and reflective surfaces from the reversed camera direction.
+
+At the far end of the corridor is the closed main lift sliding door, measuring 2.44 m tall and 1.52 m wide, constructed from the established cool blue steel #4E7498.
+
+The medical wing entrance door remains behind the camera.
+
+Maintain an unobstructed central passage for future character placement. Preserve the established clinical industrial architecture and physically correct perspective.
+
+No additional entrances, branching passages, exposed machinery, access controls or invented mechanisms.
+
+Clean environmental reference for future character compositing. Quiet environmental state. Underground interior at night, no windows, no rain inside.
+
+No gold architectural trim, decorative crystals, characters, lettering, signs, labels or action effects.
+
+Single cinematic 16:9 reverse-angle establishing composition, low wide-angle camera.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
