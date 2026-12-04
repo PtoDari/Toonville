@@ -692,4 +692,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 ## 2026-12-04 — Hidden exit exterior clarification
 
 - [x] User clarified on 2026-12-04 that the Lebensborn hidden exit emerges on the frozen side of Crystal Mountain close to the Diamond District, in a side alley that is not travelled through much. It is secluded within the mountainside urban setting, not a remote frozen wilderness. The supplied Mountainside.png is the visual reference for the surrounding established Diamond District mountainside architecture. The alley itself is not necessarily inaccessible to the public; the concealed entrance and its operation remain known only to staff and Ozzy. Exact alley geometry, exterior opening design and intervening passage geometry remain TBD. The two established routes through the mountain remain unchanged.
-- [ ] Earlier remote wilderness draft not approved; prepare revised side-alley prompt. Preserve all previously approved art.
+- [x] Revised side-alley forward reference generated; see approval and clarification below. Earlier remote wilderness draft not approved.
+
+## 2026-12-04 — Hidden exit alley forward approval and clarification
+
+- [x] User clarified on 2026-12-04 that the secluded side alley near the Diamond District on the frozen side of Crystal Mountain has no houses built into this section of the mountain. This local rule does not remove the established mountainside luxury estates elsewhere. Surrounding building functions remain unspecified. The hidden entrance remains known only to staff and Ozzy. Exact exterior opening and passage geometry remain TBD.
+- [x] Forward artwork approval interpreted from user's affirmative response with clarification. Original and 1920×1080 resize-only derivative preserved; 57-entry archive verified, prior 54 unchanged.
+- [ ] Next: confirm whether the exterior concealed opening is in the exposed mountain rock face or adjoining architectural wall before preparing the reverse prompt. Full prompt and separate authorization required.
+- [ ] Exterior exit design and connection geometry, hidden exit open state, Wave third-pod reference, matched transitions and final scale/elevation verification remain pending.
