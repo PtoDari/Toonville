@@ -557,5 +557,13 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Representative main surgical lamp colour sampled from approved source: `#FDF5E1`.
 - [x] Image-specific discrepancies recorded in README.md; written four-table/four-lamp/four-bench/four-monitor/four-cell layout and ceiling-light rule remain authoritative.
 - [x] Nine-entry combined corridor and medical wing backup verified; prior 71-entry archive unavailable.
-- [ ] Reverse establishing view, from near the lift-corridor door looking back toward the opposite supply cabinets; show full prompt and obtain separate authorization. Preserve written counts and sides relative to the reversed camera. No new entrances or equipment.
+- [x] Reverse establishing view, separately authorized and user-approved 2026-12-04; see record below.
 - [ ] Final location continuity and scale review.
+
+## 2026-12-04 — Medical wing reverse approval
+
+- [x] Reverse establishing view separately authorized, generated and user-approved; both originals locked and forward checksum reverified.
+- [x] 1920×1080 derivative and 12-entry combined corridor/medical-wing backup verified.
+- [x] Visual continuity inspection completed; image-specific exceptions documented in README.md. Exact reverse geometry and dimensional scale remain unverified.
+- [ ] Final architectural scale/continuity review as required by the location checklist; preserve written layout and both approved plates.
+- [ ] Next: review Crystal Tower remaining location/reference gaps before declaring the complete backdrop ready; no new generation without a full prompt and separate authorization.
