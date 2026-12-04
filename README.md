@@ -2173,3 +2173,8 @@ The user explicitly approved the open-state forward artwork on 2026-12-04 as a s
 ### Lebensborn hidden exit — connecting passage elevation (2026-12-04)
 
 The user approved a gradually descending connecting passage without stairs, from the concealed exterior rock entrance toward the existing concealed interior steel panel in Lebensborn. The established hybrid natural rock and engineered supports with recessed cobalt-blue (#2F91DB) guide lights remain unchanged. Exact length, gradient, horizontal alignment, dimensions and connection geometry remain TBD. No approved artwork is altered.
+
+
+### Lebensborn hidden exit — connecting passage alignment (2026-12-04)
+
+The user approved a gradually curving and descending connecting passage without stairs. Its horizontal alignment follows the mountain contours and prevents direct visibility between the concealed exterior rock entrance and interior steel panel. Existing hybrid rock and engineered support construction and recessed cobalt-blue (#2F91DB) guide lights remain authoritative. Exact curve direction, radius, length, gradient, dimensions and connection geometry remain TBD. No approved artwork altered.
