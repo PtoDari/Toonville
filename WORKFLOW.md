@@ -747,3 +747,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Connecting passage width of 2.5 metres approved.
 - [ ] Establish ceiling height, remaining dimensions and connection geometry before preparing the full canonical generation prompt and obtaining separate authorization.
 - [ ] Connecting passage references, Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
+
+
+## 2026-12-04 — Hidden exit connecting passage ceiling height
+
+- [x] Connecting passage ceiling height of 5 metres approved; width remains 2.5 metres.
+- [ ] Establish passage length, gradient and exact connection geometry before preparing the full canonical generation prompt and obtaining separate authorization.
+- [ ] Connecting passage references, Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
