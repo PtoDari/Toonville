@@ -2143,3 +2143,7 @@ The user's “Yes” in response to the approval request is interpreted as appro
 - Production `Toonville_Diamond_District_Hidden_Exit_Alley_Forward_1920x1080.png`, Lanczos resize only, SHA-256 `5f88f1c69533931cb89c01895bd80ed8d1f48d218e4fa99c11c9b9143d546998`.
 - Verified archive `Toonville_Diamond_District_Hidden_Exit_Alley_Forward_CANON_Backup.zip` (57 entries, 104027318 bytes, SHA-256 `a0cb0dbec296996dbcd3e01c1933d7d634af0f6fe5e7b37afa59897087dc1e0e`); prior 54 entries byte-identical, three new entries checked. Earlier 71-entry archive remains separate. No image binaries uploaded.
 - Authorized prompt used Mountainside.png as architectural reference and the full environmental Night block; internal generator prompt and seed unavailable.
+
+### Lebensborn hidden exit — exterior rock-face placement
+
+The user confirmed on 2026-12-04 that the exterior entrance of the Lebensborn hidden exit is concealed within the natural mountain rock face in the secluded side alley near the Diamond District, on the frozen side of Crystal Mountain, rather than in an adjoining architectural wall. No houses are built into this local section of the cliff. Exact location within the rock face, exterior opening dimensions, camouflage construction, exterior activation method and intervening passage geometry remain TBD. The established interior seamless steel panel and its operation, existing access knowledge limited to staff and Ozzy, and the two established routes through the mountain remain unchanged. No existing approved artwork modified.
