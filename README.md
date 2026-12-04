@@ -2183,3 +2183,8 @@ The user approved a gradually curving and descending connecting passage without 
 ### Lebensborn hidden exit — connecting passage width (2026-12-04)
 
 The user approved a connecting passage width of 2.5 metres (approximately 8.2 ft), allowing two people to walk comfortably alongside each other. The gradually curving, descending, stairless hybrid passage and recessed cobalt-blue (#2F91DB) guide lights remain unchanged. Height, length, gradient, curve direction and exact connection geometry remain TBD. No approved artwork altered.
+
+
+### Lebensborn hidden exit — connecting passage ceiling height (2026-12-04)
+
+The user approved a connecting passage ceiling height of 5 metres (approximately 16.4 ft). Together with its previously approved 2.5-metre width, this establishes a tall, narrow, cavernous cross-section. The gradually curving, descending, stairless hybrid passage, natural rock walls and ceiling, discreet engineered supports and recessed cobalt-blue (#2F91DB) guide lights remain unchanged. Length, gradient, curve direction, precise ceiling profile and connection geometry remain TBD. No approved artwork altered.
