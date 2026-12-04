@@ -870,3 +870,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — recessed structural supports (2026-12-04):** The user approved supports embedded into the natural mountain rock, minimizing visible engineered surfaces in the connecting passage. Existing recessed cobalt-blue (#2F91DB) guide lights, passage dimensions, flooring, drainage and access rules remain unchanged.
+
+
+**Lebensborn hidden exit — recessed support spacing (2026-12-04):** The user approved recessed structural supports spaced every 10 metres along the connecting passage. Existing dimensions, construction, lighting, drainage and access rules remain unchanged.
