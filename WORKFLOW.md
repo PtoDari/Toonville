@@ -632,10 +632,17 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] The user confirmed on 2026-12-04 that the concealed ground-floor lift is behind a plain panel on the right side wall of the staff-only back corridor, viewed from the approved forward camera direction toward the decorative crystal end wall (left side in the reverse view). Exact panel bay, dimensions, construction and key-card hardware appearance remain TBD. Staff key-card access, no button or indicator light on the public side, and existing lift connections remain unchanged.
 - [x] Closed-panel architectural reference approved; no existing images modified.
-- [ ] Open-state reference pending separate authorization and approval.
+- [x] Open-state reference separately authorized and user-approved; matched-state continuity still outstanding.
 
 ## 2026-12-04 — Concealed lift closed-panel approval
 
 - [x] Closed-panel reference separately authorized, generated and user-approved. Immutable original, 1920×1080 resize-only derivative and 39-entry backup verified; previous 36 entries unchanged.
-- [ ] Open-state reference: proposed prominent foreground right-wall panel, same camera direction, matching approved clinical lift interior; confirm bay and full prompt through separate user authorization. Do not invent operating hardware or alter locked original.
+- [x] Foreground panel bay and open-state reference approved; see open-state record below. Matched transition remains pending.
 - [ ] Containment entrance doors, hidden exit corridor, Wave third-pod reference and final scale/elevation review remain pending.
+
+## 2026-12-04 — Concealed lift open-state approval
+
+- [x] Foreground right-wall panel bay expressly authorized; open-state artwork separately authorized and user-approved.
+- [x] Original and resize-only production derivative saved; 42-entry archive verified, prior 39 entries byte-identical; closed original hash reverified.
+- [ ] Matched closed-to-open transition QC failed (ceiling fixtures, end wall, framing and opening proportions); separate matched open-state plate needed before animation. Preserve both approved originals.
+- [ ] Next location development: containment chamber entrance doors, then hidden exit corridor, Wave third-pod reference and final scale/elevation review. Full prompt and separate authorization required for every generation.
