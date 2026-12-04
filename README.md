@@ -2203,3 +2203,8 @@ The user approved hybrid flooring consisting of smoothed natural rock, engineere
 ### Lebensborn hidden exit — recessed structural supports (2026-12-04)
 
 The user approved recessed structural supports for the connecting passage. Engineered supports are embedded into the natural mountain rock to minimize visible engineered surfaces, with the previously approved recessed cobalt-blue (#2F91DB) guide lights integrated into them. Natural rock remains visually dominant. Exact support material, finish, spacing, profile and engineering geometry remain TBD. Existing passage dimensions, gentle curving descent without stairs, hybrid flooring and twin continuous edge drains remain unchanged. No approved artwork altered.
+
+
+### Lebensborn hidden exit — recessed support spacing (2026-12-04)
+
+The user approved recessed structural supports spaced every 10 metres along the 100-metre connecting passage. The longer intervals allow natural rock to remain visually dominant between the supports and their recessed cobalt-blue (#2F91DB) guide lights. Exact first and last support placement, total number of supports, material, finish and structural engineering remain TBD. Existing approved dimensions, gentle curving descent without stairs, hybrid flooring and twin continuous edge drains remain unchanged. No approved artwork altered.
