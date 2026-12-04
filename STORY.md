@@ -795,3 +795,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Public tower concourse:** General public-floor visual aesthetic approved 2026-12-04. See README.md. The public still does not know the tower is a royal spacecraft; no new lore, specific floor designation, access, connections or plot use established. Reverse establishing view also approved 2026-12-04; both camera references are locked.
+
+
+**Ground-floor main entrance:** Forward public lobby aesthetic approved 2026-12-04; see README.md. The hidden staff-only lift and restricted basement remain concealed. No new plot events, access rules, or floor connections established by this visual approval.
