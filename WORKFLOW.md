@@ -713,3 +713,16 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Mountain left, architecture right, concealed entrance and no local cliff houses visually checked; heavier ink, regularly tiled pavement and unverified skyline/reverse geometry documented.
 - [ ] Next: define exact concealed opening location, dimensions and construction within natural rock before making a dedicated closed/open state reference. Raise one design question at a time; show full prompt and obtain separate authorization.
 - [ ] Exterior activation method, passage connection geometry, Wave third-pod reference, matched door-state transitions and final scale/elevation review remain outstanding.
+
+
+## 2026-12-04 — Hidden exit exterior design and open-state forward approval
+
+- [x] Exterior sliding natural-rock panel mechanism approved.
+- [x] Biometric palm activation approved: localized cobalt-blue (#2F91DB) palm glow, followed by brief natural seam illumination and opening. Seam colour TBD.
+- [x] Hybrid passage design and recessed cobalt-blue (#2F91DB) guide lights approved.
+- [x] Separate forward open-state exterior reference generated and explicitly user-approved; original and 1920×1080 resize saved, incremental backup verified. Closed forward production checksum reverified. Both closed-state references stay immutable. See README.md for asset names and hashes.
+- [ ] Connecting passage and exact opening geometry, including connection to the established interior steel panel.
+- [ ] Wave’s third-pod reference.
+- [ ] Matched door-state transitions (exterior rock panel and interior panel; previously pending concealed lift/other door transitions remain pending). The new open-state reference differs outside the entrance area and is not pixel-matched; do not substitute it for the closed plate.
+- [ ] Final architectural scale/elevation verification.
+- [ ] Retain earlier 60-entry and 71-entry backups alongside the separate 4-entry incremental backup; previous archives unavailable for merging here. Full canonical prompt and separate go-ahead required before every new generation or revision.
