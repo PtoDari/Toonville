@@ -2198,3 +2198,8 @@ The user approved a connecting passage length of 100 metres and subsequently sel
 ### Lebensborn hidden exit — connecting passage flooring and drainage (2026-12-04)
 
 The user approved hybrid flooring consisting of smoothed natural rock, engineered borders and integrated drainage, then selected twin continuous edge drains running along both sides of the passage. The central walking surface remains unobstructed. Exact drain dimensions, covers, outlet and floor finish remain TBD. Existing 100 m length, 2.5 m width, 5 m ceiling height, gentle curving descent without stairs, natural rock walls and ceiling, discreet engineered supports and recessed cobalt-blue (#2F91DB) guide lights remain unchanged. No approved artwork altered.
+
+
+### Lebensborn hidden exit — recessed structural supports (2026-12-04)
+
+The user approved recessed structural supports for the connecting passage. Engineered supports are embedded into the natural mountain rock to minimize visible engineered surfaces, with the previously approved recessed cobalt-blue (#2F91DB) guide lights integrated into them. Natural rock remains visually dominant. Exact support material, finish, spacing, profile and engineering geometry remain TBD. Existing passage dimensions, gentle curving descent without stairs, hybrid flooring and twin continuous edge drains remain unchanged. No approved artwork altered.
