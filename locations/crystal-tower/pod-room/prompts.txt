@@ -105,3 +105,55 @@ Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostal
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+2026-12-04 — Medical observation gallery viewpoint, separately authorized and user-approved. ChatGPT image generation, original 1672×941 RGB PNG, production resize 1920×1080. Internal effective generator prompt and seed unavailable. Authorized user-facing prompt follows; see README.md for exceptions and hashes.
+Prompt:
+Elevated wide establishing shot from the medical observation gallery overlooking the Lebensborn containment chamber in the hidden basement of the Crystal Tower in Daiya.
+
+Use the approved medical wing and Lebensborn containment chamber establishing references. Preserve their established architectural materials, pod designs, lighting and visual identity. Where approved images differ from the written canonical specifications, follow the written specifications.
+
+Position the camera at the centre of the elevated observation gallery, immediately behind its glass railing, looking downward and forward along the containment chamber toward its sealed back wall.
+
+The observation gallery extends across the full 20 m width of the containment chamber's front wall and projects 3 m into the chamber. Its underside is 4 m above the containment chamber floor.
+
+The gallery railing consists of transparent glass panels in a steel frame. Include the railing naturally in the lower foreground without obstructing the view of the pods below.
+
+Behind the camera is the existing central doorless opening into the medical wing, 3 m wide and 4.5 m high. The medical wing's clinical warm-white surgical lamps #FDF5E1 provide subtle ambient illumination from behind the camera.
+
+Below the gallery is the monumental rectangular containment chamber, 20 m wide, 30 m deep and 9 m high.
+
+Preserve the cool blue steel wall panels #4E7498, vented ceiling ducts and the sealed back wall #2A5177 with its central vent grille and one upright light on either side.
+
+Exactly eight closed cryogenic containment pods line the side walls, four on the left and four on the right. Preserve their approved tall rounded windows, steel housings and integrated lower control consoles.
+
+Each pod contains fluid glowing pale powder blue #A8CEE0, with one violet light strip #8D58CF above it and a blue console screen #204590 set into lavender panels #646CA0 below it.
+
+The third pod on the right, counted from the front entrance beneath the gallery, remains Wave's assigned pod.
+
+This is a clean environmental reference for future character compositing. All eight pods remain closed, with no visible occupants. Their appearance does not establish an empty-pod story event.
+
+Exactly eight small round pale-yellow ceiling lights #FFFFDB are recessed flush into the ceiling, one above each pod. Any fixtures outside the elevated camera's field of view remain naturally out of frame. No hanging lamps, rectangular ceiling panels or suspended ring lights inside the containment chamber.
+
+The powder-blue pod illumination is brighter than the pale-yellow ceiling lights. Keep their colours clearly distinct.
+
+The glossy pale blue floor #7190BB softly reflects the pod illumination, pale-yellow lights and violet strips #9484DA. The established continuous row of navy floor grates #081D36 runs down the centre of the containment chamber.
+
+On the left wall near the last pod is the established containment control panel and bypass-controller docking station, matching the approved corrected docking reference.
+
+Across from the control panel, on the right SIDE wall near the back corner, is the closed main lift sliding door, 2.44 m tall and 1.52 m wide, matching the cool blue steel wall panels #4E7498. The lift door must not appear on the sealed back wall.
+
+The containment chamber's centred front sliding entrance doors are beneath the observation gallery and remain outside the camera's field of view.
+
+Clearly convey the elevated viewpoint, architectural depth, physical separation between the medical wing and containment chamber, and the unobstructed view of all eight pods from the gallery.
+
+Clinical, industrial and mysterious atmosphere. Quiet environmental state. Underground interior at night, no windows, no rain inside.
+
+No gold architectural trim, decorative crystals, additional entrances, additional pods, invented machinery, characters, lettering, signs, labels or action effects.
+
+Single cinematic 16:9 establishing composition from an elevated wide-angle camera.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
