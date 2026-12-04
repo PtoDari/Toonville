@@ -16,3 +16,35 @@ Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostal
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+2026-12-04 — Reverse establishing view: separately authorized and user-approved. Actual generator: ChatGPT image generation, one 1672×941 RGB PNG; seed, internal settings and effective generator prompt unavailable. Production version: 1920×1080 Lanczos resize only. This is the authorized user-facing prompt, not a verified internal generator transcript. See README.md for visual exceptions and checksums.
+Prompt:
+Reverse-angle establishing shot of the existing medical wing in the hidden basement of the Crystal Tower in Daiya.
+
+Use the approved forward establishing artwork as the architectural reference, preserving the written canonical layout. Position the low wide-angle camera in front of the closed lift corridor door on the right end wall, looking back toward the supply cabinets on the opposite end wall. The lift corridor door is behind the camera.
+
+The room is 20 m wide and 12 m deep, with a ceiling 4.5 m high. Cool blue steel wall and ceiling panels #4E7498, vented ceiling ducts and glossy pale blue flooring #7190BB.
+
+Exactly four narrow steel operating tables stand in a row down the middle, each on a single central pedestal with a thin pale padded top.
+
+Exactly four large round surgical lamps, one above each operating table, mounted on articulated steel arms. Their harsh clinical warm-white illumination #FDF5E1 is the main light. No additional room-ceiling lights.
+
+From this reversed camera position, the four glass-fronted holding cells are on the LEFT. Each is approximately 2.5 m wide and 3 m deep, with a narrow sliding glass door, one steel bench along its back wall and one white ceiling light panel.
+
+The four steel lab benches and four monitors are on the RIGHT, with two benches and monitors on either side of the central doorless gallery opening. The monitor screens are blue #204590, displaying pale graphs and vitals without lettering.
+
+The gallery opening is 3 m wide and runs from floor to ceiling, opening onto the existing glass-railed observation balcony overlooking the containment chamber below, with its faint pale powder-blue #A8CEE0 illumination.
+
+Tall steel supply cabinets with glass doors and instruments inside line the far end wall. Preserve the approved operating-table design, surgical-lamp design, steel architecture, glass reflections and clinical atmosphere.
+
+Keep the written equipment counts and architectural layout authoritative. No new entrances, equipment, connections or access mechanisms.
+
+Quiet environmental state. Empty interior at night, no windows, no rain inside. No characters, lettering, signs, labels or captions.
+
+Single cinematic 16:9 reverse-angle establishing composition.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
