@@ -885,3 +885,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — reverse connecting passage reference (2026-12-04):** User explicitly approved the separate interior reverse artwork facing outward toward the concealed mountain entrance. The reverse traversal curves left and ascends; established passage dimensions, materials, lighting and access rules remain unchanged. Exact geometry remains unverified, see README.md. Both approved originals locked; no new story event or route established.
+
+
+**Lebensborn hidden exit — rock-to-steel transition reference (2026-12-04):** The user explicitly approved the separate artwork depicting the gradual transition from the natural mountain passage to the passage-facing side of the closed concealed steel panel leading into Lebensborn. Existing dimensions, materials, lighting and access rules remain authoritative. No new story event, lighting system or connection geometry established; see README.md for visual exceptions. Previously approved plates remain immutable.
