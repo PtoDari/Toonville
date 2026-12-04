@@ -814,3 +814,5 @@ This section records the tribe's established culture from the user's answers. It
 **Lebensborn medical observation gallery — viewpoint reference:** User-approved 2026-12-04. The exact railing/containment artwork is locked, with camera-elevation and door/panel exceptions recorded in README.md. Established gallery dimensions, lift placement and connections remain unchanged. Clean plate only; no new plot or access established.
 
 **Lebensborn main lift entrance:** Initial artwork and corrected artwork user-approved 2026-12-04. Corrected reference visually places the lift on the canonical right side wall; sealed back wall remains sealed. Earlier image retained unchanged with its placement error. Written connections, dimensions, lighting and story remain unchanged. See README.md for remaining visual exceptions.
+
+**Lebensborn main lift interior:** Exact open-threshold artwork user-approved 2026-12-04. Existing lift dimensions, destinations and access rules unchanged. No new operating hardware or story events established; see README.md for visual details and exceptions.
