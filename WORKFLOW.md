@@ -536,3 +536,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - Source `a_highly_detailed_crisp_cel_shaded_retro_anime_sc.png`, byte-identical archive `Toonville_Ground_Floor_Entrance_Reverse_APPROVED.png`, 1672×941 PNG, SHA-256 `e4d99e2206d6959559a73d64b4f9319a62982ab95ccb029000fd45a4c11fa5ed`.
 - Production derivative `Toonville_Ground_Floor_Entrance_Reverse_1920x1080.png`, Lanczos resize only without crop, slight aspect-ratio adjustment, SHA-256 `bdca9011de5ff69896ca68c74606be9d11e529c56e0ef5b2511240b906d774eb`.
 - Forward original reverified unchanged, SHA-256 `61010b2718dd3ee52026f33bc21d35c93eb0c26d754ef97738ad9d1c6174952e`. Verified cumulative archive `Toonville_Approved_Asset_Backup_Ground_Floor_Entrance_Complete.zip` (71 entries, 115660625 bytes), includes both camera views, derivatives and `Ground_Floor_Entrance_Reverse_Approval_Record.json`. PNG binaries not uploaded to GitHub.
+
+## 2026-12-04 — Staff-only back corridor forward approval
+
+- [x] Forward establishing view user-approved as visual canon; immutable original and 1920×1080 derivative saved and verified, as documented in README.md.
+- [x] Incremental 3-entry backup verified; prior 71-entry cumulative archive unavailable, so no cumulative archive claimed.
+- [ ] Reverse establishing view: show the complete canonical prompt and obtain separate generation authorization, then inspect and obtain final approval. Maintain the same fixtures, wall panels, palette and reflective floor. Do not establish additional access points, lift hardware or exact dimensions.
+- [ ] Complete corridor location scale, main-light and reactive-state details where still TBD, with user approval. Keep hidden key-card lift canon unchanged.
