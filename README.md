@@ -2193,3 +2193,8 @@ The user approved a connecting passage ceiling height of 5 metres (approximately
 ### Lebensborn hidden exit — connecting passage length and gradient (2026-12-04)
 
 The user approved a connecting passage length of 100 metres and subsequently selected a gentle downward slope toward Lebensborn. Width remains 2.5 metres and ceiling height 5 metres. The passage gradually curves and descends without stairs, with natural rock walls and ceiling, discreet engineered supports and recessed cobalt-blue (#2F91DB) guide lights. Exact numerical gradient, elevation difference, curve direction, floor material and precise connection geometry remain TBD. No approved artwork altered.
+
+
+### Lebensborn hidden exit — connecting passage flooring and drainage (2026-12-04)
+
+The user approved hybrid flooring consisting of smoothed natural rock, engineered borders and integrated drainage, then selected twin continuous edge drains running along both sides of the passage. The central walking surface remains unobstructed. Exact drain dimensions, covers, outlet and floor finish remain TBD. Existing 100 m length, 2.5 m width, 5 m ceiling height, gentle curving descent without stairs, natural rock walls and ceiling, discreet engineered supports and recessed cobalt-blue (#2F91DB) guide lights remain unchanged. No approved artwork altered.
