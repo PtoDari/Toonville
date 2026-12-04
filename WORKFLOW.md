@@ -687,4 +687,9 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 ## 2026-12-04 — Frozen-side exit confirmation
 
 - [x] Hidden mountain exit is on the frozen side, as explicitly confirmed by the user.
-- [ ] Establish exterior landscape reference; exact opening and route geometry remain TBD. Full prompt and separate authorization required.
+- [ ] Establish quiet mountainside side-alley exterior reference near the Diamond District; exact opening and route geometry remain TBD. Full revised prompt and separate authorization required.
+
+## 2026-12-04 — Hidden exit exterior clarification
+
+- [x] User clarified on 2026-12-04 that the Lebensborn hidden exit emerges on the frozen side of Crystal Mountain close to the Diamond District, in a side alley that is not travelled through much. It is secluded within the mountainside urban setting, not a remote frozen wilderness. The supplied Mountainside.png is the visual reference for the surrounding established Diamond District mountainside architecture. The alley itself is not necessarily inaccessible to the public; the concealed entrance and its operation remain known only to staff and Ozzy. Exact alley geometry, exterior opening design and intervening passage geometry remain TBD. The two established routes through the mountain remain unchanged.
+- [ ] Earlier remote wilderness draft not approved; prepare revised side-alley prompt. Preserve all previously approved art.
