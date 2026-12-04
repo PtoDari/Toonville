@@ -726,3 +726,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Matched door-state transitions (exterior rock panel and interior panel; previously pending concealed lift/other door transitions remain pending). The new open-state reference differs outside the entrance area and is not pixel-matched; do not substitute it for the closed plate.
 - [ ] Final architectural scale/elevation verification.
 - [ ] Retain earlier 60-entry and 71-entry backups alongside the separate 4-entry incremental backup; previous archives unavailable for merging here. Full canonical prompt and separate go-ahead required before every new generation or revision.
+
+
+## 2026-12-04 — Hidden exit connecting passage elevation
+
+- [x] Gradually descending connecting passage without stairs approved.
+- [ ] Confirm horizontal alignment, dimensions and connection geometry; prepare and approve connecting passage reference artwork using the full canonical prompt and separate generation authorization.
+- [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain outstanding.
