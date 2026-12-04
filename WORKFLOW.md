@@ -586,5 +586,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Reverse establishing reference separately authorized, generated and user-approved; exact original locked, 1920×1080 resize-only derivative saved, combined 18-entry backup verified; all 15 prior entries unchanged.
 - [x] Gallery and front entrance visually established in reverse view; image-specific exceptions documented in README.md. Written lighting, geometry and equipment rules remain authoritative.
-- [ ] Next: observation gallery viewpoint looking down onto the eight pods toward the sealed back wall, using the approved location references and written geometry. Full prompt and separate authorization required.
+- [x] Observation gallery viewpoint separately authorized and user-approved 2026-12-04; see record below. Elevation verification remains outstanding.
 - [ ] Dedicated correct lift and entrance-door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending. No existing artwork to be altered.
+
+## 2026-12-04 — Medical observation gallery approval
+
+- [x] Gallery viewpoint separately authorized, generated and user-approved; exact original locked, 1920×1080 resize-only derivative saved, combined 21-entry backup verified; all 18 prior entries unchanged.
+- [x] Eight pods and eight ceiling lights visually verified; glass railing visible. Perspective/elevation, incorrectly positioned lift-like door, simplified controller dock and scale exceptions documented in README.md. Written layout remains authoritative.
+- [ ] Next: dedicated containment chamber main lift entrance reference on the right side wall near the rear corner, opposite the controller panel. Show complete prompt and obtain separate authorization. No new controls, entrances or mechanisms.
+- [ ] Lift interior, medical wing connecting corridor, concealed ground-floor stop, containment entrance doors, hidden exit corridor, correct third-pod Wave reference, scale/elevation verification and final backdrop review remain pending.
