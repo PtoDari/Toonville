@@ -59,3 +59,49 @@ Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostal
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+2026-12-04 — Reverse establishing reference, separately authorized and user-approved. ChatGPT image generation, original 1672×941 RGB PNG, production resize 1920×1080. Internal effective generator prompt and seed unavailable. Authorized user-facing prompt follows; see README.md for exceptions and hashes.
+Prompt:
+Reverse-angle establishing wide shot of the Lebensborn containment chamber in the hidden basement of the Crystal Tower in Daiya.
+
+Use the approved forward establishing artwork as the architectural reference, preserving the written canonical layout. Position the low wide-angle camera near the sealed back wall, looking straight along the central floor grates toward the front entrance doors and elevated medical observation gallery.
+
+Preserve the monumental rectangular chamber dimensions: 20 m wide, 30 m deep and 9 m high.
+
+Cool blue steel wall panels #4E7498, established vented ceiling ducts, glossy pale blue flooring #7190BB and a continuous central row of navy floor grates #081D36.
+
+Exactly eight closed cryogenic pods, four along each side wall, matching the approved forward pod designs, tall rounded windows and integrated control consoles.
+
+Every pod glows pale powder blue #A8CEE0, with one violet light strip #8D58CF above it and a blue console screen #204590 set into lavender panels #646CA0 below it.
+
+Exactly eight small round pale-yellow ceiling lights #FFFFDB recessed flush into the ceiling, one above each pod. No additional ceiling lights, rectangular panels or suspended ring lights.
+
+The powder-blue pod illumination is brighter than the pale-yellow ceiling lights. Keep their colours distinct. The glossy floor softly reflects the established lighting and violet strips #9484DA.
+
+The front wall is now visible at the far end of the chamber.
+
+Centred in the front wall is the closed pair of automatic sliding doors, measuring 3.05 m tall and 1.83 m wide, with lightly tinted reinforced glass #EAD6B3 and metal frames #8E8E8E. The doors lead to the established basement corridor.
+
+Directly above the entrance doors is the medical wing's elevated observation gallery. It extends across the full 20 m width of the front wall and projects 3 m into the containment chamber. Its underside is 4 m above the chamber floor.
+
+The gallery has a railing made of transparent glass panels in a steel frame. Behind the railing, centred in the upper wall, is the existing doorless opening into the medical wing, 3 m wide and 4.5 m high.
+
+Preserve the medical wing's established cool blue steel architecture and clinical warm-white surgical lighting #FDF5E1 where visible through this opening.
+
+From the reversed camera direction, the canonical main lift is on the LEFT side wall near the camera, and the bypass-controller panel is on the RIGHT side wall near the camera. Either may remain outside the frame. Do not reproduce the incorrectly positioned back-wall lift door from the forward artwork.
+
+The sealed back wall is behind the camera.
+
+Clean environmental reference for future character compositing. All eight pods are closed, with no visible occupants. This does not establish an empty-pod story event.
+
+Quiet environmental state. Clinical, industrial and mysterious atmosphere. Underground interior at night, no windows, no rain inside.
+
+No gold architectural trim, decorative crystals, additional entrances, additional pods, new machinery, characters, lettering, labels or action effects.
+
+Single cinematic 16:9 reverse-angle establishing composition.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
