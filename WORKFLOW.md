@@ -579,5 +579,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Additional clean forward establishing view separately authorized, generated and user-approved. Eight pods, eight round ceiling lights and eight violet strips visually verified.
 - [x] Original immutable, 1920×1080 resize-only derivative and 15-entry combined archive verified; all prior 12 archive entries unchanged.
 - [x] Image-specific exceptions recorded: lift-like door on back-facing wall, simplified apparently empty controller dock, heavier environment outlines and unverified dimensional scale. Written layout and corrected docking reference remain authoritative.
-- [ ] Reverse establishing reference: camera near sealed back wall facing front entrance and gallery. Preserve four pods per side and eight lights; correct lift/panel side placement if visible. Obtain separate prompt authorization and approval.
+- [x] Reverse establishing reference separately authorized and user-approved 2026-12-04; see record below.
 - [ ] Observation gallery viewpoint, dedicated lift and door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending.
+
+## 2026-12-04 — Lebensborn pod room reverse approval
+
+- [x] Reverse establishing reference separately authorized, generated and user-approved; exact original locked, 1920×1080 resize-only derivative saved, combined 18-entry backup verified; all 15 prior entries unchanged.
+- [x] Gallery and front entrance visually established in reverse view; image-specific exceptions documented in README.md. Written lighting, geometry and equipment rules remain authoritative.
+- [ ] Next: observation gallery viewpoint looking down onto the eight pods toward the sealed back wall, using the approved location references and written geometry. Full prompt and separate authorization required.
+- [ ] Dedicated correct lift and entrance-door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending. No existing artwork to be altered.
