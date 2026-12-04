@@ -770,3 +770,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Twin continuous edge drains approved.
 - [ ] Remaining connection geometry and support details; prepare full canonical prompt and obtain separate authorization before generating passage references.
 - [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
+
+
+## 2026-12-04 — Hidden exit recessed structural supports
+
+- [x] Recessed structural supports embedded into natural rock approved.
+- [ ] Establish remaining support and connection details, then prepare full canonical prompt and obtain separate authorization for each passage reference generation.
+- [ ] Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
