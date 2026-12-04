@@ -800,3 +800,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Prepare full canonical prompts and obtain separate authorization for each connecting passage forward/reverse, rock-to-steel junction, biometric activation and illuminated seam reference. Existing plates remain locked. Matched exterior and interior door-state transitions require independent continuity checks and preservation of pixels outside edit masks.
 - [ ] Wave third-pod reference, previously outstanding matched concealed lift/other door transitions, layout/elevation sheet and final architectural scale verification, backups and repository synchronization remain pending.
 - [ ] Group remaining related design questions together as requested by user; do not treat proposed details as canon without approval.
+
+
+## 2026-12-04 — Connecting passage forward establishing reference approved
+
+- [x] Forward connecting passage reference generated and explicitly user-approved; immutable original, 1920×1080 production derivative, approval JSON and seven-entry incremental archive saved and verified. Four prior entries byte-identical. See README.md for checksums and visual exceptions.
+- [ ] Reverse connecting passage reference: prepare complete current style prompt and obtain separate user authorization; preserve reverse orientation, ascending toward exterior with leftward curvature, matching materials. Exact reverse geometry requires verification.
+- [ ] Rock-to-steel junction, biometric activation, illuminated seam and matched exterior/interior door states; Wave third-pod reference and other outstanding matched transitions; layout/elevation and final scale verification.
+- [ ] Numerical gradient, endpoint support placement and exterior opening dimensions remain deferred as approved. Keep earlier 60-entry and 71-entry backups separate; no locked plate alteration.
