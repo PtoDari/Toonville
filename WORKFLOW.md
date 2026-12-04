@@ -816,3 +816,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Rock-to-steel junction reference next; prepare complete current style prompt and obtain separate authorization. Match established gradual transition and concealed interior steel panel without inventing its dimensions or altering existing plates.
 - [ ] Biometric activation, illuminated seam, matched exterior/interior door states, Wave third-pod reference and other outstanding matched transitions; layout/elevation and final scale verification remain pending.
 - [ ] Numerical gradient, endpoint support placement and exterior opening dimensions remain deferred as approved. Earlier 60-entry and 71-entry backups remain separate.
+
+
+## 2026-12-04 — Rock-to-steel transition reference approved
+
+- [x] Separate rock-to-steel junction reference generated and explicitly approved; original, 1920×1080 production derivative, approval JSON and 13-entry incremental archive saved and verified. All ten prior entries byte-identical; forward and reverse connecting passage original checksums reverified. See README.md for recorded visual exceptions.
+- [ ] Biometric activation reference next: complete canonical prompt with applicable character blocks if any, correct anatomical placement and separate user authorization. Use approved exterior reference as required, respecting plate lock; no implied new character, hardware, or pose canon.
+- [ ] Illuminated seam reference, matched exterior and interior door states, Wave third-pod reference, other pending matched transitions, passage layout/elevation and final architectural scale verification remain outstanding.
+- [ ] Numerical gradient, endpoint support placement and exterior opening dimensions remain deferred as approved. Earlier 60-entry and 71-entry archives remain separate.
