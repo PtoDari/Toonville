@@ -48,3 +48,37 @@ Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostal
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+2026-12-04 — Medical wing connecting corridor forward establishing reference, separately authorized and user-approved. ChatGPT image generation; original 1672×941 PNG, production 1920×1080 Lanczos resize. Internal effective generator prompt and seed unavailable. Authorized user-facing prompt follows.
+Prompt:
+Forward establishing wide shot of the short steel corridor connecting the main restricted lift to the medical wing in the hidden basement of the Crystal Tower in Daiya.
+
+Use the approved main lift interior, corrected lift entrance and medical wing architectural references. Preserve their established clinical industrial aesthetic.
+
+The corridor is located at the medical wing's level, behind the right wall of the containment chamber below. It runs forward from the main lift toward the medical wing's right end wall.
+
+Position the camera near the lift exit, looking along the corridor toward the closed medical wing entrance door.
+
+Simple cool blue steel wall and ceiling panels #4E7498, glossy pale blue flooring #7190BB and restrained white ceiling light panels #EFEEF0.
+
+Maintain a short, unobstructed passage with physically correct architectural proportions, perpendicular walls and consistent perspective.
+
+At the far end is the existing closed sliding steel door leading into the medical wing. The door measures 2.44 m tall and 1.52 m wide, matching the main lift's entrance and its cool blue steel material #4E7498.
+
+The main lift entrance remains behind the camera.
+
+Keep the corridor visually consistent with the adjoining environments. Subtle reflections of the ceiling illumination appear on the floor and steel surfaces.
+
+No additional entrances, branching passages, exposed machinery, access controls or invented mechanisms.
+
+Clean environmental reference for future character compositing. Quiet environmental state. Clinical, industrial and private atmosphere. Underground interior at night, no windows, no rain inside.
+
+No gold architectural trim, decorative crystals, characters, lettering, signs, labels or action effects.
+
+Single cinematic 16:9 establishing composition, low wide-angle camera looking along the corridor toward the medical wing door.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Visual direction: traditional hand-drawn 1990s anime screencap aesthetic, nostalgic lighting, warm muted colour blocks, sharp ink lines and bold two-tone cel shading, with restrained shonen anime influence.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
