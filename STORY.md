@@ -799,4 +799,6 @@ This section records the tribe's established culture from the user's answers. It
 
 **Ground-floor main entrance:** Forward and reverse public lobby establishing views approved 2026-12-04; both references locked, see README.md. The hidden staff-only lift and restricted basement remain concealed. No new plot events, access rules, or floor connections established by this visual approval.
 
-**Staff-only back corridor:** Forward establishing artwork user-approved 2026-12-04; see README.md for visual canon. The staff-only concealed ground-floor lift, key-card access and existing connections to the medical wing and Lebensborn remain unchanged. No new access mechanism, exact panel position, dimensions, occupants, plot events or floor connections established. Reverse view pending.
+**Staff-only back corridor:** Forward establishing artwork user-approved 2026-12-04; see README.md for visual canon. The staff-only concealed ground-floor lift, key-card access and existing connections to the medical wing and Lebensborn remain unchanged. No new access mechanism, exact panel position, dimensions, occupants, plot events or floor connections established. Reverse view subsequently approved; see record below.
+
+**Staff-only back corridor — reverse establishing view:** User-approved 2026-12-04; both views now locked as visual canon. Newly visible closed double doors are accepted as depicted only; function and destination TBD. Existing concealed key-card lift and basement connections unchanged. No new plot events, access mechanisms or floor connections established.
