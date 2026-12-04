@@ -662,18 +662,24 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Matched-state and clean-background gate failed: altered gallery, doorway, pod architecture and grates, visible occupants. Separate clean matched open-state plate required before animation; preserve approved originals.
 - [x] Hidden exit corridor forward reference separately authorized and user-approved 2026-12-04; see record below.
 - [x] Reverse corridor reference approved.
-- [ ] Hidden exit open-state as needed (destination design TBD), Wave third-pod reference, concealed lift matched transition, final scale/elevation review remain outstanding.
+- [ ] Hidden exit open-state as needed (destination confirmed; exterior design TBD), Wave third-pod reference, concealed lift matched transition, final scale/elevation review remain outstanding.
 
 ## 2026-12-04 — Hidden exit corridor forward approval
 
 - [x] Forward establishing reference separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 51-entry archive verified. Prior 48 entries byte-identical.
 - [x] Six visible ceiling panels, metallic trim and reflective blue tiled floor approved as depicted; warm light and heavy environmental ink exceptions recorded.
 - [x] Reverse establishing reference separately authorized and user-approved 2026-12-04; see record below.
-- [ ] Hidden exit open state deferred until destination and visible design are defined; Wave third-pod reference, matched entrance and concealed lift transitions, final scale/elevation review remain outstanding.
+- [ ] Hidden exit open state deferred until exterior design and passage geometry are defined; Wave third-pod reference, matched entrance and concealed lift transitions, final scale/elevation review remain outstanding.
 
 ## 2026-12-04 — Hidden exit corridor reverse approval
 
 - [x] Reverse establishing reference separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 54-entry archive verified; prior 51 entries byte-identical.
 - [x] Six ceiling lights and two closed glass panels visually verified; light colour, insufficient reversed gradient, apparent handles, line weight and unverified geometry recorded.
-- [ ] Hidden exit open-state reference deferred until destination and visible design are defined.
+- [x] Hidden exit destination confirmed: outside to an unseen part of Crystal Mountain.
+- [ ] Hidden exit open-state reference pending exterior design and passage geometry approval.
 - [ ] Wave third-pod reference, matched entrance and concealed lift transitions, final scale/elevation review remain outstanding. Full prompt and separate authorization required for each generation.
+
+## 2026-12-04 — Hidden exit destination
+
+- [x] The user confirmed on 2026-12-04 that this hidden exit from Lebensborn leads outside to an unseen part of Crystal Mountain. The exact mountain side, terrain, exterior appearance, intervening passage geometry and relationship to the two established routes through the mountain remain TBD. This is an exit to the mountain exterior, not confirmation of a third route through the mountain. Existing concealed-panel operation and knowledge limited to staff and Ozzy remain unchanged.
+- [ ] Next: define the exterior terrain and visible transition before preparing a full generation prompt. No new artwork authorized.
