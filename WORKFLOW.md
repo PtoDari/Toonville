@@ -602,6 +602,13 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Initial oblique image approved but failed placement QC; preserved unchanged.
 - [x] Corrected image approved; right-side-wall placement and sealed back wall visually pass. Preferred lift-placement reference established. Five right-side recessed fixtures and unverified measured scale/controller opposition remain documented exceptions; written eight-light rule authoritative.
 - [x] Both versions archived; 27-entry combined archive verified, prior 24 entries unchanged.
-- [ ] Next: main lift interior, 2.5 m wide × 3 m deep × 3 m ceiling, cool blue steel #4E7498, white ceiling panels #EFEEF0. Show full prompt and obtain separate authorization.
+- [x] Main lift interior separately authorized and user-approved 2026-12-04; see record below.
 - [ ] Medical wing connecting corridor, concealed ground-floor lift stop, containment entrance doors, hidden exit corridor, Wave third-pod reference and scale/elevation review still outstanding.
 - Process exception: the correction was generated before showing a revised full prompt; result subsequently approved. Future generation/edit requests require full prompt and separate go-ahead.
+
+## 2026-12-04 — Main lift interior approval
+
+- [x] Open-threshold lift interior separately authorized, generated and user-approved; original preserved, 1920×1080 derivative saved, 30-entry archive verified.
+- [x] Visible floor finish, metallic wall trim and three white ceiling panels approved as depicted; scale and hardware remain unverified/TBD.
+- [ ] Next: medical wing connecting corridor, behind containment chamber's right wall at medical wing level, running forward from lift to matching sliding door in wing's right end wall. Full prompt and separate authorization required.
+- [ ] Concealed ground-floor stop, containment entrance doors, hidden exit corridor, Wave third-pod reference and scale/elevation review remain outstanding.
