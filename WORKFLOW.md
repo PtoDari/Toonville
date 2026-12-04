@@ -624,5 +624,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Reverse establishing reference separately authorized, generated and user-approved. Both camera references locked; forward checksum reverified.
 - [x] 1920×1080 resize-only derivative and 36-entry combined archive verified; all 33 prior entries unchanged.
-- [ ] Next: concealed ground-floor lift stop. Confirm exact panel placement in staff-only corridor before generating; plain panel, staff key-card access, no public-side button or light. Hardware appearance TBD. Show full prompt and obtain separate authorization.
+- [x] Concealed ground-floor lift side-wall placement confirmed by user 2026-12-04: right wall from forward camera direction; exact bay and hardware remain TBD.
+- [ ] Next: concealed ground-floor lift closed-panel reference. Show full prompt and obtain separate authorization; preserve staff key-card access and no public-side button or light.
 - [ ] Containment entrance doors, hidden exit corridor, Wave third-pod reference, final scale/elevation review remain outstanding.
+
+## 2026-12-04 — Concealed lift placement approval
+
+- [x] The user confirmed on 2026-12-04 that the concealed ground-floor lift is behind a plain panel on the right side wall of the staff-only back corridor, viewed from the approved forward camera direction toward the decorative crystal end wall (left side in the reverse view). Exact panel bay, dimensions, construction and key-card hardware appearance remain TBD. Staff key-card access, no button or indicator light on the public side, and existing lift connections remain unchanged.
+- [ ] Closed-panel architectural reference and subsequent open-state reference, each separately authorized and approved. No existing images modified.
