@@ -2208,3 +2208,8 @@ The user approved recessed structural supports for the connecting passage. Engin
 ### Lebensborn hidden exit — recessed support spacing (2026-12-04)
 
 The user approved recessed structural supports spaced every 10 metres along the 100-metre connecting passage. The longer intervals allow natural rock to remain visually dominant between the supports and their recessed cobalt-blue (#2F91DB) guide lights. Exact first and last support placement, total number of supports, material, finish and structural engineering remain TBD. Existing approved dimensions, gentle curving descent without stairs, hybrid flooring and twin continuous edge drains remain unchanged. No approved artwork altered.
+
+
+### Lebensborn hidden exit — recessed support material (2026-12-04)
+
+The user approved cool blue steel (#4E7498) for the recessed structural supports in the connecting passage, matching the established material inside Lebensborn. Supports remain embedded in natural rock, spaced every 10 metres, with recessed cobalt-blue (#2F91DB) guide lights. Exact surface finish, support profile, endpoint placement and engineering geometry remain TBD. Existing approved dimensions, gentle curving descent, hybrid flooring and twin edge drains remain unchanged. No approved artwork altered.
