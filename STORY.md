@@ -791,4 +791,4 @@ This section records the tribe's established culture from the user's answers. It
 **Mechanic room:** Located directly below the spire and above the control room. Forward and reverse visual references were approved on 2026-12-03. Its visual aesthetic is recorded in README.md; machinery functions, occupants, access and story use remain TBD. No new plot or technical mechanism is established by the aesthetic approvals.
 
 
-**Cafeteria:** The forward establishing aesthetic of the cafeteria below the control room and above the public tower was approved on 2026-12-03. See README.md for visual details. Occupants, access, dimensions and plot use remain TBD; no new story event is established by this location approval.
+**Cafeteria:** The forward establishing aesthetic of the cafeteria below the control room and above the public tower was approved on 2026-12-03. See README.md for visual details. Occupants, access, dimensions and plot use remain TBD; no new story event is established by this location approval. The reverse establishing view was also approved on 2026-12-03; both camera references are locked.
