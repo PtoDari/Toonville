@@ -784,3 +784,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Recessed structural supports spaced every 10 metres approved.
 - [ ] Confirm support material and finish, remaining connection geometry and lighting details; prepare full canonical prompt and obtain separate authorization for each generation.
 - [ ] Connecting passage references, Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
+
+
+## 2026-12-04 — Hidden exit recessed support material
+
+- [x] Cool blue steel (#4E7498) approved for recessed structural supports spaced every 10 metres.
+- [ ] Confirm remaining lighting, finish and connection geometry details; prepare full canonical prompt and obtain separate authorization before each passage reference generation.
+- [ ] Connecting passage references, Wave's third-pod reference, matched door-state transitions and final architectural scale/elevation verification remain pending.
