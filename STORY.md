@@ -873,3 +873,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — recessed support spacing (2026-12-04):** The user approved recessed structural supports spaced every 10 metres along the connecting passage. Existing dimensions, construction, lighting, drainage and access rules remain unchanged.
+
+
+**Lebensborn hidden exit — recessed support material (2026-12-04):** The user approved cool blue steel (#4E7498) for the recessed supports, matching Lebensborn's established interior material. Existing support spacing, lighting, passage geometry and access rules remain unchanged.
