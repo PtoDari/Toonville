@@ -855,3 +855,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Lebensborn hidden exit — connecting passage alignment (2026-12-04):** The user approved a gradually curving and descending passage without stairs connecting the concealed mountain entrance to Lebensborn's hidden interior steel panel. The curve conceals the opposite entrance from view. Exact dimensions and geometry remain TBD; no change to access rules or established routes through the mountain.
+
+
+**Lebensborn hidden exit — connecting passage width (2026-12-04):** The user approved a width of 2.5 metres (approximately 8.2 ft) for the gradually curving and descending stairless connecting passage. Existing access rules and established routes remain unchanged; remaining dimensions and exact geometry are TBD.
