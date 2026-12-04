@@ -660,5 +660,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Open-state artwork separately authorized, generated and user-approved; original, resize-only derivative and 48-entry archive verified. All previous 45 entries unchanged.
 - [ ] Matched-state and clean-background gate failed: altered gallery, doorway, pod architecture and grates, visible occupants. Separate clean matched open-state plate required before animation; preserve approved originals.
-- [ ] Next: hidden exit corridor forward reference, narrow cool blue steel corridor with single row of cool-white overhead panels fading into shadow, ending at unmarked concealed steel panel. Full prompt and separate authorization required.
+- [x] Hidden exit corridor forward reference separately authorized and user-approved 2026-12-04; see record below.
 - [ ] Reverse corridor reference, hidden exit open-state as needed (destination design TBD), Wave third-pod reference, concealed lift matched transition, final scale/elevation review remain outstanding.
+
+## 2026-12-04 — Hidden exit corridor forward approval
+
+- [x] Forward establishing reference separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 51-entry archive verified. Prior 48 entries byte-identical.
+- [x] Six visible ceiling panels, metallic trim and reflective blue tiled floor approved as depicted; warm light and heavy environmental ink exceptions recorded.
+- [ ] Next: reverse establishing reference from near concealed panel facing the closed glass entrance to the containment chamber. Preserve corridor architecture and brighter light toward chamber. Full prompt and separate authorization required.
+- [ ] Hidden exit open state deferred until destination and visible design are defined; Wave third-pod reference, matched entrance and concealed lift transitions, final scale/elevation review remain outstanding.
