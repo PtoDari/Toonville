@@ -573,3 +573,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] User confirmed that the opening begins in the existing Lebensborn containment chamber (pod room) on the lowest floor. Opening beats 1 and 2 use the same room, not a separate orphanage establishing room.
 - [ ] Next: prepare additional canon-compliant containment chamber references, preserving the approved originals and written eight-pod layout, Wave's third pod on the right, lighting, dimensions, doors, gallery and lift placement. Show the full prompt and obtain separate authorization before any generation.
 - [ ] Remaining Lebensborn areas and connections are still TBD; no existing location is removed and no new room is established by this clarification.
+
+## 2026-12-04 — Lebensborn pod room forward approval
+
+- [x] Additional clean forward establishing view separately authorized, generated and user-approved. Eight pods, eight round ceiling lights and eight violet strips visually verified.
+- [x] Original immutable, 1920×1080 resize-only derivative and 15-entry combined archive verified; all prior 12 archive entries unchanged.
+- [x] Image-specific exceptions recorded: lift-like door on back-facing wall, simplified apparently empty controller dock, heavier environment outlines and unverified dimensional scale. Written layout and corrected docking reference remain authoritative.
+- [ ] Reverse establishing reference: camera near sealed back wall facing front entrance and gallery. Preserve four pods per side and eight lights; correct lift/panel side placement if visible. Obtain separate prompt authorization and approval.
+- [ ] Observation gallery viewpoint, dedicated lift and door references, correct third-pod Wave reference, hidden exit corridor, scale and final backdrop review remain pending.
