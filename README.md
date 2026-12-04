@@ -2168,3 +2168,8 @@ The user explicitly approved the open-state forward artwork on 2026-12-04 as a s
 - Production `Toonville_Diamond_District_Hidden_Exit_Open_Forward_1920x1080.png`, Lanczos resize only, slight aspect adjustment, SHA-256 `c409aebc8bd38f82e946bb024d56f63ea84a6a8504dd387fa65d8348c88ebc96`.
 - Closed forward production plate reverified unchanged, SHA-256 `5f88f1c69533931cb89c01895bd80ed8d1f48d218e4fa99c11c9b9143d546998`. Closed original and reverse binaries not available for new verification.
 - Verified incremental archive `Toonville_Diamond_District_Hidden_Exit_Open_Forward_CANON_Backup.zip` (4 entries, 9,585,758 bytes, SHA-256 `a9df42503c73de7ab3ad0850b7203ccdb326d3b4782b825cd515cb8f0e9e892a`) includes the open original, production derivative, verified closed forward production plate and approval JSON. Earlier 60-entry and 71-entry archives remain separate, not available for merging. PNG binaries not uploaded to GitHub. Internal effective generator prompt and seed unavailable. This record supersedes earlier exterior mechanism/lighting TBDs, not earlier artwork approvals.
+
+
+### Lebensborn hidden exit — connecting passage elevation (2026-12-04)
+
+The user approved a gradually descending connecting passage without stairs, from the concealed exterior rock entrance toward the existing concealed interior steel panel in Lebensborn. The established hybrid natural rock and engineered supports with recessed cobalt-blue (#2F91DB) guide lights remain unchanged. Exact length, gradient, horizontal alignment, dimensions and connection geometry remain TBD. No approved artwork is altered.
