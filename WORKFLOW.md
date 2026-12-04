@@ -646,11 +646,19 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Original and resize-only production derivative saved; 42-entry archive verified, prior 39 entries byte-identical; closed original hash reverified.
 - [ ] Matched closed-to-open transition QC failed (ceiling fixtures, end wall, framing and opening proportions); separate matched open-state plate needed before animation. Preserve both approved originals.
 - [x] Containment entrance closed-state reference approved; see record below.
-- [ ] Open-state entrance, hidden exit corridor, Wave third-pod reference and final scale/elevation review remain pending.
+- [x] Open-state entrance artwork approved as standalone reference.
+- [ ] Matching open-state plate, hidden exit corridor, Wave third-pod reference and final scale/elevation review remain pending.
 
 ## 2026-12-04 — Containment entrance closed-state approval
 
 - [x] Closed-state image separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 45-entry backup verified.
 - [x] Visual deviations recorded; written corridor lighting, gallery geometry and door specifications remain authoritative.
-- [ ] Next: matching open-state entrance reference, preserving closed original and camera framing; separate full prompt authorization required.
+- [x] Open-state artwork separately authorized and user-approved; matched-state and clean-background QC failed, see record below.
 - [ ] Hidden exit corridor, Wave third-pod reference, concealed lift matched transition and final scale/elevation review remain outstanding.
+
+## 2026-12-04 — Containment entrance open-state approval
+
+- [x] Open-state artwork separately authorized, generated and user-approved; original, resize-only derivative and 48-entry archive verified. All previous 45 entries unchanged.
+- [ ] Matched-state and clean-background gate failed: altered gallery, doorway, pod architecture and grates, visible occupants. Separate clean matched open-state plate required before animation; preserve approved originals.
+- [ ] Next: hidden exit corridor forward reference, narrow cool blue steel corridor with single row of cool-white overhead panels fading into shadow, ending at unmarked concealed steel panel. Full prompt and separate authorization required.
+- [ ] Reverse corridor reference, hidden exit open-state as needed (destination design TBD), Wave third-pod reference, concealed lift matched transition, final scale/elevation review remain outstanding.
