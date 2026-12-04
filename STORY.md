@@ -794,4 +794,4 @@ This section records the tribe's established culture from the user's answers. It
 **Cafeteria:** The forward establishing aesthetic of the cafeteria below the control room and above the public tower was approved on 2026-12-03. See README.md for visual details. Occupants, access, dimensions and plot use remain TBD; no new story event is established by this location approval. The reverse establishing view was also approved on 2026-12-03; both camera references are locked.
 
 
-**Public tower concourse:** General public-floor visual aesthetic approved 2026-12-04. See README.md. The public still does not know the tower is a royal spacecraft; no new lore, specific floor designation, access, connections or plot use established.
+**Public tower concourse:** General public-floor visual aesthetic approved 2026-12-04. See README.md. The public still does not know the tower is a royal spacecraft; no new lore, specific floor designation, access, connections or plot use established. Reverse establishing view also approved 2026-12-04; both camera references are locked.
