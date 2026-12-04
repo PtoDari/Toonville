@@ -610,5 +610,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 
 - [x] Open-threshold lift interior separately authorized, generated and user-approved; original preserved, 1920×1080 derivative saved, 30-entry archive verified.
 - [x] Visible floor finish, metallic wall trim and three white ceiling panels approved as depicted; scale and hardware remain unverified/TBD.
-- [ ] Next: medical wing connecting corridor, behind containment chamber's right wall at medical wing level, running forward from lift to matching sliding door in wing's right end wall. Full prompt and separate authorization required.
+- [x] Medical wing connecting corridor forward reference separately authorized and user-approved 2026-12-04; reverse pending.
 - [ ] Concealed ground-floor stop, containment entrance doors, hidden exit corridor, Wave third-pod reference and scale/elevation review remain outstanding.
+
+## 2026-12-04 — Medical wing connecting corridor forward approval
+
+- [x] Forward reference separately authorized, generated and user-approved; immutable original, 1920×1080 resize-only derivative and 33-entry cumulative incremental backup verified.
+- [x] Three ceiling lights, floor finish, trim and door frame accepted visually; heavier line work and unverified dimensional/connection geometry documented.
+- [ ] Reverse reference from the medical wing threshold toward the main lift, maintaining the same corridor and no new connections. Full prompt and separate authorization required.
+- [ ] Concealed ground-floor lift stop, containment entrance doors, hidden exit corridor, Wave's third-pod reference and final scale/elevation review remain outstanding.
