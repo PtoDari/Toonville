@@ -808,3 +808,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Reverse connecting passage reference: prepare complete current style prompt and obtain separate user authorization; preserve reverse orientation, ascending toward exterior with leftward curvature, matching materials. Exact reverse geometry requires verification.
 - [ ] Rock-to-steel junction, biometric activation, illuminated seam and matched exterior/interior door states; Wave third-pod reference and other outstanding matched transitions; layout/elevation and final scale verification.
 - [ ] Numerical gradient, endpoint support placement and exterior opening dimensions remain deferred as approved. Keep earlier 60-entry and 71-entry backups separate; no locked plate alteration.
+
+
+## 2026-12-04 — Connecting passage reverse establishing reference approved
+
+- [x] Reverse connecting passage reference generated and explicitly user-approved; original and 1920×1080 production derivative, approval JSON and ten-entry incremental backup saved and verified. Seven prior entries byte-identical; forward original SHA-256 reverified. See README.md for checksums and image-specific exceptions.
+- [ ] Rock-to-steel junction reference next; prepare complete current style prompt and obtain separate authorization. Match established gradual transition and concealed interior steel panel without inventing its dimensions or altering existing plates.
+- [ ] Biometric activation, illuminated seam, matched exterior/interior door states, Wave third-pod reference and other outstanding matched transitions; layout/elevation and final scale verification remain pending.
+- [ ] Numerical gradient, endpoint support placement and exterior opening dimensions remain deferred as approved. Earlier 60-entry and 71-entry backups remain separate.
