@@ -164,3 +164,9 @@ At the user's request, the prompt was drafted in [`opening-generator-charge/prom
 - **Planned settings:** Higgsfield, Seedance 2.5, omni-reference mode with the two frames, 6 seconds, 720p, 16:9, audio off; quoted at 42 credits on 2026-12-05.
 - **Silent:** beat 22's line comes as its own stem in editing; his mouth is hidden, so no lip sync.
 - **Still to approve, after it's generated:** the motion itself; the per-frame contact shadows and reflection, a plate revision for the clip; and the crackle's fade, whose timing is proposed, not yet set.
+
+## The charge-up orbit, the draft video corrected: prompt drafted, 2026-12-05, not sent
+
+The user set on 2026-12-05 that only what they ask is changed, and that the camera moves are among the most important things in the animation. So the draft video is made again with its 360-degree orbit kept, low at about knee height, around his left side first, in about 6 seconds, and only the changes the user asked for on 2026-12-04: the "$" only where the web of his left thumb shows, no rings, the chip not a watch and shown only if his inner left wrist is exposed, the generator spot with the memorial and its lights dark, the light-blue crackle kept, and the power-up pose. The user approved on 2026-12-05 that the orbit's background is generated, as an exception to the plate lock for this shot only. The far side of the spot has no approved design, so what's drawn there isn't canon unless the user approves it.
+
+The prompt, its references and its quote, 42 credits, are in [`opening-generator-charge/prompts.txt`](opening-generator-charge/prompts.txt). It's sent only after the user's go-ahead.
