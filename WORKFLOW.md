@@ -947,3 +947,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Consolidated 23-entry reverse-side archive verified, previous entries retained byte-identically; approval records saved. REV_03 self-referential report hash corrected in approval metadata only.
 - [ ] REV_04 next: full canonical background-only prompt and separate go-ahead; reuse exact approved REV_02 layers, shift left 63 projected px, expose 7,749 pixels with 2,583 panel overlap, preserve prior revealed corridor and every outside-aperture pixel. Verify exact prior states and result approval.
 - [ ] REV_05: 84 px left, 10,332 exposed pixels, zero overlap; separate prompt authorization and result approval, then archive complete reverse sequence. Physical geometry and timing remain unverified.
+
+
+## 2026-12-04 — REV_04 approved
+
+- [x] 75% reverse-side state approved, exact layers and earlier states verified, all protected pixels unchanged. Verified 29-entry archive retains all 23 prior entries byte-identically.
+- [ ] REV_05: show complete canonical background-only prompt and get separate authorization. Reuse exact approved REV_02 layers, translate panel 84 projected px left; expose all 10,332 aperture pixels, zero overlap. Verify prior states, source hashes, unchanged previously exposed corridor pixels, zero outside-aperture and foreground floor changes. Explicit result approval before locking and archiving complete five-state reverse sequence.
+- [ ] Previously documented physical geometry and timing limitations remain; continue to next outstanding checklist item after sequence approval.
