@@ -2364,3 +2364,12 @@ User explicitly approved INT_04 Revision 01 on 2026-12-04, including the documen
 - Approved PNG `Toonville_INT04_Revision01_75pct_Open_APPROVED_1920x1080.png`, SHA-256 `af7cbf2e8f6c7ca885a9869fd58386df440d73876d01f00598d31ac4a63f567f`.
 - Approval record `Toonville_INT04_Revision01_Approval_Record.json`, SHA-256 `a43217c3e41c42ad1719edce326bf813c41196890fb0e5d4ee3aa7a48cf0103e`.
 - Verified recovered interior backup `Toonville_Hidden_Exit_INT04_CANON_Backup.zip`, 19 entries, 42,310,886 bytes, SHA-256 `9e40ae20ae0f97dc2d1eee7436bfcbd3d4e06ead20064a6cc3990dbc11fda48c`. Based on the 13-entry exact recovery set plus six new entries; not a replacement for the unavailable full 83-entry archive. PNG binaries not uploaded to GitHub.
+
+
+### Lebensborn corridor-facing interior sequence — INT_05 approved and sequence complete (2026-12-04)
+
+User approved INT_05 and the complete five-state corridor-facing interior opening sequence on 2026-12-04. Full clearance at 140 projected px rightward, fixed 140x205 px aperture; 28,700 exposed/changed pixels, zero overlap and zero outside-aperture/envelope changes, 98.6159336419753% unchanged. Exact recovered layers used; prior 25%, 50% and 75% frames reconstructed pixel-identically. Approved frame identical to review. Existing guide-light and floor finish exceptions and unverified physical dimensions, recess, threshold and junction geometry remain. No new story event or timing.
+
+- INT_05 approved PNG `Toonville_INT05_100pct_Open_APPROVED_1920x1080.png`, SHA-256 `8a20319bcc94c2cc6bfd082c3a5df4c186af9daa219a61e643707f7d4fc512c7`.
+- Approval record SHA-256 `0efc31fdf9b9f0fe7fed2b2f9174c6bfbb87d5878b97e0a991116471953f6d5e`.
+- Verified 26-entry interior archive `Toonville_Hidden_Exit_Interior_Sequence_CANON_Backup.zip`, 66,278,036 bytes, SHA-256 `0e58dbe8692aeeb9abf5dc223c904687da819b091e78c113869bae16eef485df`. Manifest metadata erroneously listed INT_02 exposed area as 14,350; corrected to 7,175 in `Toonville_Interior_Opening_Sequence_Manifest_v2.json`, SHA-256 `6ef8af061c58156f60eb71f5e8cd58ae8edf41ed1d20da2e88e9e074332f5714`. Updated archive `Toonville_Hidden_Exit_Interior_Sequence_CANON_Backup_v2.zip`, 27 entries, 66,278,876 bytes, SHA-256 `42f6eed8fe71f6fc6c9c62c1246edc3d21422aa6e03e183c8877970494390183`; all 26 prior entries byte-identical and all five approved frame hashes verified. Use v2 manifest; prior archive preserved. This is recovered interior sequence only, not the missing full 83-entry archive. PNG binaries not uploaded to GitHub.
