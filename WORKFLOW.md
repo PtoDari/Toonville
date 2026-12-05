@@ -885,3 +885,12 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, approval/verification records, compositing method and new masks archived in verified 54-entry incremental backup; all previous 48 entries byte-identical. Retain earlier 60-entry and 71-entry backups separately.
 - [ ] EXT_06 (100% open) next: prepare complete canonical background-only prompt and obtain separate go-ahead. Directly reuse the verified EXT_04 layers as in EXT_05, continue same motion model, turn temporary seam emission off while retaining permanent guide lights, and verify full passage exposure without residual panel intrusion or unauthorized pixel changes. No new image generation. Obtain final visual approval; disclose any geometry or layer limitations rather than silently revise.
 - [ ] Exact physical travel, recess clearance, threshold and guide-light geometry remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation and final scale verification remain pending.
+
+
+## 2026-12-04 — EXT_06 Revision 01 approved; exterior opening still sequence complete
+
+- [x] Corrected endpoint and fully open frame approved, including documented visual exceptions. Original failed endpoint is not canon.
+- [x] Independently verified zero aperture overlap, zero unauthorized RGB changes, source and earlier frame checksums and exact changed-pixel mask.
+- [x] All six approved frames, reusable source layers, masks, reports, corrected compositing method and ordered manifest archived in 62-entry verified incremental backup. All prior 54 entries byte-identical. Keep separate earlier 60-entry and 71-entry archives.
+- [ ] Next: matched interior concealed steel door states; verify existing approved corridor/door references and establish authorized edit mask and motion direction before any compositing. Show full canonical prompt and obtain separate go-ahead for each revision; lock approved artwork and reverify outside-mask pixels.
+- [ ] Physical scale/elevation, threshold and recess clearance, guide-light geometry, animation timing, Wave third-pod reference and remaining concealed lift transitions remain pending. Earlier exterior percentages are sequence milestones rather than exact fractions of the corrected endpoint.
