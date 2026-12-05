@@ -51,3 +51,8 @@ Toonville is an anime series. Its visual style is fixed and defined in README.md
 ## Keeping the guide current
 
 When the user adds or changes a character, skin tone, accent colour or style rule, update README.md in the same change, so every future prompt picks it up.
+
+
+## Mandatory anatomical correction overlay — approved 2026-12-05
+
+Follow [toonville-anatomical-overlay](.agents/skills/toonville-anatomical-overlay/SKILL.md) on every uploaded or generated Ozzy visual before approval. Inspect the left thumb-index web dollar tattoo and flush left inner-wrist governor chip, respecting natural concealment. For wrong, visibly missing, mirrored, malformed or uncertain anatomy/placement, provide a separate deterministic correction sketch on an annotated copy (red = wrong; green = verified correct or labelled intended target; dashed blue = concealed; arrow and side label = exact target only when established). Never change original pixels for an inspection overlay, force hidden features into view, or invent uncertain anatomy. Obtain a separate approved canon-compliant prompt for actual edits/generations. Record visibility, defect, intended correction and verdict. Wrong placement is not accepted as anatomically correct.
