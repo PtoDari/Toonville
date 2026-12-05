@@ -897,3 +897,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Diamond District hidden exit — second seam illumination reference (2026-12-04):** User approved the exact resulting image as a visual reference. The closed panel, brief cobalt seam illumination and existing entrance mechanism remain unchanged. The image retains the large crystal but does not establish attachment/travel geometry. Matched-frame pixel verification failed; see README.md. No new story event or design change established.
+
+
+**Diamond District hidden exit — matched illuminated seam state (2026-12-04):** User approved the separate non-generative, pixel-verified closed-panel illuminated seam state after successful biometric recognition. Existing rigid panel, rightward movement, cobalt seam illumination and access rules remain authoritative. No new story event, panel dimensions or crystal attachment established. See README.md for verification and asset record.
