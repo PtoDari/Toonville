@@ -962,3 +962,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] 36-entry consolidated reverse archive verified; all 29 previous entries byte-identical; manifest and final approval record saved. Exterior and corridor-facing archives remain separate.
 - [ ] Next visual reference: Wave frozen in the canonical third pod on the right, counted from the doorway toward the sealed back wall. Inspect/recover exact approved clean containment chamber plate and character references first. Preserve plate lock; full canonical character/compositing prompt and separate user authorization before artwork creation, then result approval. Other seven test subjects remain featureless silhouettes; do not invent identities.
 - [ ] Remaining matched concealed lift and other door transitions, architectural scale/elevation, physical clearances, and animation timing remain pending.
+
+
+## 2026-12-04 — Wave cryogenic stasis character element approved
+
+- [x] Exact clean chamber plate recovered; isolated Wave source approved and archived.
+- [ ] Next: prepare full canonical prompt for localized non-generative chroma key and placement, obtain separate go-ahead; verify transparent edges, pod mask, character scale, glass/fluid occlusion, and protected plate pixels. Preserve the original portrait source. Review and approve the composite before locking as a frame.
+- [ ] Other seven featureless occupants, remaining matched transitions and scale/timing verification remain pending.
