@@ -861,3 +861,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Rigid rightward panel travel, attached crystal, concealed storage recess, stationary rock occlusion and gradual seam-light fade approved.
 - [ ] EXT_03 (25% open) first: prepare full canonical background-only revision prompt and obtain separate authorization; use non-generative compositing, not regeneration of a locked scene. Verify mask and rigid travel continuity. Then separately authorize EXT_04 (50%), EXT_05 (75%) and EXT_06 (100%).
 - [ ] Exact physical clearance and scale remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation, scale verification and backups remain pending.
+
+
+## 2026-12-04 — EXT_03 matched 25% open frame approved
+
+- [x] EXT_03 user-approved and locked; source hashes, changed-pixel mask and zero changes outside authorized envelope independently reverified. Original closed and illuminated seam states unchanged.
+- [x] Approved PNG, reusable layers, compositing method, verification and approval reports archived; 38-entry incremental backup integrity verified, prior 27 entries byte-identical. Retain earlier 60-entry and 71-entry backups separately.
+- [ ] EXT_04 (50% open) next: reuse the exact approved EXT_03 source layers and proposed motion model; prepare complete canonical prompt, obtain separate authorization, use non-generative compositing only, verify zero changed pixels outside mask and visual continuity, and obtain result approval. EXT_05 (75%) and EXT_06 (100%) follow with separate gates.
+- [ ] Perspective travel, threshold and recess clearance, exact physical dimensions and support/guide-light geometry remain unverified. Matched interior states, Wave third-pod reference, other pending transitions, layout/elevation and final scale verification remain pending.
