@@ -891,3 +891,6 @@ This section records the tribe's established culture from the user's answers. It
 
 
 **Diamond District hidden exit — biometric activation visual reference (2026-12-04):** User approved the final close-up showing Ozzy's left palm contacting the rock with localized cobalt blue recognition glow. This is a mechanism demonstration, not a new story event or a permanent requirement to use the left hand. Existing exterior activation sequence and access rules remain authoritative. Character tattoo and implant canon unchanged; see README.md for asset-specific exceptions.
+
+
+**Diamond District hidden exit — illuminated natural rock seam visual reference (2026-12-04):** User approved the separate forward exterior reference depicting the brief cobalt-blue #2F91DB seam illumination after successful biometric recognition, before the rigid concealed rock panel slides right as viewed from outside. The panel is closed and the passage concealed. Existing mechanism, geometry deferrals and access rules remain authoritative. No new story event or route established; see README.md for asset-specific exceptions and continuity limitations.
