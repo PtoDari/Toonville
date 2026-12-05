@@ -846,3 +846,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Exact user-approved generated image archived as an individual reference; original, 1920×1080 resize, approval JSON and 22-entry incremental archive verified, all 19 prior entries byte-identical.
 - [ ] Matched seam revision FAILED: image-generation tool regenerated scene instead of authorized non-generative composite; 99.9298% of left 60% pixels differ. Original locked plate checksum unchanged. Correct via separately authorized non-generative local compositing, verify zero changes outside the approved edit envelope and obtain result approval. Do not regenerate the scene.
 - [ ] Matched partially and fully open exterior states, matched interior door states, Wave third-pod reference, other pending transitions, passage layout/elevation and final scale verification remain pending. Retain earlier 60-entry and 71-entry backups separately.
+
+
+## 2026-12-04 — Pixel-locked illuminated seam state approved
+
+- [x] Corrected prior matched-state failure using non-generative localized compositing. User explicitly approved exact 1920×1080 output; zero pixels changed outside the authorized envelope; original closed plate checksum unchanged; actual changed-pixel mask verified.
+- [x] Approved PNG, both masks, original verification report and updated approval record archived in 27-entry incremental backup; all previous 22 entries byte-identical.
+- [ ] Matched partial and fully open exterior door states next. Verify rigid panel movement to viewer's right and account for the large crystal without disappearance; exact panel dimensions, attachment and travel geometry remain TBD. Establish a physically coherent motion layout and obtain separate authorization for each edit/revision; preserve locked source and zero changes outside authorized mask. Do not regenerate locked scene.
+- [ ] Matched interior door states, Wave third-pod reference, other pending transitions, passage layout/elevation and final scale verification remain pending. Keep earlier 60-entry and 71-entry backups separate.
