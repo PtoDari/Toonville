@@ -2401,3 +2401,13 @@ User explicitly approved REV_04 on 2026-12-04. Exact approved REV_02 layers reus
 - Approved PNG `Toonville_REV04_75pct_Open_APPROVED_1920x1080.png`, SHA-256 `7579a6b0e5acd2cb2e18a7ed232645a9857ea8b88175f69bd907b2f8e5c1ac90`.
 - Approval record SHA-256 `d14eea97366cd688e3d69b445633b5474ab2b5823f551e00c143b3eed7c8e21d`.
 - Verified archive `Toonville_Reverse_Door_REV04_CANON_Backup.zip`, 29 entries, 27,570,110 bytes, SHA-256 `603c2a520a21958a54ca74e3861d3f49a15b08d9a79824a867c953d2c5fa9b5f`; all 23 prior entries byte-identical, six new entries verified. Earlier separate archives retained; binaries not uploaded to GitHub.
+
+
+### Lebensborn passage-facing door — REV_05 approved; five-state reverse sequence complete (2026-12-04)
+
+User explicitly approved REV_05 on 2026-12-04 and requested finalization of the complete passage-facing reverse door sequence. All five approved 1920x1080 states independently reconstructed pixel-identically from exact REV_02 layers, with 0/21/42/63/84 px viewer-left travel, 0/2,583/5,166/7,749/10,332 visible aperture pixels, fixed (1252,625)-(1336,748) half-open bounds. REV_05 has zero panel overlap, 10,332 changed RGB pixels, 99.50173611111111% unchanged, zero outside-aperture and foreground-floor changes, zero changes to prior exposed corridor pixels. Approved PNG byte-identical to review. Previously accepted JPEG registration, lighting/gloss exceptions, and unverified physical threshold, recess, dimensions and junction remain. No new story event or timing established.
+
+- Approved PNG `Toonville_REV05_100pct_Open_APPROVED_1920x1080.png`, SHA-256 `fe172dddc3b958d17bdb30f4865ad17b214f5451c1d056ac805166546d40f57d`.
+- Approval record `Toonville_REV05_Approval_Record.json`, SHA-256 `7810a524f1d0a5bd02e46107562775e5b69440d43803b2a7c944a6b08f19cc5c`.
+- Sequence manifest `Toonville_Reverse_Door_Sequence_Manifest.json`, SHA-256 `46b58adf7ade6b6696181e687d030deeae24accad9416c4ae33acac79d6472d7`.
+- Verified `Toonville_Reverse_Door_Complete_CANON_Backup.zip`, 36 entries, 30,984,128 bytes, SHA-256 `1ff502eceea55c42d8b3b73e9e663f7592e2d36c777b9e409df9124db604ca1a`; all 29 previous entries byte-identical, all five approved frame hashes verified. Earlier archives retained separately. PNG binaries not uploaded to GitHub.
