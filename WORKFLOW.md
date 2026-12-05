@@ -909,3 +909,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, exact reusable layers, masks, method and verification/approval records archived in 77-entry incremental backup; all prior 67 entries byte-identical. Retain separate earlier archives.
 - [ ] INT_03 (50%) next: full canonical background-only prompt and separate go-ahead required. Directly reuse INT_02 Revision 01 approved layers and fixed aperture; translate the single slab rightward 70 projected pixels, clip behind stationary wall. Preserve the exact underlay, surrounding walls, ceiling, floor and reflections. Verify zero changed pixels outside aperture/envelope, exact source hashes, and result approval. INT_04 (105 px, 75%) and INT_05 (140 px, fully open) follow with separate approvals.
 - [ ] Physical dimensions, recess clearance, threshold and reverse junction remain unverified. Reverse-side matched states, Wave third-pod reference, remaining transitions, scale/elevation and timing remain pending.
+
+
+## 2026-12-04 — INT_03 50% open approved
+
+- [x] INT_03 approved and locked; exact reconstruction, source hashes, zero outside-aperture/envelope/floor changes and full-clearance endpoint independently verified.
+- [x] Approved PNG, approval/verification records, mask, method and detail crop archived in verified 83-entry incremental backup; all prior 77 entries byte-identical. Retain separate earlier archives.
+- [ ] INT_04 (75%) next: prepare full canonical background-only prompt and obtain separate go-ahead. Directly reuse exact INT_02 Revision 01 layers; translate rigid slab rightward 105 projected pixels, revealing 21,525 aperture pixels. Preserve fixed aperture, underlay, stationary wall, ceiling, floor and reflections. Verify zero outside-aperture/envelope changes, exact source hashes and result approval. INT_05 (140 px, fully open) follows separately.
+- [ ] Physical dimensions, threshold alignment, recess clearance, reverse junction, reverse-side matched states, Wave third-pod reference, remaining transitions, scale/elevation and timing remain pending.
