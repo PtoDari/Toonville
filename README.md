@@ -2355,3 +2355,12 @@ User explicitly approved INT_03 including documented visual limitations on 2026-
 - Approved PNG `Toonville_INT03_50pct_Open_APPROVED_1920x1080.png`, SHA-256 `0a2828b214e26b69be619802931ac3c70e877ad8db9e8d3ddf4834236c0567c4`.
 - Approval record `Toonville_INT03_Approval_Record.json`, SHA-256 `8516aca753206c2382461a789e17d8436d97a1c122c1c375f19476bfe90b1b00`.
 - Verified incremental archive `Toonville_Hidden_Exit_INT03_CANON_Backup.zip`, 83 entries, 106,996,847 bytes, SHA-256 `136187992fcc193c8bec585248dfcd54f7c6ca376676f11f9063cfba60311c95`; all 77 prior entries byte-identical, six new files verified (approved frame, approval/verification records, changed-pixel mask, compositing method and detail crop). Earlier separate archives remain separate. PNG binaries not uploaded to GitHub.
+
+
+### Lebensborn interior concealed steel door — INT_04 Revision 01 approved (2026-12-04)
+
+User explicitly approved INT_04 Revision 01 on 2026-12-04, including the documented visual limitations. The first INT_04 draft failed exact underlay reuse and is not canon, despite its misleading APPROVED filename. Twelve original interior PNGs were recovered byte-identically against recorded SHA-256 hashes after earlier archives were unavailable. The corrected 75% state uses those exact INT_02 Revision 01 layers, with 105 px rightward projected rigid translation in fixed aperture (890,539) to (1030,744), half-open bounds. 21,525 passage pixels visible, 7,175 panel overlap, 28,678 changed pixels, 98.61699459876543% unchanged, zero changes outside aperture/envelope. Approved PNG byte-identical to review. No new illumination, floor reflections or source relighting. Existing brighter cyan guide lights and glossy passage floor are frame-specific exceptions; physical dimensions, threshold, recess clearance and actual junction geometry remain unverified.
+
+- Approved PNG `Toonville_INT04_Revision01_75pct_Open_APPROVED_1920x1080.png`, SHA-256 `af7cbf2e8f6c7ca885a9869fd58386df440d73876d01f00598d31ac4a63f567f`.
+- Approval record `Toonville_INT04_Revision01_Approval_Record.json`, SHA-256 `a43217c3e41c42ad1719edce326bf813c41196890fb0e5d4ee3aa7a48cf0103e`.
+- Verified recovered interior backup `Toonville_Hidden_Exit_INT04_CANON_Backup.zip`, 19 entries, 42,310,886 bytes, SHA-256 `9e40ae20ae0f97dc2d1eee7436bfcbd3d4e06ead20064a6cc3990dbc11fda48c`. Based on the 13-entry exact recovery set plus six new entries; not a replacement for the unavailable full 83-entry archive. PNG binaries not uploaded to GitHub.
