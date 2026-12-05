@@ -954,3 +954,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] 75% reverse-side state approved, exact layers and earlier states verified, all protected pixels unchanged. Verified 29-entry archive retains all 23 prior entries byte-identically.
 - [ ] REV_05: show complete canonical background-only prompt and get separate authorization. Reuse exact approved REV_02 layers, translate panel 84 projected px left; expose all 10,332 aperture pixels, zero overlap. Verify prior states, source hashes, unchanged previously exposed corridor pixels, zero outside-aperture and foreground floor changes. Explicit result approval before locking and archiving complete five-state reverse sequence.
 - [ ] Previously documented physical geometry and timing limitations remain; continue to next outstanding checklist item after sequence approval.
+
+
+## 2026-12-04 — REV_05 approved; reverse-side sequence complete
+
+- [x] All five reverse states approved and locked; exact source hashes, frame reconstructions, full clearance, zero outside-aperture/floor changes and unchanged previously exposed pixels verified.
+- [x] 36-entry consolidated reverse archive verified; all 29 previous entries byte-identical; manifest and final approval record saved. Exterior and corridor-facing archives remain separate.
+- [ ] Next visual reference: Wave frozen in the canonical third pod on the right, counted from the doorway toward the sealed back wall. Inspect/recover exact approved clean containment chamber plate and character references first. Preserve plate lock; full canonical character/compositing prompt and separate user authorization before artwork creation, then result approval. Other seven test subjects remain featureless silhouettes; do not invent identities.
+- [ ] Remaining matched concealed lift and other door transitions, architectural scale/elevation, physical clearances, and animation timing remain pending.
