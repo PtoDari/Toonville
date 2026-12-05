@@ -2392,3 +2392,12 @@ REV_02 and its registered corridor underlay explicitly approved on 2026-12-04; R
 - REV_02 approved PNG `Toonville_REV02_25pct_Open_APPROVED_1920x1080.png`, SHA-256 `e0c5ef118032ee76e049b809e525aa992f3e0cda1e1aa396d0a8cd5cf26118de`; approval record SHA-256 `e6f933cfd0f4ccd6bfac83f2012d910d78cf58eafbd2e510871660b4dbd3f86a`.
 - REV_03 approved PNG `Toonville_REV03_50pct_Open_APPROVED_1920x1080.png`, SHA-256 `8fafaf30679abdb4a1bdb47b0c289904d913d780f046453660ebb5ea1959e04c`; approval record SHA-256 `d8d00b1b3db71b0cf23fb4a2b48bc400fbd5d5727c42682bb7e4191545c2117c`. Removed invalid self-referential report hash from copied approval metadata; original review report and all artwork preserved.
 - Verified consolidated reverse-side archive `Toonville_Reverse_Door_REV03_CANON_Backup.zip`, 23 unique entries, 24,160,282 bytes, SHA-256 `39b1125ad0ab4d0331b8fa5c6a65ca8fd02601ca66627312a450b4c6813bd57f`. All prior reverse layout and review archive entries preserved byte-identically; separate earlier archives retained. PNG binaries not uploaded to GitHub.
+
+
+### Lebensborn passage-facing door — REV_04 approved (2026-12-04)
+
+User explicitly approved REV_04 on 2026-12-04. Exact approved REV_02 layers reused with 63 projected pixels leftward travel, 7,749 exposed corridor pixels and 2,583 remaining panel pixels in the fixed 84x123 aperture. Independent verification matched all source/output hashes and all four state reconstructions, with 10,313 changed RGB pixels (99.50265239197532% unchanged), zero outside-aperture changes, zero foreground floor changes, zero changes to previously exposed corridor pixels. Endpoint remains 84 px (123 overlap pixels at 83 px). Approved PNG byte-identical to review. Previously accepted JPEG registration, lighting/gloss exceptions and unverified physical doorway, threshold, recess and junction geometry remain unchanged. No new story or timing established.
+
+- Approved PNG `Toonville_REV04_75pct_Open_APPROVED_1920x1080.png`, SHA-256 `7579a6b0e5acd2cb2e18a7ed232645a9857ea8b88175f69bd907b2f8e5c1ac90`.
+- Approval record SHA-256 `d14eea97366cd688e3d69b445633b5474ab2b5823f551e00c143b3eed7c8e21d`.
+- Verified archive `Toonville_Reverse_Door_REV04_CANON_Backup.zip`, 29 entries, 27,570,110 bytes, SHA-256 `603c2a520a21958a54ca74e3861d3f49a15b08d9a79824a867c953d2c5fa9b5f`; all 23 prior entries byte-identical, six new entries verified. Earlier separate archives retained; binaries not uploaded to GitHub.
