@@ -976,3 +976,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Correct third right pod composite explicitly approved; original sources, exact reviewed frame and layered backup verified. Earlier unauthorized generated second-pod result rejected.
 - [ ] Next: seven featureless test subjects, with no distinct identities or character designs. Reuse approved anonymous silhouette artwork as localized non-generative elements; verify available source(s), propose masks for L1-L4 and R1/R2/R4, retain Wave and all surroundings exactly, show full canonical prompt and obtain separate authorization and result approval. Do not import old pod-room architecture or lighting.
 - [ ] Remaining matched transitions, architectural scale and timing verification pending.
+
+
+## 2026-12-04 — Full containment chamber occupancy frame approved
+
+- [x] All eight pods occupied; Wave's correct third-right-pod reference and seven featureless subjects approved. Exact prior frame and protected pixels verified; 42-entry layered archive saved.
+- [ ] Next outstanding matched transition: concealed ground-floor lift. Recover exact approved closed-panel production plate and separate approved open-state reference; inspect approved foreground right-wall bay and lift interior. Open reference is not a matched animation frame. Propose motion direction, authorized aperture and occlusion; unresolved mechanism details require user approval before compositing. Preserve existing staff-only key-card access and no public-side indicator/button. Full canonical prompt and separate go-ahead for every new artwork edit.
+- [ ] Other matched door transitions, architectural scale/elevation, physical clearances and animation timing remain pending.
