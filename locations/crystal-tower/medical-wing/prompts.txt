@@ -7,6 +7,134 @@ Environment: thin tinted lines, never black, light hatching; slightly desaturate
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
 
+## Generation and canon approval — 2026-11-26
+The draft above records the user's intended current shonen-style prompt, not the exact generation sent. The user said “Generate” after ChatGPT presented a modified prompt; ChatGPT used the earlier `Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.` line in error, retained the environment, camera and Night lines and the quiet windowless interior subject, and did not use the planned Higgsfield settings. The user explicitly replied “Canon” to the resulting single image. Preserve this approval for the exact image only; do not adopt the old line for new prompts. The live README's current shonen master style line remains unchanged. Actual platform: ChatGPT image generation; generator ID `ea138f11-36e7-4b1e-a620-b8d51ac97212`; no seed or exact model settings exposed; no reference images. Original: `medical-wing-wide-night-canon.png`, 1672×941, SHA-256 `559a67c83be3c13b63c8c92a93bbe114f98d8e47a540620861ceb868c6bdd347`. Separate 1920×1080 non-generative resize: `medical-wing-wide-night-1920x1080.png`, SHA-256 `b934eb9176c0797af76fa0180f8c9bf88e1579b0e874c81aa7200c742eb605a3`. Warm-white highlight sampled from nearest lamp: `#FEFAE9`. Original and derivative retained in production storage; binary upload to GitHub not verified. Reverse angle was subsequently approved; see the separate record below. See README for image limitations.
+
+## Reverse angle — generation and canon approval (2026-11-26)
+User approved the following displayed prompt by saying “Generate”, then explicitly approved the resulting image by saying “Canon”. Platform: ChatGPT image generation; generator ID `68bd56e0-c81f-4594-96df-127a6582c3dd`; exact internal sent prompt, seed and model settings not exposed. Intended visual reference: previous canon establishing view in the conversation; reference attachment details not exposed. Output: 1672×941 RGB PNG. Exact original `medical-wing-reverse-night-canon.png`, SHA-256 `c9dc57ebbe88ed421198c29ecca6ef7c47ad14db0c2cceea625c481e03da0e56`. Separate 1920×1080 non-generative Lanczos resize `medical-wing-reverse-night-1920x1080.png`, SHA-256 `0b6023ddadc6550601e493b468bf887b80667ed373f9915285dfefcb30077e92`. Both files are stored in this folder, byte for byte, since 2026-11-27, when the user sent the original to this project. See README for visual differences; this approval does not alter earlier artwork or the written design.
+
+Displayed approved prompt:
+Reverse-angle establishing wide shot of the empty medical wing in the hidden basement of the Crystal Tower, at night. Camera positioned low in front of the closed sliding steel corridor door on the right end wall, looking along the length of the room toward the opposite end wall. Reconstruct the same approved room from the opposite camera position, not a mirrored image. A quiet moment, with no people anywhere. Indoors, with no windows and no rain inside.
+
+The room is 20 m wide and 12 m deep, with a ceiling 4.5 m high. Its walls and ceiling are cool blue steel panels #4E7498, with vented ceiling ducts.
+
+Four narrow steel operating tables stand in a straight row down the middle of the room, each on a single central pedestal in cool blue steel #4E7498, with a thin pale padded top. Above each table hangs one large round surgical lamp on a jointed ceiling-mounted steel arm, glowing a harsh clinical warm white #FEFAE9. Exactly four surgical lamps illuminate the main room.
+
+Along the viewer's left wall are four separate glass-fronted holding cells, each approximately 2.5 m wide and 3 m deep. Their glass fronts extend from floor to ceiling in steel frames. Each has a narrow sliding glass door, a single steel bench against its back wall and one white ceiling light panel. All cells are empty.
+
+Along the viewer's right wall are four separate steel laboratory benches #4E7498, each 91 cm high, with pale worktops and storage shelves underneath. Above each bench hangs one wide flat monitor in a thin steel frame, its screen blue #204590, displaying pale graphs and vitals without lettering.
+
+Two benches and their monitors stand on each side of a central 3 m wide doorless opening extending from floor to ceiling. The opening leads directly onto the balcony gallery, with glass panels in a steel railing overlooking the containment chamber below, which glows faintly pale powder blue #A8CEE0.
+
+Tall glass-fronted supply cabinets containing medical instruments line the far end wall. Matching cabinets flank the corridor door behind the camera.
+
+The glossy pale blue floor #7190BB reflects the surgical lamps, monitors and glass partitions. Maintain the approved architectural geometry, furniture designs, lighting, materials and proportions. No additional doors, windows, equipment, people, lettering, signs, labels or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## Files stored in this folder — 2026-11-27
+medical-wing-wide-night.png
+The user's copy of the canon original, sent to this project and approved again by the user on 2026-11-27, at 1672x941, stored unchanged. SHA-256 afb064b304b0febdfef8bdd86076136067ccff0e777631b77269e765c8a5840d. Its file bytes differ from medical-wing-wide-night-canon.png (559a67c8...), because metadata was added to it, but its pixels are the same: resizing it to 1920x1080 with a Lanczos filter reproduces medical-wing-wide-night-1920x1080.png byte for byte.
+
+medical-wing-wide-night-1920x1080.png
+The 1920x1080 non-generative resize recorded above, byte for byte: SHA-256 b934eb9176c0797af76fa0180f8c9bf88e1579b0e874c81aa7200c742eb605a3.
+
+## Gallery overlook — corrected image canon approval (2026-11-26)
+First gallery draft (generation ID `655be318-8dfe-41c0-b2a1-d84794f7e427`) was reviewed, with foreground control-panel and lift positions and apparent gallery height flagged. User agreed to a correction, approved the displayed correction prompt with “Generate”, then explicitly said “Canon” to the second image (generation ID `f9e610f6-d279-4170-99c8-7507210f973a`). First draft is not canon. Platform: ChatGPT image generation; exact internal prompt, reference-attachment details, seed and model settings not exposed. Original approved PNG `medical-wing-gallery-night-canon.png`, 1672×941 RGB, SHA-256 `e21668ca514c1e6588d6a4e815286ac8f6da58b58b9a7472cfaa1d33ae7ef645`; separate 1920×1080 Lanczos derivative `medical-wing-gallery-night-1920x1080.png`, SHA-256 `4d09ffcd8d7430696a6deeca7d8581972b3bb733231c58ab7ab71d6cd5c0ab52`. Both are stored in this folder, byte for byte, since 2026-11-27. See README for remaining view-specific differences; written geometry and prior canon remain unchanged.
+
+Displayed approved correction prompt:
+Correct the supplied draft gallery overlook image of the Lebensborn containment chamber.
+
+Raise the camera viewpoint to the medical wing's established elevated gallery, whose underside is 4 m above the containment chamber floor. Look downward over the existing glass railing toward the sealed back wall. Make the difference in floor elevation unmistakable.
+
+Maintain the chamber's established dimensions: 20 m wide, 30 m deep and 9 m high.
+
+Remove the incorrectly positioned control panel from the foreground left wall. Place the established containment control panel and bypass controller dock on the left wall beside the fourth pod, near the sealed back wall.
+
+Remove the incorrectly positioned lift door from the foreground right wall. Relocate the closed sliding steel lift door to the right wall near the back corner, opposite the containment control panel. The door is 2.44 m tall and 1.52 m wide, in cool blue steel #4E7498.
+
+Preserve exactly eight cryogenic pods, four along each side wall, glowing pale powder blue #A8CEE0, with violet light strips #8D58CF, blue console screens #204590 and lavender panels #646CA0.
+
+Preserve exactly eight small circular recessed pale-yellow ceiling lights #FFFFDB, one above each pod.
+
+Preserve the cool blue steel walls #4E7498, glossy pale blue floor #7190BB, central navy floor grates #081D36, sealed back wall #2A5177, vented ceiling ducts and established glass gallery railing.
+
+Wave's pod remains the third pod on the right, counted from the front entrance. Occupants remain visually obscured.
+
+Quiet nighttime atmosphere. Windowless underground interior. No people outside the pods, no rain inside, no additional architectural elements, lettering, signs or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## Holding cell close-up — canon approval (2026-11-26)
+User approved generation by saying “Generate” and approved the exact result by saying “Canon”. Platform: ChatGPT image generation; generation ID `f9c3f7f9-25f3-4201-a9a4-92a5e3b4c784`. Exact internal prompt, seed, model settings and reference attachment details not exposed. Intended references: approved medical wing wide and reverse views. Original `medical-wing-holding-cell-night-canon.png`, 1672×941 RGB, SHA-256 `dbf0571d2d60db55c0b736461c887a6179a4f63dea416726e59dc80d714af057`; separate Lanczos resize `medical-wing-holding-cell-night-1920x1080.png`, SHA-256 `d643a87c75f20bc95b6fa760f0ff62e3faeadc56e0bcb1f0fe16c05049ed9386`. Both are stored in this folder, byte for byte, since 2026-11-27. See README for limitations; this approval does not alter the written cell specifications or other assets.
+
+Displayed approved prompt:
+Establishing close-up of one empty holding cell inside the medical wing of the Crystal Tower, at night. Camera positioned slightly low outside the closed glass sliding door, looking directly into the cell. Match the established medical wing reference images and preserve the written architectural specifications.
+
+The holding cell is approximately 2.5 m wide and 3 m deep. Its entire front consists of floor-to-ceiling transparent glass panels in a steel frame, with a narrow sliding glass door set into the front. The door remains closed and locks from the medical wing side only.
+
+The interior walls are cool blue steel panels #4E7498. A single narrow steel bench in the same cool blue steel #4E7498 stands along the back wall.
+
+One white ceiling light panel illuminates the bare interior. The glossy pale blue floor #7190BB reflects the ceiling light softly.
+
+The glass front reflects the medical wing's warm-white surgical lamps #FEFAE9 and surrounding supply cabinets while remaining transparent enough to see the entire cell interior clearly.
+
+Keep the surrounding medical wing consistent with its approved establishing and reverse-angle views.
+
+Quiet, sterile and clinical atmosphere. Empty holding cell. No people, beds, additional furniture, equipment, windows, exterior views, rain, lettering, signs, labels or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: close-up, the subject filling the frame, long lens, slightly low angle, no distortion; background soft, matching the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## Overhead floor layout — canon approval (2026-11-26)
+User approved the displayed prompt by saying “Generate” and explicitly approved the exact image by saying “Canon”. Platform: ChatGPT image generation; generation ID `e3e1d897-7466-494c-b72e-acb995638915`. Exact internal prompt, seed, reference attachment details and model settings are not exposed. Intended references: all four earlier approved medical wing views. Original `medical-wing-overhead-night-canon.png`, 1672×941 RGB, SHA-256 `e42fe13da9f3a5cdbb30c3499972eaf47b16a78a8f30ab380341dd840192260e`; separate 1920×1080 Lanczos derivative `medical-wing-overhead-night-1920x1080.png`, SHA-256 `2d61946452975912554e73eeb3ddfd855afff50075d7125a1fec85f890082ce3`. Both are stored in this folder, byte for byte, since 2026-11-27. The cutaway depicts extra equipment, lights and an apparent additional door, and does not establish a surveyed geometry or new architectural features. See README for known differences. Five recommended visual references now individually approved, not overall backdrop or shot plate approval.
+
+Displayed approved prompt:
+Direct overhead architectural floor-layout view of the empty medical wing in the hidden basement of the Crystal Tower, at night. The camera looks vertically downward into the entire room in a roofless architectural cutaway, without perspective distortion. Quiet reactive state. Match the approved establishing, reverse-angle, gallery and holding cell references.
+
+The medical wing is a rectangular room measuring 20 m wide and 12 m deep, with a 4.5 m ceiling. Cool blue steel walls #4E7498 and glossy pale blue flooring #7190BB.
+
+Orient the gallery wall at the top of the image, the holding cell wall at the bottom, the supply cabinet end wall on the left and the corridor entrance end wall on the right.
+
+Four narrow steel operating tables #4E7498 with pale padded tops and single central pedestals stand in one straight row down the middle of the room, with clear walking aisles beside them.
+
+Four separate steel laboratory benches stand against the gallery-side wall, two on each side of its central 3 m wide doorless opening. Each bench has one blue monitor #204590 mounted above it.
+
+Beyond the opening is the existing balcony gallery, extending across the full 20 m width of the containment chamber's front wall and projecting 3 m over the chamber below. Its outer edge has transparent glass panels in a steel railing.
+
+Four separate holding cells stand along the opposite long wall, each approximately 2.5 m wide and 3 m deep. Each has a floor-to-ceiling glass front, a narrow sliding glass door and one steel bench against its rear wall.
+
+Tall glass-fronted steel supply cabinets line both short end walls. The closed sliding steel corridor door, 2.44 m tall and 1.52 m wide, stands between the cabinets on the right end wall.
+
+Use an architectural cutaway with the ceiling omitted so the floor layout and all four operating tables remain unobstructed. Ceiling-mounted surgical lamps and holding-cell light panels remain part of the established room design but are outside this cutaway representation.
+
+Maintain the established geometry, colours, materials and furniture designs. Clean architectural presentation with the entire floor layout visible. No people, additional rooms, doors, furniture, windows, rain, lettering, dimension labels, signs or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## MW-01 precision vector blueprint — approval (2026-11-26)
+The first generated AI blueprint (generation ID `3c874587-262b-4c14-ad23-e1f925a5e8ed`) was not approved: incorrect 4 m room ceiling, reversed gallery camera, unapproved measurements, no editable geometry. User authorized a vector correction by saying “Generate”, then explicitly approved the resulting MW-01 vector reference by saying “Approved”. It was built using exact metric vector geometry, not image generation; nominal written dimensions, counts and orientations verified. Provisional equipment footprints and coordinates remain TBD. The technical sheet uses the established palette without cinematic shading or film grain. The original four source files and their labels remain unchanged. See `blueprints/MW-01_CANON_APPROVAL_2026-11-26.md` for scope and hashes. No additional story or art changes approved.
+
+## MW-01 camera and movement reference — approval (2026-11-26)
+User approved the displayed technical production specification with “Generate” and the completed vector reference with “Approved”. No image generation was used. Original blueprint and its coordinate record retained unchanged. Camera IDs A–E and routes R01/R02 are approved as planning references, not surveyed physical geometry, shot plates or story actions. See `blueprints/MW-01_CAMERA_MOVEMENT_CANON_APPROVAL_2026-11-26.md` for exact coordinates, scope and checksums. Original four files are preserved with their historical draft labels; camera heights, focal lengths, character/rig clearance and exact furniture spacing remain TBD. Technical drawing uses the established palette without cinematic effects.
+
+## MW-01 final location approval — 2026-11-26
+User explicitly replied “Approved” to the final seven-reference continuity audit. The complete medical wing location design is approved at location-design level; all original references, known differences, rejected drafts and unresolved measurements remain unchanged. No generation or image editing took place. Specific shot plates, reactive states and the series-wide backdrop gate remain separate. See `MW-01_FINAL_LOCATION_APPROVAL_2026-11-26.md` for the historical audit and dated decision.
+
+== Synced from PtoDari/Toonville's main branch, 2026-12-05 ==
+The records below were made in other work and copied here word for word when the two repos were matched at the user's request.
+
 2026-12-04 — Forward establishing view: current prompt authorized and artwork approved. Earlier draft above retained as historical record; its old style and planned Higgsfield settings are superseded. Actual generator: ChatGPT image generation, one 1672×941 RGB PNG, seed and internal settings unavailable. Production version: 1920×1080 Lanczos resize. See README.md for approved filenames, checksums, visual exceptions and sampled lamp colour. The authorized prompt text (paragraph breaks normalized):
 Establishing wide shot of the empty medical wing in the hidden basement of the Crystal Tower in Daiya, a clinical laboratory, at night, seen from low in front of the supply cabinets on its left end wall, looking along the length of the room to its right end wall. A quiet moment, with no people anywhere. Indoors, with no windows and no rain inside. The room is 20 m wide and 12 m deep, with a ceiling 4.5 m high; its walls are cool blue steel panels #4E7498, and its ceiling is the same steel panels with vented ducts. Down the middle of the room, four narrow steel operating tables stand in a row, each on a single central pedestal, in the same cool blue steel #4E7498, with a thin pale padded top. Over each table hangs one large round surgical lamp on a jointed steel arm mounted on the ceiling, glowing a harsh, clinical warm white; the four lamps are the only lights on the room's ceiling and its main light. Along the left long wall stand four long steel lab benches in the same cool blue steel, at counter height, with pale work tops and shelves underneath, two on each side of a wide doorless opening in the middle of that wall, about 3 m wide and running from floor to ceiling, which opens straight onto a balcony gallery with a railing of glass panels in a steel frame; beyond the railing, the open space of a large room below glows faintly pale powder blue #A8CEE0. Above each bench hangs one wide flat monitor in a thin steel frame, its screen blue #204590, showing pale graphs and vitals readouts with no lettering. Along the right long wall, four bare holding cells stand side by side, each about 2.5 m wide and 3 m deep, with glass fronts running from floor to ceiling in a steel frame, each with a narrow sliding glass door set into its front; inside each cell is only a narrow steel bench along its back wall, lit by one white ceiling panel. At the far end, in the right end wall, a closed sliding steel door 2.44 m tall and 1.52 m wide, in the same cool blue steel #4E7498, stands between tall supply cabinets in the same steel, with glass doors and instruments visible inside; matching cabinets line the near end wall behind the camera. The glossy pale blue floor #7190BB mirrors the surgical lamps, and the cells' glass fronts and the gallery's glass railing mirror the lamps and the cabinets. Cool blue steel and glass, clinical and still; no lettering, signs, labels or captions anywhere.
 Single cinematic 16:9 establishing composition.

@@ -1,0 +1,295 @@
+{
+  "source_sha256": {
+    "Intro_Space_GoldLepus_V02_DRAFT_1920x1080.png": "e9da6567a22e94be56a2b7fd4ccc9fe496ecdff52efa5ad8b3e6fda7d85ffb26",
+    "Intro_Paragraph01_GoldLepus_V03_APPROVED_1920x1080.png": "70087ec44c5409bf741899ae23ed69f8daa687655de1b629d47e7baf1980eb70",
+    "Intro_Paragraph01_Text_V03_DRAFT.png": "7d370b3997d0866b7f885a7e387077b7f1d4f3bce9cdc2e3466f97d08915dea4",
+    "Intro_Lepus_Gold_V02_Overlay_DRAFT.png": "1b933ba1a558958a946dd2d0f3bf2fee07ebf23ff0fd0edfdbf582d28f5eebbb",
+    "ozzy_the_lost_starchild.png": "3ee1b6752116f969801b835b6350f0dcfef1e74136d610c25324b93bc586906d"
+  },
+  "all_sources_unchanged": true,
+  "original_card_byte_identical": true,
+  "all_cards_outside_text_alpha_pixel_identical": true,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "typography": "URW Gothic Demi, 40 px, tracking 5.8 px, horizontal scale 111%, baseline spacing 65 px; V03 settings; wrapping newly fitted by paragraph",
+  "title": "Proposed constellation line-and-star typography based on prior title concept; gold symbol stays unchanged. Separate approval required.",
+  "notes": "Existing faint reconstruction artifacts retained. No video or audio; durations pending narrator. All cards except P01 are drafts.",
+  "cards": [
+    {
+      "card": 1,
+      "status": "APPROVED",
+      "text": "Long ago, throughout the cosmos, interplanetary travel and off-world communication were essential to keeping the galaxy intact.",
+      "line_breaks": [
+        "LONG AGO, THROUGHOUT THE COSMOS,",
+        "INTERPLANETARY TRAVEL AND OFF-WORLD",
+        "COMMUNICATION WERE ESSENTIAL TO",
+        "KEEPING THE GALAXY INTACT."
+      ],
+      "frame": "Frames/Intro_P01_V03_APPROVED_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P01_V03_APPROVED_Text.png",
+      "sha256": "70087ec44c5409bf741899ae23ed69f8daa687655de1b629d47e7baf1980eb70",
+      "mask_sha256": "62cd1bde6a9c314feef33c078eb0852da15994f221243826a9661d696abbe1af",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 17
+    },
+    {
+      "card": 2,
+      "status": "DRAFT",
+      "text": "Many planets existed in harmony and cohesion. Each planet was assigned a Guardian, whose sole purpose was to protect their world and strive to be among the strongest and most forward-thinking throughout the galaxies.",
+      "line_breaks": [
+        "MANY PLANETS EXISTED IN HARMONY AND",
+        "COHESION. EACH PLANET WAS ASSIGNED A",
+        "GUARDIAN, WHOSE SOLE PURPOSE WAS TO",
+        "PROTECT THEIR WORLD AND STRIVE TO BE",
+        "AMONG THE STRONGEST AND MOST",
+        "FORWARD-THINKING THROUGHOUT THE",
+        "GALAXIES."
+      ],
+      "frame": "Frames/Intro_P02_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P02_V03_DRAFT_Text.png",
+      "sha256": "52d92a3a432967374c437836db64eee004f73ea97f11046cf25358cfe363eee2",
+      "mask_sha256": "a29524666194fa80b343f2e3fc648c4185b80bac5623299a61b512637524f42a",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 34
+    },
+    {
+      "card": 3,
+      "status": "DRAFT",
+      "text": "However, not all planets shared these philosophies or possessed the resources necessary to remain intact or hospitable.",
+      "line_breaks": [
+        "HOWEVER, NOT ALL PLANETS SHARED THESE",
+        "PHILOSOPHIES OR POSSESSED THE",
+        "RESOURCES NECESSARY TO REMAIN INTACT",
+        "OR HOSPITABLE."
+      ],
+      "frame": "Frames/Intro_P03_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P03_V03_DRAFT_Text.png",
+      "sha256": "b61fff6d6ab562e733372789fcc146ac33e6022ada798e0ea8839cbb01c66fa0",
+      "mask_sha256": "40daff5a18a39107b6bafa4ddf43449e21c45b511600131542e926990e2c530a",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 17
+    },
+    {
+      "card": 4,
+      "status": "DRAFT",
+      "text": "Colonization, subjugation and greed plagued entire worlds, making unified understanding and civil discourse nearly impossible.",
+      "line_breaks": [
+        "COLONIZATION, SUBJUGATION AND GREED",
+        "PLAGUED ENTIRE WORLDS, MAKING UNIFIED",
+        "UNDERSTANDING AND CIVIL DISCOURSE",
+        "NEARLY IMPOSSIBLE."
+      ],
+      "frame": "Frames/Intro_P04_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P04_V03_DRAFT_Text.png",
+      "sha256": "90289b6f05a3afd35563c18685a2bf2af744ce3dc9a55563d070b5f30ce13839",
+      "mask_sha256": "417f2c95df2e1aa2b9fb6909152cbaa472d12a1a81ca0b24f18de75849650eb6",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 15
+    },
+    {
+      "card": 5,
+      "status": "DRAFT",
+      "text": "War planets emerged with one sole purpose: to conquer other worlds and extract their resources.",
+      "line_breaks": [
+        "WAR PLANETS EMERGED WITH ONE SOLE",
+        "PURPOSE: TO CONQUER OTHER WORLDS",
+        "AND EXTRACT THEIR RESOURCES."
+      ],
+      "frame": "Frames/Intro_P05_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P05_V03_DRAFT_Text.png",
+      "sha256": "591a67a776ffc6aff74ef450595ab6d765b0c9791efe5a09883d7f8147ddaa83",
+      "mask_sha256": "0b4199e2bdb261d4fd9da15e00c845c1232017c20280a6ae316eeb30762d466d",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 15
+    },
+    {
+      "card": 6,
+      "status": "DRAFT",
+      "text": "One millennium, a precious time relic was stolen and used to wreak havoc throughout multiple galaxies.",
+      "line_breaks": [
+        "ONE MILLENNIUM, A PRECIOUS TIME RELIC",
+        "WAS STOLEN AND USED TO WREAK HAVOC",
+        "THROUGHOUT MULTIPLE GALAXIES."
+      ],
+      "frame": "Frames/Intro_P06_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P06_V03_DRAFT_Text.png",
+      "sha256": "e49cccbebbb4375479dce484fff271732e181b2e3fdab107a91b9ada375e635c",
+      "mask_sha256": "93f3fa3515f786e572a964c847cb61b8622e7cba39c158f886b719f3ca24d179",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 16
+    },
+    {
+      "card": 7,
+      "status": "DRAFT",
+      "text": "Unprepared for a hostile takeover, one of the wealthiest planets in the cosmos suffered numerous attacks and unjust resource extraction.",
+      "line_breaks": [
+        "UNPREPARED FOR A HOSTILE TAKEOVER,",
+        "ONE OF THE WEALTHIEST PLANETS IN THE",
+        "COSMOS SUFFERED NUMEROUS ATTACKS",
+        "AND UNJUST RESOURCE EXTRACTION."
+      ],
+      "frame": "Frames/Intro_P07_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P07_V03_DRAFT_Text.png",
+      "sha256": "dfe61503d54148a484f0077ce97198d1095f26505ea8676fc434f1cce28d76f8",
+      "mask_sha256": "abee53bbd6cba42d8ac033194f8f8bcf997b7694eeb38c2a8d07eca674b479b9",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 20
+    },
+    {
+      "card": 8,
+      "status": "DRAFT",
+      "text": "Prophecies foretold of a young demigod who would one day return to restore peace and balance to his home planet.",
+      "line_breaks": [
+        "PROPHECIES FORETOLD OF A YOUNG",
+        "DEMIGOD WHO WOULD ONE DAY RETURN",
+        "TO RESTORE PEACE AND BALANCE TO HIS",
+        "HOME PLANET."
+      ],
+      "frame": "Frames/Intro_P08_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P08_V03_DRAFT_Text.png",
+      "sha256": "ef2d1b4e1c30b2a326a67e277cb3ebac8e1f0a5145cd225fbe64ef03c6d2805e",
+      "mask_sha256": "2d3689b9825f04bbd0c33d73b8b7a1e7e95c8de64a886bf8b4b54da4cf2a4520",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 20
+    },
+    {
+      "card": 9,
+      "status": "DRAFT",
+      "text": "To prevent total colonization or annihilation, a royal fleet was summoned to escort the young prince to a nearby nebula, where a new planet was destined to form.",
+      "line_breaks": [
+        "TO PREVENT TOTAL COLONIZATION OR",
+        "ANNIHILATION, A ROYAL FLEET WAS",
+        "SUMMONED TO ESCORT THE YOUNG PRINCE",
+        "TO A NEARBY NEBULA, WHERE A NEW",
+        "PLANET WAS DESTINED TO FORM."
+      ],
+      "frame": "Frames/Intro_P09_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P09_V03_DRAFT_Text.png",
+      "sha256": "a8463c3e6db78e5d7036b2d7d8cd0f7b5d839e4f64d568d5290d9502aae6bdfd",
+      "mask_sha256": "dc59e480d217921edf6d63b237365b616f5894c910858f1c1248854c11e82bec",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 28
+    },
+    {
+      "card": 10,
+      "status": "DRAFT",
+      "text": "He was to rule and protect this planet while maintaining peace and balance among its neighboring worlds.",
+      "line_breaks": [
+        "HE WAS TO RULE AND PROTECT THIS PLANET",
+        "WHILE MAINTAINING PEACE AND BALANCE",
+        "AMONG ITS NEIGHBORING WORLDS."
+      ],
+      "frame": "Frames/Intro_P10_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P10_V03_DRAFT_Text.png",
+      "sha256": "8ead7fc0602e25fbea16ad40561870c60b8d2e40e02add76bef19259acc32923",
+      "mask_sha256": "37bb5ed0d5021038ce4d998d200f94120528b06fa38c83510333c5cc38beecb2",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 17
+    },
+    {
+      "card": 11,
+      "status": "DRAFT",
+      "text": "Unfortunately, his fleet was commandeered by enemy bounty hunters working in alliance with war planet captains.",
+      "line_breaks": [
+        "UNFORTUNATELY, HIS FLEET WAS",
+        "COMMANDEERED BY ENEMY BOUNTY",
+        "HUNTERS WORKING IN ALLIANCE WITH WAR",
+        "PLANET CAPTAINS."
+      ],
+      "frame": "Frames/Intro_P11_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P11_V03_DRAFT_Text.png",
+      "sha256": "d61f71ee60c76daea334744cce21f2853d5cd7a726086bb773694ff7b4e33992",
+      "mask_sha256": "85a8d8e166c95b349f7446a15b6e1d14eedc6990a24fbfcc4baa68185a7c1e58",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 16
+    },
+    {
+      "card": 12,
+      "status": "DRAFT",
+      "text": "A battle ensued, resulting in the royal vessel crashing into the highest mountain on the planet Lepus.",
+      "line_breaks": [
+        "A BATTLE ENSUED, RESULTING IN THE ROYAL",
+        "VESSEL CRASHING INTO THE HIGHEST",
+        "MOUNTAIN ON THE PLANET LEPUS."
+      ],
+      "frame": "Frames/Intro_P12_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P12_V03_DRAFT_Text.png",
+      "sha256": "b7cbce7442107e7bce24fb08201351f1a2e166bc72a749e6cb6ab374b5e63378",
+      "mask_sha256": "00ee9407b0b7465f3f9f5fb7cdd04e0a0071895b4a28e7c8aea5e11ae2fd7536",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 17
+    },
+    {
+      "card": 13,
+      "status": "DRAFT",
+      "text": "All off-world communication was severed.",
+      "line_breaks": [
+        "ALL OFF-WORLD COMMUNICATION WAS",
+        "SEVERED."
+      ],
+      "frame": "Frames/Intro_P13_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P13_V03_DRAFT_Text.png",
+      "sha256": "9b472a420ea498913dba06428a55b9f35fc24a40e446e7b45bd9095f9e234ed2",
+      "mask_sha256": "ba0caa3979bab08bfa62bee17c5b8c64f0057a5f797c45086ef501852f1523ae",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 5
+    },
+    {
+      "card": 14,
+      "status": "DRAFT",
+      "text": "This is the story of a young man discovering his power.",
+      "line_breaks": [
+        "THIS IS THE STORY OF A YOUNG MAN",
+        "DISCOVERING HIS POWER."
+      ],
+      "frame": "Frames/Intro_P14_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P14_V03_DRAFT_Text.png",
+      "sha256": "bfbfc1d7c2f7e481b26776dc3f02c5a39d17206b15bfdc262e15b1ce36a283de",
+      "mask_sha256": "70c79b453b11880788898c10c00bfe0ec60fbe274fb052d385612cff2252e4cc",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 11
+    },
+    {
+      "card": 15,
+      "status": "DRAFT",
+      "text": "This is the story of a young man fighting for the truth and reconnecting with his family.",
+      "line_breaks": [
+        "THIS IS THE STORY OF A YOUNG MAN",
+        "FIGHTING FOR THE TRUTH AND",
+        "RECONNECTING WITH HIS FAMILY."
+      ],
+      "frame": "Frames/Intro_P15_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P15_V03_DRAFT_Text.png",
+      "sha256": "d76c201ff4fdffea1ffd31141adf5e096b241c30494f2c922b97741ca13a798d",
+      "mask_sha256": "04730022131034e8991db9d05df5b94a743544de86ffb6947d65217edd632339",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 17
+    },
+    {
+      "card": 16,
+      "status": "DRAFT",
+      "text": "This is...",
+      "line_breaks": [
+        "THIS IS..."
+      ],
+      "frame": "Frames/Intro_P16_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_P16_V03_DRAFT_Text.png",
+      "sha256": "efd559f31c02112f8d649ffd805494bc0e61b97d311902ca447d50787c369dfc",
+      "mask_sha256": "2fa3880fbdb62d6cd75a7432e5e59444d99fc759124bbefea679e3719bd7834e",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 2
+    },
+    {
+      "card": 17,
+      "status": "DRAFT",
+      "text": "Ozzy: The Lost Starchild",
+      "frame": "Frames/Intro_TitleReveal_V03_DRAFT_1920x1080.png",
+      "text_layer": "TextLayers/Intro_TitleReveal_V03_DRAFT_Text.png",
+      "sha256": "5cf4406329407e272796f879bab205aa85873694f6a21b780de2282cdea6b9c2",
+      "changed_pixels_outside_text_alpha": 0,
+      "word_count": 4
+    }
+  ]
+}

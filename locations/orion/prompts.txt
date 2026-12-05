@@ -120,3 +120,7 @@ Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy
 Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
 Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
 Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+orion-entrance-mural-night.png
+The entrance with the corrected McDuffie memorial on the left panel, night, just after the rain. Sent by the user and approved by the user as canon on 2026-12-03, at 1672x941, SHA-256 ae112af652b3ffb4460891e3d084f4c560189b2187a4492ab3ff3ba3ea978f3b. Its prompt and the tool that made it weren't recorded.
+orion-entrance-mural-night-16x9.png is the same image scaled to 1920x1080 with Lanczos, kept as a lossless PNG, SHA-256 d070999ed046f63a58e1f03bd857eb8d47b5f4eb44adc45109a9fdbf7725acf6.

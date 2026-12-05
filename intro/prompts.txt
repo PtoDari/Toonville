@@ -1,0 +1,47 @@
+Toonville intro, "Ozzy: The Lost Starchild": narration prompts
+
+The intro's cards are typeset in editing, never generated, and no generator is asked for their lettering. The only thing generated for the intro is its narration, a speech stem with no music or effects, as the README's intro section and the audio continuity rule ask.
+
+EP01_IN_Narration_Skye_Take01 (DRAFT; sent on the user's go-ahead on 2026-12-03 as Higgsfield job d36d856c-9530-4509-a3b6-a5661e7dfe0a, which failed with a generic error, "Something went wrong", and its 11.8 credits were refunded. No audio came back. The user said to try again the same day, and the retry, job ee772259-d149-4035-880d-9b2b969f472e, sent word for word with the same settings, came back as intro/audio/EP01_IN_Narration_Skye_Take01_DRAFT.wav, SHA-256 aa19b0f8d48a552c23a2f3fa281f96130f7e6de5a76590e1e65a9824b3fcf340: 107.65 seconds, 48 kHz, 16-bit stereo WAV, -14.4 LUFS integrated, peaking at -2.3 dBFS, ending cleanly. The pause before the title is about half a second. Not yet approved: its words and pronunciations wait on the user's listening check, since the take can't be checked by ear here.)
+- Asset: narration voice stem, the whole approved narration in one take, cut to the cards in editing.
+- Tool and model: Higgsfield, Seed Audio 1.0 (seed_audio), its default speech model.
+- Voice: Skye, preset, voice_id 1fb253b8-928b-4d29-a349-f242a71eaddf, chosen by the user on 2026-12-03.
+- Settings: format wav, sample_rate 48000, speech_rate -10 (a little slower than the voice's default, for a calm read), loudness_rate 0, pitch_rate 0. No music, effects or reference audio.
+- Pronunciations: as the user set on 2026-12-03, Lepus is said LEP-us and Prophecies PROF-uh-seez. The model has no pronunciation setting, so the prompt respells them as "Leppus" and "Proff-uh-seez". The cards keep the approved spelling.
+- Cost: 11.8 credits, quoted again by Higgsfield on 2026-12-03 with the respellings.
+- Planned filename: intro/audio/EP01_IN_Narration_Skye_Take01_DRAFT.wav
+- Prompt, the approved narration from intro/Approved_Narration.txt, word for word except the two respellings:
+
+Long ago, throughout the cosmos, interplanetary travel and off-world communication were essential to keeping the galaxy intact.
+
+Many planets existed in harmony and cohesion. Each planet was assigned a Guardian, whose sole purpose was to protect their world and strive to be among the strongest and most forward-thinking throughout the galaxies.
+
+However, not all planets shared these philosophies or possessed the resources necessary to remain intact or hospitable.
+
+Colonization, subjugation and greed plagued entire worlds, making unified understanding and civil discourse nearly impossible.
+
+War planets emerged with one sole purpose: to conquer other worlds and extract their resources.
+
+One millennium, a precious time relic was stolen and used to wreak havoc throughout multiple galaxies.
+
+Unprepared for a hostile takeover, one of the wealthiest planets in the cosmos suffered numerous attacks and unjust resource extraction.
+
+Proff-uh-seez foretold of a young demigod who would one day return to restore peace and balance to his home planet.
+
+To prevent total colonization or annihilation, a royal fleet was summoned to escort the young prince to a nearby nebula, where a new planet was destined to form.
+
+He was to rule and protect this planet while maintaining peace and balance among its neighboring worlds.
+
+Unfortunately, his fleet was commandeered by enemy bounty hunters working in alliance with war planet captains.
+
+A battle ensued, resulting in the royal vessel crashing into the highest mountain on the planet Leppus.
+
+All off-world communication was severed.
+
+This is the story of a young man discovering his power.
+
+This is the story of a young man fighting for the truth and reconnecting with his family.
+
+This is...
+
+Ozzy: The Lost Starchild

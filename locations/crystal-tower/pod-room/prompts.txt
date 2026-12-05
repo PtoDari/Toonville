@@ -16,6 +16,218 @@ Sent by the user and approved by the user as canon on 2026-11-23, at 1448x1086. 
 pod-room-panel-night-16x9.jpg
 The panel view cropped to 1448x814 from 110 px down, then scaled to 1920x1080 in this project, with no other change.
 
+## LC-01 visual blueprint — approval (2026-11-26)
+User approved orientation correction, then replied “Generate” to the displayed revised vector production specification and “Canon” to the resulting raster image. ChatGPT image generation ID `4c3fdadb-2cfd-412c-ab93-31623e52b78e`; exact internal prompt, seed and settings unavailable. Requested editable vector was not delivered; preserve this approved illustration as a visual reference only. See `blueprints/LC-01_VISUAL_BLUEPRINT_CANON_APPROVAL_2026-11-26.md` for scope, hashes and exceptions. The original draft caption remains intact. No alteration to earlier approved canon or measured geometry.
+
+## LC-01 precision vector blueprint — approval (2026-11-26)
+User authorized the vector correction with “Approve” and explicitly answered “Yes” to final canon approval of the completed technical blueprint. Constructed with mathematical SVG geometry, not image generation. Nominal plan and section dimensions verified; all six source files and historical draft labels preserved. Earlier approved raster and MW-01 remain unchanged. See `blueprints/LC-01_PRECISION_BLUEPRINT_CANON_APPROVAL_2026-11-26.md` for exact hashes and approval scope. Provisional dimensions and camera planning remain TBD; no new scene, plate or overall location approval.
+
+## LC-01 camera and movement visual reference — approval (2026-11-26)
+User authorized the displayed vector specification with “Generate” and explicitly replied “Canon” to the resulting raster image. ChatGPT generation ID `c73e7a9d-6b7c-47f0-bd96-4c3dc12c1a50`; exact internal prompt, seed and settings unavailable. Editable vector output was not delivered. The approved image is a visual reference, not a measured camera/route plan. Preserve exact image and historical draft caption; no change to prior geometry, character actions or plot. See `blueprints/LC-01_CAMERA_MOVEMENT_VISUAL_CANON_APPROVAL_2026-11-26.md` for hashes and limitations.
+
+## LC-01 precision vector camera and movement reference — approval (2026-11-26)
+User explicitly replied “Approved” to the completed vector reference. Constructed with metric SVG geometry, not image generation. Eight camera positions and three movement centerlines verified against provisional equipment footprints. Original four source files and historical draft labels preserved. See `blueprints/LC-01_CAMERA_MOVEMENT_VECTOR_CANON_APPROVAL_2026-11-26.md` for exact hashes, coordinates, clearance assumptions and scope. No new story events, character actions or overall location approval.
+
+## CAM-LC01-B reverse angle — corrected image canon approval (2026-11-26)
+Initial generation ID `02546d21-d0d4-4cab-a189-f2c64fbfdb57` not approved. User requested correction, approved displayed revision 02 prompt by saying “Generate”, and explicitly replied “Canon” to result generation ID `9a7176cb-b5d1-4c2f-8862-a95c7d8ce967`. Exact internal prompt, seed, model settings and reference attachment details not exposed. Corrected docking image not available in GitHub at prompt preparation. Original PNG SHA-256 `68a97e3dd910507ec287f70e110cf343b7de900995a4cfdd688ff632f8e0338f`; separate 1920×1080 resize SHA-256 `6f53070d8a4caea504a2a1dd8ca53281a6843eaa92878d0b6298f5ee55710c6d`. No binary upload verified. See `LC-01_CAM-B_REVERSE_NIGHT_CANON_APPROVAL_2026-11-26.md` for remaining exceptions and scope.
+
+Displayed approved revision 02 prompt:
+Edit the supplied CAM-LC01-B reverse-angle containment chamber image. Preserve its composition, camera position, architectural perspective and established spatial arrangement.
+
+Use the approved containment chamber wide view, control panel reference, corrected bypass controller docking reference and bypass controller object sheet as visual references. Where these images differ from README.md, follow the written canon.
+
+Replace the incorrect generic control terminal on the viewer's right with the established containment control panel, recessed into the physical left wall beside L04.
+
+The panel is set into steel wall panels #486AA6, framed in light steel #949FC9, with dark navy faces #0A1E3B and an upright white light strip #FEFEFE on each side.
+
+The panel's left half contains a row of four violet lights #8533DD, three black dials with tick marks, two red flip-up switch guards #C03D58, two violet square buttons #D5A4FC and two white ones #E6D9E6, then a row of two white and two violet buttons, and a key lock.
+
+The panel's right half contains a recessed docking bay with violet light strips #7E3ADA down each side, beneath three circular lights: white, violet #9754E9 and white.
+
+The doctor's bypass controller stands upright in its approved cradle, with its established steel blue-grey casing, three switches and three buttons. Match the approved object sheet and corrected docking reference. Grey cradle clamps #6E708E with yellow #CF9941 and black hazard stripes, and a violet light strip in the cradle's base.
+
+Remove the generic protruding monitor and keypad terminal completely. Preserve the correct wall placement and perspective of the replacement panel. Allow natural cropping at the edge of the image rather than relocating the panel.
+
+Remove the additional exposed pipes above all eight cryogenic pods. Restore the established integrated pod housings from the approved containment chamber reference.
+
+Preserve exactly eight closed cryogenic pods, four per side, with tall rounded windows containing pale powder blue fluid #A8CEE0, violet light strips #8D58CF, blue console screens #204590 and lavender panels #646CA0.
+
+Obscure occupants behind glowing fluid and glass reflections, with indistinct dark silhouettes #36698D and no identifiable character features. Wave's physical pod remains R03, second from the camera end on the viewer's left.
+
+Preserve exactly eight small circular recessed pale-yellow ceiling lights #FFFFDB, one above each pod. Keep the pods' glow brighter than the ceiling lights.
+
+Preserve the chamber's established 20 m width, 30 m depth and 9 m ceiling height.
+
+Preserve the elevated 20 m wide gallery projecting 3 m into the chamber, with its underside 4 m above the chamber floor. Preserve the transparent glass railing, central medical wing opening and warm-white surgical lamp illumination #FEFAE9.
+
+Preserve the centered closed reinforced-glass sliding entrance doors #EAD6B3 with metal frames #8E8E8E, measuring 1.83 m wide and 3.05 m tall.
+
+Preserve the closed steel lift door on the viewer's left, the single central row of navy floor grates #081D36, cool blue steel walls #4E7498 and glossy pale blue floor #7190BB.
+
+Quiet nighttime reactive state. Windowless underground interior. No people outside the pods, no identifiable characters, no rain inside, no new equipment, lettering, signs, labels or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## CAM-LC01-C Wave stasis close-up — canon approval (2026-11-26)
+User authorized displayed prompt with “Generate” and explicitly replied “Canon” to the result, generation ID `938d4b71-1731-4f9b-8f2f-e35767885212`. Exact internal generation prompt, seed, settings and actual reference attachment details not exposed. Intended references: wave-medium-shot-combat-skin.jpg, wave-headshots.jpg, wave-combat-skin.jpg and pod-room-wave-night.jpg. The displayed prompt used the live README style block as it stood at generation; this approval does not revise the style. Original PNG SHA-256 `c36a18eec2301c8c4f319ba047b8876d566b4a1ec362e8b7922c0dbb87532c49`; separate 1920×1080 PNG SHA-256 `06c4c0939add26ec2762734222a948807ae930063c969dee52ec1a4557862068`. Binary upload unverified. See `LC-01_CAM-C_WAVE_STASIS_NIGHT_CANON_APPROVAL_2026-11-26.md` for scope and exceptions.
+
+Displayed approved prompt:
+Cinematic close-up of Wave suspended in cryogenic stasis inside his closed and locked containment pod, R03, the third pod on the physical right wall of the Lebensborn containment chamber, inside the Crystal Tower's hidden basement at night.
+
+Camera CAM-LC01-C, positioned at X 13.4 m and Y 18.1 m, facing positive X toward Wave's pod. Slightly low-angle view through the curved transparent containment glass, framing Wave from his chest upward.
+
+Wave is motionless, suspended upright in pale powder blue cryogenic fluid #A8CEE0. His eyes are fully closed, his facial expression relaxed. His combat mask is open and his headphones remain docked into his raised collar. No active sonic powers, electrical disturbance or awakening.
+
+His face turns slightly toward the viewer's left, exposing his anatomical left temple, cheek and jaw. His right temple and cheek remain bare. Preserve realistic anatomy and his established facial proportions.
+
+The pod's integrated steel housing #4E7498 surrounds its tall rounded glass window. A violet light strip #8D58CF glows above it. The blue console screen #204590 is housed within lavender panels #646CA0 below.
+
+Soft powder-blue illumination passes through the fluid and glass, with restrained violet reflections. The fluid subtly tints Wave without changing his established base skin colour or signature accent.
+
+Quiet reactive state. All containment pods remain closed. No other identifiable characters, no weapons, no release sequence, no rain inside, no lettering, signs, labels or captions.
+
+Wave, a 22-year-old Black man: tall, athletic build with broad shoulders; warm brown skin; dark brown eyes and a high forehead; full, short near-black beard and mustache #261C17; long reddish-brown locs #4F211A falling past his chest, with copper cuffs #C56C21 on some of them and dark goldenrod #8B6508 tips; his severed com chip on the left side of his face only: thin glowing cyan #2EB9DB circuit lines running from his left temple down across his left cheek and jaw into a small mechanical plate at his left jaw and ear; the right side of his face is bare; outfit: a fitted near-black tech suit #000002 with thin glowing neon lines in cyan #1BD1F2 and violet #7009E9 and a few dark goldenrod #8B6508 trim lines; in dark goldenrod #8B6508, its armoured shoulder plates, its wrist gauntlets with cables running from them and a round speaker dial on each, its belt and the pouches on his thighs; fully enclosed armoured gloves in the suit's near-black with dark goldenrod mechanical accents and cyan and violet lines; a large dark goldenrod speaker cone with a honeycomb grille in a dark armoured housing at the centre of his chest; chunky armoured black high-tops with violet and cyan accents and dark goldenrod speaker discs along the soles; large over-ear DJ headphones built into the raised collar at the base of his neck, dark goldenrod #8B6508 all over, with black ear cushions and a glowing cyan #51E6E6 waveform icon on the black face of each earcup
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Characters: sharp, crisp line art in near-black #030308, heavier on the outer silhouette, no hatching; bold two-tone cel shading, a flat base colour and one hard-edged shadow tone, with a small crisp highlight; sharp catchlights in the eyes, and hair in defined clumps with a highlight band; skin #9C6C4E; signature accent #8B6508. Characters alone own pure black, top highlights, accent.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources.
+Camera: close-up, the subject filling the frame, long lens, slightly low angle, no distortion; background soft, matching the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## CAM-LC01-E closed main lift — canon approval (2026-11-26)
+User authorized displayed prompt with “Generate” and explicitly replied “Approved” to result, generation ID `a7db3979-1ece-411b-a159-07168147ff25`. Exact internal generation prompt, seed and actual reference attachment details not exposed. The displayed prompt is transcribed as used, not a revision to the master style. Intended references: LC-01 precision blueprint and corrected reverse angle. Original SHA-256 `b150f73bcdd83efc0f3903b28d922913bd6e0a1452026037de3aa81f5ae5eedc`; 1920×1080 resized derivative SHA-256 `b5a1898259717cae1d0cf8cf4913dbea7cea5df8d087fe6a0989a917e81282e1`. Binary upload unverified. See `LC-01_CAM-E_LIFT_CLOSED_NIGHT_CANON_APPROVAL_2026-11-26.md` for scope and exceptions.
+
+Displayed approved prompt:
+Cinematic close-up location reference of the closed main lift entrance inside the Lebensborn containment chamber in the hidden basement of the Crystal Tower, at night.
+
+Camera CAM-LC01-E, positioned at metric coordinates X 17 m and Y 27.5 m, facing positive X toward the physical right wall near the sealed back corner.
+
+Use the approved LC-01 precision blueprint and corrected reverse-angle containment chamber image as architectural references.
+
+The main subject is the closed sliding steel lift door, measuring 1.52 m wide and 2.44 m tall. Its cool blue steel #4E7498 matches the surrounding wall panels. Preserve its established position opposite the containment control panel on the other side of the chamber.
+
+Frame the complete lift doorway, surrounding steel wall panels and floor threshold from a slightly low angle.
+
+The sealed back wall #2A5177 meets the lift-side wall toward the viewer's left. A partial view of the adjacent R04 cryogenic pod appears toward the viewer's right, maintaining its established integrated housing and physical placement.
+
+The adjacent pod has a tall rounded containment window glowing pale powder blue #A8CEE0, a violet light strip #8D58CF and a blue console screen #204590 set in lavender panels #646CA0.
+
+Keep the adjacent pod closed, with its occupant obscured and no identifiable character features.
+
+The glossy pale blue floor #7190BB softly reflects the nearby pod illumination, violet light strip and established recessed pale-yellow ceiling lights #FFFFDB.
+
+The pod illumination remains brighter than the ceiling lights.
+
+The lift door remains completely closed. Do not reveal the interior or shaft. Do not establish new door hardware, call-button designs, status displays, operating mechanisms or architectural dimensions.
+
+Match the approved containment chamber's materials, proportions, panel construction and quiet nighttime lighting.
+
+Windowless underground interior. No people, rain inside, additional equipment, exposed machinery, gold decorations, crystal decorations, lettering, floor numbers, signs, labels or captions.
+
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: close-up, the subject filling the frame, long lens, slightly low angle, no distortion; background soft, matching the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## CAM-LC01-G closed main entrance — canon approval (2026-11-26)
+User authorized displayed prompt with “Generate” and explicitly replied “Canon” to generation `3e1631a3-680c-4ab7-baff-6fc74e66c06c`. Exact internal prompt, seed and attached references unavailable. Displayed prompt included both historical and current master style lines due to project instruction discrepancy; transcription is not a change to style canon. Intended references: approved reverse angle, LC-01 precision blueprint and MW-01 architecture. Original SHA-256 `a7f0cd0e25a2d627029b4672cf50d9c5f525f09862ae0fc5633c654dca7abc2a`; 1920×1080 resize SHA-256 `fe20dd3be4b17c25814b299fb52b3ec31ba2bf6cba6245fb607ccb1a7faf7f35`. Binary upload unverified. See `LC-01_CAM-G_ENTRANCE_CLOSED_NIGHT_CANON_APPROVAL_2026-11-26.md`.
+
+Displayed approved prompt:
+Cinematic close-up architectural location reference of the closed main entrance doors inside the Lebensborn containment chamber in the hidden basement of the Crystal Tower, at night.
+
+Camera CAM-LC01-G, positioned at metric coordinates X 10 m and Y 5.8 m, facing negative Y toward the centre of the front wall.
+
+Match the approved CAM-LC01-B reverse-angle reference, LC-01 precision blueprint and established medical wing architecture.
+
+The main subject is a centred pair of closed automatic sliding doors, measuring 1.83 m wide in total and 3.05 m tall. Each door consists of lightly tinted reinforced glass #EAD6B3 enclosed in a metal frame #8E8E8E. Both doors meet at the centre and slide horizontally apart when operated.
+
+Frame the entire doorway, its threshold, the surrounding cool blue steel wall panels #4E7498 and the underside of the elevated medical wing gallery above.
+
+The gallery extends across the full 20 m width of the containment chamber and projects 3 m over the floor. Its underside is 4 m above the containment chamber floor. Preserve the established gallery architecture wherever visible.
+
+Beyond the closed reinforced-glass doors is a narrow, dim basement corridor constructed from the same cool blue steel panels #4E7498.
+
+The corridor is illuminated by a single line of white ceiling panels #EFEEF0. Its illumination gradually fades into darkness farther away from the containment chamber.
+
+The corridor must remain noticeably dimmer than the containment chamber. Do not introduce warm golden corridor lighting.
+
+The hidden passage at the distant end remains concealed in shadow. Do not reveal its activation mechanism or introduce visible handles, buttons, lights or markings identifying the hidden entrance.
+
+The glossy pale blue containment chamber floor #7190BB softly reflects the established pale-yellow ceiling lights #FFFFDB and violet pod illumination #9484DA.
+
+Preserve the single central row of navy floor grates #081D36 approaching the entrance, following the established LC-01 layout.
+
+Quiet nighttime reactive state. No people, no visible identifiable characters, no rain inside, no additional doors, new equipment, signage, lettering, labels or captions.
+
+Do not establish new door mechanisms, frame dimensions, glass transparency specifications or corridor dimensions.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: close-up, the subject filling the frame, long lens, slightly low angle, no distortion; background soft, matching the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## CAM-LC01-H overhead architectural view — canon approval (2026-11-26)
+User authorized displayed prompt with “Generate” and explicitly replied “Canon” to generation `536e08bf-dc73-4e9e-acdd-8c7f4180867c`. Exact internal prompt, seed and attached references unavailable. Displayed prompt included historical and current master style lines; transcription is not a revision to style canon. Original SHA-256 `f2abaae42caf1a77f91d8399d5f829f9f8b5bc4c27195b915e3c081ad148d23d`; 1920×1080 resize SHA-256 `99d64685b9606ee077acf3acac9a52bb4d954b46200ea5c89d9bdb19d100151b`. Binary upload unverified. See `LC-01_CAM-H_OVERHEAD_NIGHT_CANON_APPROVAL_2026-11-26.md`.
+
+Displayed approved prompt:
+Direct overhead architectural cutaway of the Lebensborn containment chamber inside the hidden basement of the Crystal Tower, at night.
+
+Camera CAM-LC01-H, centred above the chamber at metric coordinates X 10 m and Y 15 m, looking vertically downward without perspective distortion.
+
+Use the approved LC-01 precision vector blueprint, camera and movement reference, establishing wide shot, corrected reverse angle, control panel reference, main lift reference and entrance reference.
+
+The chamber measures 20 m wide, 30 m deep and 9 m high. Orient the main entrance at the bottom of the image and the sealed back wall at the top.
+
+Exactly eight closed cryogenic pods stand in two opposing rows of four against the side walls, with their consoles facing the central aisle.
+
+The left row contains L01, L02, L03 and L04, counted from bottom to top. The right row contains R01, R02, R03 and R04, counted from bottom to top. Wave occupies R03.
+
+Preserve the established integrated pod housings, tall rounded containment windows, pale powder blue fluid #A8CEE0, violet light strips #8D58CF and blue console screens #204590 set into lavender panels #646CA0.
+
+The occupants are obscured by the overhead viewing angle and integrated pod housings. No identifiable characters are depicted.
+
+The chamber walls consist of cool blue steel panels #4E7498. The sealed back wall #2A5177 contains its established vent grille and upright lights.
+
+The containment control panel and approved bypass controller docking station are recessed into the left wall beside L04.
+
+The closed main lift entrance is on the right wall near the sealed back corner, opposite the control panel. Its steel doorway measures 1.52 m wide and 2.44 m tall.
+
+The centred pair of automatic sliding entrance doors is in the bottom wall, measuring 1.83 m wide and 3.05 m tall, with lightly tinted reinforced glass #EAD6B3 and metal frames #8E8E8E.
+
+Above the entrance is the elevated medical wing gallery, extending across the full 20 m width of the front wall and projecting 3 m over the containment chamber floor. Its underside is 4 m above the chamber floor.
+
+Preserve the gallery's transparent glass railing in its steel frame and the centred 3 m wide doorless connection to the medical wing.
+
+A single straight row of navy floor grates #081D36 runs down the centre of the glossy pale blue floor #7190BB.
+
+Omit the ceiling from this architectural cutaway to reveal the complete room arrangement. The eight recessed circular ceiling lights #FFFFDB and ceiling ducts remain part of the established architecture but are outside this cutaway representation. Do not relocate them onto walls or floors.
+
+Preserve the quiet-state powder-blue pod illumination, restrained violet reflections and cool clinical atmosphere.
+
+Show the entire chamber with all eight pods visible and unobstructed. Do not mirror the layout, introduce additional rooms, entrances, stairs, equipment, gold decorations or crystal decorations.
+
+No people, rain inside, lettering, pod identifiers, arrows, measurement labels, signs or captions.
+
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Style: shonen anime, sharp ink lines, bold two-tone cel shading, strong colour contrast, fine film grain. 1990s anime screencap aesthetic, hand-drawn cel shading, subtle film grain, warm muted color blocks, nostalgic lighting, clean ink outlines. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Environment: thin tinted lines, never black, light hatching; slightly desaturated; dense detail at edges, open space around the character; three hazy depth layers. Its main light becomes the character's rim light; bloom only on glowing sources. At story peaks, signs, reflections and haze take on the accent.
+Camera: wide angle, low or aerial, foreshortened hands; background matches the shot.
+Night: dark teal lines #031E1C, mid-to-dark values; hot accents only on signs and lamps; neon glows in glass and haze; rain as thin straight white streaks; wet pavement mirrors neon in long vertical smears.
+
+## CAM-LC01-H overhead revision 03 — approval (2026-11-26)
+**LC-01 — CAM-LC01-H overhead revision 03 (canon approval 2026-11-26):** User requested regeneration after approving revision 01, authorized revision 02 with “Generate” (generation `d9f6d92d-d975-4a98-985d-2340e40225a0`), then rejected its pods with “No the pods are wrong”. Revision 03 (generation `a436b2ff-c203-41c2-8af0-1f861e6be2fb`) was generated without the required displayed revised prompt and separate go-ahead; this is a workflow error, not an amendment to the approval process. User subsequently explicitly replied “Canon. Continue” to revision 03. It is the latest preferred visual overhead reference; revision 01 remains archived as previously approved art, revision 02 remains rejected. Eight pods, four per side, inward-facing consoles, central grates and entrance/gallery orientation are present. Pod construction and height are not independently verifiable; control equipment and lift are depicted on the rear wall instead of opposing side walls, and the illustration is not a true vertical orthographic projection. Panel construction, gallery connection and measured proportions are not verified. Dark outlines, saturated cyan and graded reflections remain. The approved precision blueprint and written architecture govern; Wave remains R03. No new equipment, story action, architecture or locked shot plate follows. Original `LC-01_CAM-H_OVERHEAD_NIGHT_V03_CANON.png` (1672×941, SHA-256 `fed0a4e3fde927cbbc4b8f373d704602211113bec73b267e7c4605bf5010b0ec`) and non-generative 1920×1080 resize `LC-01_CAM-H_OVERHEAD_NIGHT_V03_1920x1080.png` (SHA-256 `24fe96c870b99a1220ab0389127c7a015f778ece338a5e8b13dab5e3224ed9e1`) preserved locally. Revision 02 source SHA-256 `61e9fcbab5ee529f062363b91548fb5004494aef5439190df63b91966f425137`. Binary upload unverified. See [dated approval record](locations/crystal-tower/pod-room/LC-01_CAM-H_OVERHEAD_NIGHT_V03_CANON_APPROVAL_2026-11-26.md). Final location audit and approval remain separate.
+Exact internal prompts, seeds and attachments unavailable. Revision 03 had no separately displayed and approved correction prompt. No further generation authorized by this record.
+
+## LC-01 final location approval — 2026-11-26
+User explicitly replied “Approved” to the final location continuity audit. Location-design gate complete for LC-01 only. No new generation or edit. All original assets, previous approvals, rejected drafts and documented exceptions remain unchanged. See `LC-01_FINAL_LOCATION_APPROVAL_2026-11-26.md` for audit and decision. Shot plates, separate corridor/lift interior, style instruction reconciliation and asset backups remain separate.
+
+== Synced from PtoDari/Toonville's main branch, 2026-12-05 ==
+The records below were made in other work and copied here word for word when the two repos were matched at the user's request.
+
 2026-12-04 — Additional forward establishing reference, separately authorized and user-approved. Actual generator: ChatGPT image generation, 1672×941 RGB PNG. Internal effective prompt, seed and settings unavailable. 1920×1080 derivative is a Lanczos resize only. The following is the authorized user-facing prompt, not a verified internal generator transcript. See README.md for exceptions and hashes.
 Prompt:
 Forward establishing wide shot of the Lebensborn containment chamber, the cryogenic pod room in the hidden basement of the Crystal Tower in Daiya.
