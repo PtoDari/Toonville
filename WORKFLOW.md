@@ -988,3 +988,9 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 ## Mandatory artwork delivery labels (user confirmed 2026-12-04)
 
 Every artwork delivery, including generations, composites, edits, retries, revisions and rejected results, must display the artwork directly and include an individual full-resolution download link. Immediately beside that link identify its asset type (frame, keyframe, plate or element, or the actual reference-sheet type where applicable), approval status, resolution and file format. A plate is a background source; an element is an isolated compositing asset; a frame is a composed still; a keyframe is a frame designated for a significant animation/shot state. Do not label an unassigned composite a scheduled keyframe merely because it is approved. Include the existing style/anatomy/continuity verification and approval/correction options as applicable; after final approval provide the updated verified backup link. Do not return raw filesystem paths in place of artwork or download links. This delivery rule does not alter any approved artwork, story or technical specifications.
+
+
+## Ozzy post-charge wrist-grip element approved
+
+- [x] Isolated source approved and exact PNG archived with limitations.
+- [ ] When the opening beats 21–22 shot is prepared, identify/reuse its existing matching plate first, verify camera and lighting, then obtain separate authorization for any necessary chroma extraction/composite. No new plate or additional poses unless required by the shot. No keyframe assigned yet.
