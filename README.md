@@ -2429,3 +2429,12 @@ User explicitly approved Wave's third-pod composite Revision 01 on 2026-12-04 in
 - Approved PNG `Toonville_Wave_Third_Pod_Revision01_APPROVED_1920x1080.png`, SHA-256 `980ae43dc46d54cac2b92d9ebee7756a805afb16ffcba652fbbfdff208161ce8`.
 - Approval record SHA-256 `f7330ec2dd5601532cbcd49f7bb70c575de9bf113187c895d2cd4ce355a406d2`.
 - Verified 16-entry `Toonville_Wave_Third_Pod_Revision01_CANON_Backup.zip`, 19,461,678 bytes, SHA-256 `fe4d596cfc044299c2408ac68494064631f1d32f318daae04abe4a3ef7940f66`; previous character-element and review archive entries preserved byte-identically, identical duplicates deduplicated. PNG binaries not uploaded to GitHub.
+
+
+### Lebensborn — complete containment chamber occupancy frame approved (2026-12-04)
+
+User explicitly approved the complete eight-pod occupancy frame on 2026-12-04, including documented limitations. Non-generative localized compositing on the locked Wave third-pod Revision 01 frame; three anonymous low-resolution luminance-derived silhouette masks from approved pod-room-wide-night.jpg (Git blob b13a9b731ea490209e9d8ba76965e06b33f20ff5) reused for L1-L4 and R1/R2/R4. Wave and his entire authorized pod area unchanged. 31,383 changed RGB pixels, 98.48654513888889% unchanged, zero outside seven masks and zero Wave-mask changes. Report file hashes and approved/review byte identity verified. Masks are extracted optical approximations, not original separated silhouettes; glass texture blended, exact scale and fluid transparency unverified. No new individual identities, heights, story events or timing established.
+
+- Approved PNG `Toonville_Chamber_Occupancy_APPROVED_1920x1080.png`, SHA-256 `bdca827847c4bccfa0c391c5314dba18d47c1b5ba76ad53e5e9eb34c31f294b6`.
+- Approval record `Toonville_Chamber_Occupancy_Approval_Record.json`, SHA-256 `51b8296d2620ff432e93258144f82d472a672e68322e85b6ab5009b1ffb7b798`.
+- Verified 42-entry archive `Toonville_Chamber_Occupancy_CANON_Backup.zip`, 27,263,585 bytes, SHA-256 `77a9fab35dc8f1352f8840e15f1a5cae93fe4193feafd494988304d5d494811d`; previous 16-entry canon and 27-entry review archive contents preserved byte-identically with identical duplicates deduplicated. Original JPEG remains in GitHub; extracted masks included in archive. New PNG binaries not uploaded to GitHub.
