@@ -854,3 +854,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, both masks, original verification report and updated approval record archived in 27-entry incremental backup; all previous 22 entries byte-identical.
 - [ ] Matched partial and fully open exterior door states next. Verify rigid panel movement to viewer's right and account for the large crystal without disappearance; exact panel dimensions, attachment and travel geometry remain TBD. Establish a physically coherent motion layout and obtain separate authorization for each edit/revision; preserve locked source and zero changes outside authorized mask. Do not regenerate locked scene.
 - [ ] Matched interior door states, Wave third-pod reference, other pending transitions, passage layout/elevation and final scale verification remain pending. Keep earlier 60-entry and 71-entry backups separate.
+
+
+## 2026-12-04 — Exterior rock panel motion layout approved
+
+- [x] Rigid rightward panel travel, attached crystal, concealed storage recess, stationary rock occlusion and gradual seam-light fade approved.
+- [ ] EXT_03 (25% open) first: prepare full canonical background-only revision prompt and obtain separate authorization; use non-generative compositing, not regeneration of a locked scene. Verify mask and rigid travel continuity. Then separately authorize EXT_04 (50%), EXT_05 (75%) and EXT_06 (100%).
+- [ ] Exact physical clearance and scale remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation, scale verification and backups remain pending.
