@@ -151,3 +151,14 @@ The user approved beat 22's keyframe as canon on 2026-12-05, after seeing it wit
 - **ELEMENT:** the user's `Toonville_Ozzy_PostCharge_WristGrip_ELEMENT_APPROVED.png` stays approved as sent. The hand-fixed copy, with the raised crew neck, is approved only as it appears in this frame.
 - **Known exceptions, this frame only, where the written rules win elsewhere:** his inner two-tone cel shadows are the element's own, graded rather than redrawn; a sliver of the grey cuff shows between two fingers of his gripping hand; and a pixel or two of skin is left at each end of the raised collar.
 - **What it doesn't change:** his character style block, his sheets and his anatomy rules. No clip is approved: the next step is video only when the user moves on to it.
+
+## The clip, KF01 to KF02: prompt drafted, 2026-12-05, not sent
+
+At the user's request, the prompt for the scene's clip is drafted in [`opening-generator-charge/prompts.txt`](opening-generator-charge/prompts.txt), with its planned settings and quote. Nothing has been sent, and it waits for the user's go-ahead.
+
+- **The move, 6 seconds, the camera held:** 0 to 1 s, the power-up pose of KF01; 1 to 2.4 s, a breath out, his arms down and his stance drawn in, one foot and then the other, each planted; 2.4 to 3.4 s, small wary head turns, scanning; 3.4 to 4.4 s, his left forearm comes across, fist closed, and his right hand clamps his left wrist over the cuff; 4.4 to 6 s, the grimace and a heavy breath, then his eyes lift to glare at the camera, settling into KF02.
+- **Character only:** Ozzy on flat chroma green `#00B140`, for compositing over the locked drained plate, as in beat 21's plan. The crackle isn't generated: it's added in compositing from the approved crackle element.
+- **Start and end frames:** [`drafts/EP01_Generator_Charge_Clip_Start_Green_DRAFT_1920x1080.png`](opening-generator-charge/drafts/EP01_Generator_Charge_Clip_Start_Green_DRAFT_1920x1080.png) and [`drafts/EP01_Generator_Charge_Clip_End_Green_DRAFT_1920x1080.png`](opening-generator-charge/drafts/EP01_Generator_Charge_Clip_End_Green_DRAFT_1920x1080.png), made with no generator by [`hand-fixes/clip_green_frames.py`](opening-generator-charge/hand-fixes/clip_green_frames.py) from the approved keyframes' own element layers, so the clip starts and ends on Ozzy exactly as in KF01 and KF02. Status: DRAFT references, not canon.
+- **Planned settings:** Higgsfield, Seedance 2.5, omni-reference mode with the two frames, 6 seconds, 720p, 16:9, audio off; quoted at 42 credits on 2026-12-05.
+- **Silent:** beat 22's line comes as its own stem in editing; his mouth is hidden, so no lip sync.
+- **Still to approve, after it's generated:** the motion itself; the per-frame contact shadows and reflection, a plate revision for the clip; and the crackle's fade, whose timing is proposed, not yet set.
