@@ -1186,6 +1186,8 @@ Copied word for word from that branch's STORY.md, where they were recorded in ot
 
 **Beat 23 production approval (2026-12-05):** K01 approach approved and K02 reach retained as an approved frame exception. This records visual production status only; the established action and concealed bite remain unchanged. See `shot-lists/opening-apple-berry.md` for exact file hashes and limitations.
 
+**Beat 23, K01 second version (2026-12-05):** the user approved the hand-fixed K01 in place of the first version; it only removes three marks drawn in the wrong place, so the action and the concealed bite stay as they are. See `shot-lists/opening-apple-berry.md`.
+
 
 ## Permanent spatial continuity — location lock (approved 2026-12-05)
 

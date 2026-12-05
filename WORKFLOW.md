@@ -1294,6 +1294,8 @@ Every artwork delivery, including generations, composites, edits, retries, revis
 
 **CL09 production checkpoint (2026-12-05):** K01 approach approved, K02 reach approved frame exception, original stand plate locked. Exact original files and approval record backed up in verified `Toonville_CL09_Approved_Artwork_Backup.zip`. Formal K01 alpha-mask check unavailable; K02 fails plate pixel comparison and its exception is limited to that frame. Departure reference pending review; reuse before generating. See shot list for hashes. Animation not yet approved.
 
+**CL09 K01 update (2026-12-05):** the hand-fixed K01, `EP01_CL09_K01_Approach_V02_APPROVED_1920x1080.png`, approved by the user in place of the first version. Use it for the scene and its clip.
+
 
 ## Permanent spatial continuity — location lock (approved 2026-12-05)
 
