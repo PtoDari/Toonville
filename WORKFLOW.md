@@ -969,3 +969,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Exact clean chamber plate recovered; isolated Wave source approved and archived.
 - [ ] Next: prepare full canonical prompt for localized non-generative chroma key and placement, obtain separate go-ahead; verify transparent edges, pod mask, character scale, glass/fluid occlusion, and protected plate pixels. Preserve the original portrait source. Review and approve the composite before locking as a frame.
 - [ ] Other seven featureless occupants, remaining matched transitions and scale/timing verification remain pending.
+
+
+## 2026-12-04 — Wave third-pod composite Revision 01 approved
+
+- [x] Correct third right pod composite explicitly approved; original sources, exact reviewed frame and layered backup verified. Earlier unauthorized generated second-pod result rejected.
+- [ ] Next: seven featureless test subjects, with no distinct identities or character designs. Reuse approved anonymous silhouette artwork as localized non-generative elements; verify available source(s), propose masks for L1-L4 and R1/R2/R4, retain Wave and all surroundings exactly, show full canonical prompt and obtain separate authorization and result approval. Do not import old pod-room architecture or lighting.
+- [ ] Remaining matched transitions, architectural scale and timing verification pending.
