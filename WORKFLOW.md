@@ -869,3 +869,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, reusable layers, compositing method, verification and approval reports archived; 38-entry incremental backup integrity verified, prior 27 entries byte-identical. Retain earlier 60-entry and 71-entry backups separately.
 - [ ] EXT_04 (50% open) next: reuse the exact approved EXT_03 source layers and proposed motion model; prepare complete canonical prompt, obtain separate authorization, use non-generative compositing only, verify zero changed pixels outside mask and visual continuity, and obtain result approval. EXT_05 (75%) and EXT_06 (100%) follow with separate gates.
 - [ ] Perspective travel, threshold and recess clearance, exact physical dimensions and support/guide-light geometry remain unverified. Matched interior states, Wave third-pod reference, other pending transitions, layout/elevation and final scale verification remain pending.
+
+
+## 2026-12-04 — EXT_04 matched 50% open frame approved
+
+- [x] EXT_04 user-approved and locked; source hashes, changed-pixel mask and zero changes outside authorized envelope reverified. Existing locked states unchanged.
+- [x] Approved PNG, layer comparison and verification records archived in 48-entry incremental backup; all 38 previous entries byte-identical. Keep earlier 60-entry and 71-entry backups separately.
+- [ ] EXT_05 (75% open) next: directly load the verified reusable panel/crystal, passage underlay, stationary occlusion and masks rather than reconstructing them. Use approved EXT_04 underlay for continuity from the latest frame, explicitly disclose the EXT_03 underlay difference, and derive emission from the original unfaded EXT_03 source layer. Prepare full canonical prompt and obtain separate go-ahead before non-generative compositing. Verify zero changed pixels outside the envelope and visual continuity; obtain result approval. EXT_06 follows separately.
+- [ ] Exact physical travel, crystal occlusion and recess clearance remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation and final scale verification remain pending.
