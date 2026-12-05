@@ -152,9 +152,11 @@ The user approved beat 22's keyframe as canon on 2026-12-05, after seeing it wit
 - **Known exceptions, this frame only, where the written rules win elsewhere:** his inner two-tone cel shadows are the element's own, graded rather than redrawn; a sliver of the grey cuff shows between two fingers of his gripping hand; and a pixel or two of skin is left at each end of the raised collar.
 - **What it doesn't change:** his character style block, his sheets and his anatomy rules. No clip is approved: the next step is video only when the user moves on to it.
 
-## The clip, KF01 to KF02: prompt drafted, 2026-12-05, not sent
+## The clip, KF01 to KF02: prompt drafted, 2026-12-05, then withdrawn
 
-At the user's request, the prompt for the scene's clip is drafted in [`opening-generator-charge/prompts.txt`](opening-generator-charge/prompts.txt), with its planned settings and quote. Nothing has been sent, and it waits for the user's go-ahead.
+**Withdrawn the same day, never sent.** The user rejected it: it squeezed beats 21 and 22 into six seconds, against the rule, set on 2026-11-21 and reaffirmed by the user on 2026-12-05, that nothing is squeezed in and every video breathes. Each clip is 30 seconds; a generated shot inside it isn't a clip. The scene's clip is storyboarded again, shot by shot, with each action given its time, and what doesn't fit carries into the next clip. The record below is kept as it was written.
+
+At the user's request, the prompt was drafted in [`opening-generator-charge/prompts.txt`](opening-generator-charge/prompts.txt), with its planned settings and quote.
 
 - **The move, 6 seconds, the camera held:** 0 to 1 s, the power-up pose of KF01; 1 to 2.4 s, a breath out, his arms down and his stance drawn in, one foot and then the other, each planted; 2.4 to 3.4 s, small wary head turns, scanning; 3.4 to 4.4 s, his left forearm comes across, fist closed, and his right hand clamps his left wrist over the cuff; 4.4 to 6 s, the grimace and a heavy breath, then his eyes lift to glare at the camera, settling into KF02.
 - **Character only:** Ozzy on flat chroma green `#00B140`, for compositing over the locked drained plate, as in beat 21's plan. The crackle isn't generated: it's added in compositing from the approved crackle element.
