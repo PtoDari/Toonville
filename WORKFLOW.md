@@ -917,3 +917,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, approval/verification records, mask, method and detail crop archived in verified 83-entry incremental backup; all prior 77 entries byte-identical. Retain separate earlier archives.
 - [ ] INT_04 (75%) next: prepare full canonical background-only prompt and obtain separate go-ahead. Directly reuse exact INT_02 Revision 01 layers; translate rigid slab rightward 105 projected pixels, revealing 21,525 aperture pixels. Preserve fixed aperture, underlay, stationary wall, ceiling, floor and reflections. Verify zero outside-aperture/envelope changes, exact source hashes and result approval. INT_05 (140 px, fully open) follows separately.
 - [ ] Physical dimensions, threshold alignment, recess clearance, reverse junction, reverse-side matched states, Wave third-pod reference, remaining transitions, scale/elevation and timing remain pending.
+
+
+## 2026-12-04 — INT_04 Revision 01 approved
+
+- [x] Earlier mismatched underlay draft rejected; 12 source PNGs recovered byte-identically. Corrected 75% state explicitly approved and locked; 105 px travel, 21,525 visible passage pixels, 7,175 panel overlap, zero changes outside aperture/envelope.
+- [x] 19-entry recovered interior backup verified, including approved frame and records. Earlier 83-entry full archive not recovered; do not claim it was merged.
+- [ ] INT_05 fully open: show complete canonical background-only prompt and get separate go-ahead. Verify recovered layers and prior approved frame hashes; translate rigid slab 140 projected pixels to the right, clip behind fixed stationary wall; expose all 28,700 aperture pixels with zero panel overlap. Verify unchanged previously exposed passage, zero outside-aperture/envelope changes and unchanged floor/ceiling. Final frame requires explicit result approval before archiving complete five-state corridor-facing sequence.
+- [ ] Physical dimensions, threshold alignment, recess clearance, reverse junction, reverse-side states, Wave third-pod reference, other transitions and animation timing remain pending.
