@@ -925,3 +925,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] 19-entry recovered interior backup verified, including approved frame and records. Earlier 83-entry full archive not recovered; do not claim it was merged.
 - [ ] INT_05 fully open: show complete canonical background-only prompt and get separate go-ahead. Verify recovered layers and prior approved frame hashes; translate rigid slab 140 projected pixels to the right, clip behind fixed stationary wall; expose all 28,700 aperture pixels with zero panel overlap. Verify unchanged previously exposed passage, zero outside-aperture/envelope changes and unchanged floor/ceiling. Final frame requires explicit result approval before archiving complete five-state corridor-facing sequence.
 - [ ] Physical dimensions, threshold alignment, recess clearance, reverse junction, reverse-side states, Wave third-pod reference, other transitions and animation timing remain pending.
+
+
+## 2026-12-04 — INT_05 approved; corridor-facing sequence complete
+
+- [x] All five corridor-facing interior states approved, exact hashes verified in archive. INT_05 full opening verified at 140 px, 28,700 exposed pixels and no remaining panel overlap; surrounding plate unchanged.
+- [x] Corrected manifest v2 INT_02 exposed count to 7,175; all approved artwork and prior archive entries unchanged. 27-entry recovered interior sequence backup verified.
+- [ ] Next: passage-facing reverse-side motion layout and authorized aperture/envelope approval; then complete canonical prompts and separate go-aheads for matched states. Use recovered checksum-identical rock-to-steel production plate; reverse corridor JPEG remains visual reference only, not original approved PNG. Reverse door travels left, reveals opening from right; no new lights or visible hardware. Physical geometry and registration remain unverified. Do not treat proposed layout as canon until user approves.
