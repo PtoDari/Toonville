@@ -2411,3 +2411,12 @@ User explicitly approved REV_05 on 2026-12-04 and requested finalization of the 
 - Approval record `Toonville_REV05_Approval_Record.json`, SHA-256 `7810a524f1d0a5bd02e46107562775e5b69440d43803b2a7c944a6b08f19cc5c`.
 - Sequence manifest `Toonville_Reverse_Door_Sequence_Manifest.json`, SHA-256 `46b58adf7ade6b6696181e687d030deeae24accad9416c4ae33acac79d6472d7`.
 - Verified `Toonville_Reverse_Door_Complete_CANON_Backup.zip`, 36 entries, 30,984,128 bytes, SHA-256 `1ff502eceea55c42d8b3b73e9e663f7592e2d36c777b9e409df9124db604ca1a`; all 29 previous entries byte-identical, all five approved frame hashes verified. Earlier archives retained separately. PNG binaries not uploaded to GitHub.
+
+
+### Wave — approved cryogenic stasis character element (2026-12-04)
+
+User approved the isolated Wave cryogenic stasis character element on 2026-12-04. It depicts Wave in SKIN_009, eyes closed, headphones down, suspended upright, with the visible chip on his anatomical left. This is a character-element source, not a plate or finished frame. Original portrait 1086x1448 PNG retained unchanged. Green background is not exactly uniform #00B140; chroma key, edge cleanup, five-finger visibility, underside speaker placement and physical scale require verification. No composite made. Exact clean chamber forward original and 1920x1080 derivative recovered, with recorded hashes matched. Existing written canon and approved plates unchanged; Wave is still assigned third pod on the right from doorway toward back wall. Other seven subjects remain featureless.
+
+- `Toonville_Wave_Cryogenic_Stasis_Character_Element_APPROVED.png`, SHA-256 `ca193f9aa3252143bd6f11824f2a3b7309ba1066120ee48b0cf7d58087365232`.
+- Approval record SHA-256 `287e7a597f273f35a5d97cdbc11057b97a4e4eeaebd60ae3a4654745f87b9679`.
+- Verified four-entry backup `Toonville_Wave_Stasis_Character_Element_Backup.zip`, 7,725,126 bytes, SHA-256 `ffcb8407a3afe27a3eccf538dc8ceee36d0fd98864bf874ec7f80f05f4ee1c07`. Binary artwork retained in conversation archive, not uploaded to GitHub.
