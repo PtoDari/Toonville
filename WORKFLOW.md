@@ -932,3 +932,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] All five corridor-facing interior states approved, exact hashes verified in archive. INT_05 full opening verified at 140 px, 28,700 exposed pixels and no remaining panel overlap; surrounding plate unchanged.
 - [x] Corrected manifest v2 INT_02 exposed count to 7,175; all approved artwork and prior archive entries unchanged. 27-entry recovered interior sequence backup verified.
 - [ ] Next: passage-facing reverse-side motion layout and authorized aperture/envelope approval; then complete canonical prompts and separate go-aheads for matched states. Use recovered checksum-identical rock-to-steel production plate; reverse corridor JPEG remains visual reference only, not original approved PNG. Reverse door travels left, reveals opening from right; no new lights or visible hardware. Physical geometry and registration remain unverified. Do not treat proposed layout as canon until user approves.
+
+
+## 2026-12-04 — Reverse door layout approved; REV_01 locked
+
+- [x] Approved layout mapped to fixed 84x123 projected-pixel aperture, viewer-left travel; exact closed plate retained, mask and approval record saved in verified separate five-entry archive.
+- [ ] REV_02 (25%): prepare full canonical edit prompt and get separate go-ahead. Extract rigid panel, stationary occlusion and register corridor JPEG underlay once, with provisional aspect-preserving crop; translate 21 px left; expose 2,583 px on right. Verify zero changes outside aperture, preserve floor/ceiling and no new illumination. Obtain explicit result approval before locking layers.
+- [ ] REV_03/04/05: reuse exact approved REV_02 layers, translations 42/63/84 px left. Separate authorization and result approval for each. Physical junction, scale and recess remain unverified.
