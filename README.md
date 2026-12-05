@@ -2420,3 +2420,12 @@ User approved the isolated Wave cryogenic stasis character element on 2026-12-04
 - `Toonville_Wave_Cryogenic_Stasis_Character_Element_APPROVED.png`, SHA-256 `ca193f9aa3252143bd6f11824f2a3b7309ba1066120ee48b0cf7d58087365232`.
 - Approval record SHA-256 `287e7a597f273f35a5d97cdbc11057b97a4e4eeaebd60ae3a4654745f87b9679`.
 - Verified four-entry backup `Toonville_Wave_Stasis_Character_Element_Backup.zip`, 7,725,126 bytes, SHA-256 `ffcb8407a3afe27a3eccf538dc8ceee36d0fd98864bf874ec7f80f05f4ee1c07`. Binary artwork retained in conversation archive, not uploaded to GitHub.
+
+
+### Wave — third-pod composite Revision 01 approved (2026-12-04)
+
+User explicitly approved Wave's third-pod composite Revision 01 on 2026-12-04 including documented limitations. Earlier generated composite placed Wave in the second right pod and used an unauthorized generative method; rejected, not canon. Revision 01 used only the exact approved character source and forward 1920x1080 chamber plate, non-generative chroma extraction, proportional scaling, fluid tint and blended existing glass texture. Wave is in third right pod from entrance, second from sealed back wall. Placement (1468,530), 49x118 px; authorized mask 9,624 pixels; 3,721 changed RGB pixels; 99.8205536265432% unchanged; zero outside-mask changes and other seven pods unchanged. Source and review hashes verified, approved PNG byte-identical to review. Exact physical scale and fine anatomical details at this distance remain unverified; glass occlusion is blended from original texture, not a recovered separate original glass layer. No new story or timing. Original sources immutable.
+
+- Approved PNG `Toonville_Wave_Third_Pod_Revision01_APPROVED_1920x1080.png`, SHA-256 `980ae43dc46d54cac2b92d9ebee7756a805afb16ffcba652fbbfdff208161ce8`.
+- Approval record SHA-256 `f7330ec2dd5601532cbcd49f7bb70c575de9bf113187c895d2cd4ce355a406d2`.
+- Verified 16-entry `Toonville_Wave_Third_Pod_Revision01_CANON_Backup.zip`, 19,461,678 bytes, SHA-256 `fe4d596cfc044299c2408ac68494064631f1d32f318daae04abe4a3ef7940f66`; previous character-element and review archive entries preserved byte-identically, identical duplicates deduplicated. PNG binaries not uploaded to GitHub.
