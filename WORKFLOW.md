@@ -939,3 +939,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved layout mapped to fixed 84x123 projected-pixel aperture, viewer-left travel; exact closed plate retained, mask and approval record saved in verified separate five-entry archive.
 - [ ] REV_02 (25%): prepare full canonical edit prompt and get separate go-ahead. Extract rigid panel, stationary occlusion and register corridor JPEG underlay once, with provisional aspect-preserving crop; translate 21 px left; expose 2,583 px on right. Verify zero changes outside aperture, preserve floor/ceiling and no new illumination. Obtain explicit result approval before locking layers.
 - [ ] REV_03/04/05: reuse exact approved REV_02 layers, translations 42/63/84 px left. Separate authorization and result approval for each. Physical junction, scale and recess remain unverified.
+
+
+## 2026-12-04 — REV_02 and REV_03 approved
+
+- [x] 25% and 50% reverse-side states approved, frozen JPEG underlay approved, exact prior frame reconstructions and source hashes verified; no outside-aperture or foreground floor changes. Prior exposed corridor pixels unchanged.
+- [x] Consolidated 23-entry reverse-side archive verified, previous entries retained byte-identically; approval records saved. REV_03 self-referential report hash corrected in approval metadata only.
+- [ ] REV_04 next: full canonical background-only prompt and separate go-ahead; reuse exact approved REV_02 layers, shift left 63 projected px, expose 7,749 pixels with 2,583 panel overlap, preserve prior revealed corridor and every outside-aperture pixel. Verify exact prior states and result approval.
+- [ ] REV_05: 84 px left, 10,332 exposed pixels, zero overlap; separate prompt authorization and result approval, then archive complete reverse sequence. Physical geometry and timing remain unverified.
