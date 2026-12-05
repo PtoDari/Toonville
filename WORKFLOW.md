@@ -877,3 +877,11 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Approved PNG, layer comparison and verification records archived in 48-entry incremental backup; all 38 previous entries byte-identical. Keep earlier 60-entry and 71-entry backups separately.
 - [ ] EXT_05 (75% open) next: directly load the verified reusable panel/crystal, passage underlay, stationary occlusion and masks rather than reconstructing them. Use approved EXT_04 underlay for continuity from the latest frame, explicitly disclose the EXT_03 underlay difference, and derive emission from the original unfaded EXT_03 source layer. Prepare full canonical prompt and obtain separate go-ahead before non-generative compositing. Verify zero changed pixels outside the envelope and visual continuity; obtain result approval. EXT_06 follows separately.
 - [ ] Exact physical travel, crystal occlusion and recess clearance remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation and final scale verification remain pending.
+
+
+## 2026-12-04 — EXT_05 matched 75% open frame approved
+
+- [x] EXT_05 user-approved and locked; source/output hashes, exact changed-pixel mask and zero changes outside authorized envelope independently reverified. Original locked plate and preceding states unchanged.
+- [x] Approved PNG, approval/verification records, compositing method and new masks archived in verified 54-entry incremental backup; all previous 48 entries byte-identical. Retain earlier 60-entry and 71-entry backups separately.
+- [ ] EXT_06 (100% open) next: prepare complete canonical background-only prompt and obtain separate go-ahead. Directly reuse the verified EXT_04 layers as in EXT_05, continue same motion model, turn temporary seam emission off while retaining permanent guide lights, and verify full passage exposure without residual panel intrusion or unauthorized pixel changes. No new image generation. Obtain final visual approval; disclose any geometry or layer limitations rather than silently revise.
+- [ ] Exact physical travel, recess clearance, threshold and guide-light geometry remain unverified. Matched interior states, Wave third-pod reference, other outstanding transitions, layout/elevation and final scale verification remain pending.
