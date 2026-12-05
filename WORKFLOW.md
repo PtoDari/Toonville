@@ -839,3 +839,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [x] Separate illuminated seam reference generated and explicitly approved; original, 1920×1080 resize, approval JSON and 19-entry incremental backup saved and verified. All 16 prior entries byte-identical. Closed forward production plate SHA-256 reverified.
 - [ ] Matched exterior door-state transitions next: verify closed plate and define a localized entrance/illumination mask; preserve the original and all pixels outside authorized changes, with separate authorization for any new generation or revision. Approved seam and open artwork are visual references, not matched frames. Exact opening dimensions remain deferred pending scale verification.
 - [ ] Matched interior door states, Wave third-pod reference, other pending matched transitions, passage layout/elevation and final architectural scale verification remain outstanding. Retain earlier 60-entry and 71-entry backups separately.
+
+
+## 2026-12-04 — Second illuminated seam visual reference approval
+
+- [x] Exact user-approved generated image archived as an individual reference; original, 1920×1080 resize, approval JSON and 22-entry incremental archive verified, all 19 prior entries byte-identical.
+- [ ] Matched seam revision FAILED: image-generation tool regenerated scene instead of authorized non-generative composite; 99.9298% of left 60% pixels differ. Original locked plate checksum unchanged. Correct via separately authorized non-generative local compositing, verify zero changes outside the approved edit envelope and obtain result approval. Do not regenerate the scene.
+- [ ] Matched partially and fully open exterior states, matched interior door states, Wave third-pod reference, other pending transitions, passage layout/elevation and final scale verification remain pending. Retain earlier 60-entry and 71-entry backups separately.
