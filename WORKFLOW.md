@@ -832,3 +832,10 @@ Follow the [Toonville scene cohesion skill](.agents/skills/toonville-scene-cohes
 - [ ] Tattoo exception documented: double-stroke appearance and slightly dorsal placement; not a replacement character sheet or verified plate-locked keyframe. Future production artwork must satisfy written single-stroke and left-web placement rules.
 - [ ] Illuminated seam reference next; use complete current style prompt and separate authorization. Maintain locked exterior plates, do not invent seam geometry or dimensions.
 - [ ] Matched exterior/interior door states, Wave third-pod reference, other pending matched transitions, passage layout/elevation and final architectural scale verification remain outstanding. Retain earlier 60-entry and 71-entry backups separately.
+
+
+## 2026-12-04 — Illuminated rock seam reference approval
+
+- [x] Separate illuminated seam reference generated and explicitly approved; original, 1920×1080 resize, approval JSON and 19-entry incremental backup saved and verified. All 16 prior entries byte-identical. Closed forward production plate SHA-256 reverified.
+- [ ] Matched exterior door-state transitions next: verify closed plate and define a localized entrance/illumination mask; preserve the original and all pixels outside authorized changes, with separate authorization for any new generation or revision. Approved seam and open artwork are visual references, not matched frames. Exact opening dimensions remain deferred pending scale verification.
+- [ ] Matched interior door states, Wave third-pod reference, other pending matched transitions, passage layout/elevation and final architectural scale verification remain outstanding. Retain earlier 60-entry and 71-entry backups separately.
