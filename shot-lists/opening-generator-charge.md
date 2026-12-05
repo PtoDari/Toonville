@@ -170,3 +170,14 @@ At the user's request, the prompt was drafted in [`opening-generator-charge/prom
 The user set on 2026-12-05 that only what they ask is changed, and that the camera moves are among the most important things in the animation. So the draft video is made again with its 360-degree orbit kept, low at about knee height, around his left side first, in about 6 seconds, and only the changes the user asked for on 2026-12-04: the "$" only where the web of his left thumb shows, no rings, the chip not a watch and shown only if his inner left wrist is exposed, the generator spot with the memorial and its lights dark, the light-blue crackle kept, and the power-up pose. The user approved on 2026-12-05 that the orbit's background is generated, as an exception to the plate lock for this shot only. The far side of the spot has no approved design, so what's drawn there isn't canon unless the user approves it.
 
 The prompt, its references and its quote, 42 credits, are in [`opening-generator-charge/prompts.txt`](opening-generator-charge/prompts.txt). The user gave the go-ahead on 2026-12-05, and it was sent as Higgsfield job 5fdf5961-0242-4ef7-a647-66efd42d8b5a. Its result isn't approved yet.
+
+The result came back on 2026-12-05: 6.04 seconds, 1280×720 at 24 fps, 145 frames, silent, SHA-256 `4127c469894e95b946bfecac06cc695783da2000a9b1cc9162be24d1aba68801`. It fails the check, and isn't approved; whether it's used is the user's call. Checked at 4 frames a second, with the anatomical overlay skill:
+
+- **Orbit:** kept. The camera circles him once, low, round his left side first, and ends back in front.
+- **Location: not fixed.** The video reference took over the scene, so every frame keeps the draft's spot: the mural of a group of men, its garbled lettering, and the trash cans. The memorial and the generator spot don't appear, and the generator's lights stay lit cyan instead of dark. The first and last frames don't match KF01, though it was sent as both.
+- **"$": not fixed.** At about 2.75 seconds it's on the back of a fist, and at about 5.5 seconds on the back of his right fist. At 5.5 seconds his left fist is closed and its web hidden, which is correct.
+- **Chip:** at about 2.75 seconds he wears a watch on the wrist.
+- **Crackle:** kept until about 5.25 seconds, then it fades out.
+- **Pose:** starts in the power-up pose; as the camera comes round, his fists move in toward his face.
+
+The likely cause is the video reference: with it, the model kept the draft's scene and treated the start and end frames as loose references. The diagnostic overlays for 2.75 and 5.5 seconds were given to the user in the conversation. Nothing is fixed by hand yet, since the location is wrong in every frame.
