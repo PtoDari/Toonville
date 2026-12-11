@@ -181,3 +181,27 @@ The result came back on 2026-12-05: 6.04 seconds, 1280×720 at 24 fps, 145 frame
 - **Pose:** starts in the power-up pose; as the camera comes round, his fists move in toward his face.
 
 The likely cause is the video reference: with it, the model kept the draft's scene and treated the start and end frames as loose references. The diagnostic overlays for 2.75 and 5.5 seconds were given to the user in the conversation. Nothing is fixed by hand yet, since the location is wrong in every frame.
+
+## The charge-up orbit, fixed by hand: sent 2026-12-11
+
+The user asked on 2026-12-05 for the orbit's errors to be fixed by hand, with no generator, so no credits are spent: "Manually sketch the errors please. I told you to fix the anatomical errors and my mural isn't there." So the result above was fixed frame by frame, with no generator, and only what the user asked was changed. The orbit, the camera, his pose and his motion are the result's own, untouched.
+
+- **Draft video:** [`drafts/EP01_Generator_Charge_Orbit_HandFixed_DRAFT_1280x720_60fps.mp4`](opening-generator-charge/drafts/EP01_Generator_Charge_Orbit_HandFixed_DRAFT_1280x720_60fps.mp4), 1280×720 at 60 fps, 363 frames, 6.05 seconds, silent, SHA-256 `29e94dc451b851a3aad0ce0c28dff6e62d114dc51c27a7945515e7fbab9ac102`. Status: DRAFT shot, not canon. The 145 corrected frames, as PNGs, hash together to SHA-256 `ab972fff46fbe47e32aba77331a9f43be46ebbf6198dc5730a2470f988b2dfa6`, hashed in frame order.
+- **Before and after:** [`drafts/EP01_Generator_Charge_Orbit_HandFix_Before_After_DRAFT.jpg`](opening-generator-charge/drafts/EP01_Generator_Charge_Orbit_HandFix_Before_After_DRAFT.jpg), eight moments side by side, SHA-256 `639149610ff97b520b86dda94a27d07a5361ce6d1b4aa161feda8fcc089c2a15`.
+- **The memorial:** the generated group mural is replaced by the user's Toriyama memorial, taken from its approved view, `locations/midtown/midtown-generator-mural-night-16x9.png`, tracked onto the wall in each frame and kept behind Ozzy, his crackle and the generator. The memorial leaves the view behind the generator as the camera comes round, as the wall does.
+- **The generator:** its indicator lights are switched off in every frame, to the unlit lens colour on the approved drained plate, `#0B182F`, so it reads drained.
+- **"$" tattoo:** painted out where it showed on the back of a fist, at about 2.75 and 5.5 seconds and in the frames around them. His fists are closed, with the thumb folded over, so the web of his left thumb isn't seen, and the "$" isn't shown anywhere, as the rules ask.
+- **Watch:** painted out, with the jacket's cuff painted in over the wrist. The chip isn't shown, since his inner left wrist is never exposed.
+- **Rings:** none are seen in the corrected frames.
+- **Crackle:** the light-blue crackle is kept as the result drew it.
+- **Clean-up:** the faint seams and leftover pieces of the old "$" on his fists, a dark gap left at the cuff where the watch was, and a grey patch on his right fist were all painted over with the skin and cuff around them.
+- **60 fps:** the generated in-between frames failed the check: around 2.1 and 4.75 seconds the crackle and his arm ghosted and doubled, since the lightning changes shape every frame. So each of the 145 corrected frames is held at 60 fps, with no frames made up: every one of the 363 frames matches a corrected frame.
+- **Scripts:** in [`hand-fixes/orbit/`](opening-generator-charge/hand-fixes/orbit/). `buildtex.py` builds the memorial's wall texture, `compA2.py`, `renderA3.py`, `genfix.py`, `compB.py`, `compC.py` and `compD.py` place it frame by frame, `paint_hands2.py` paints out the "$" and the watch, `lights.py` and `assemble.py` switch off the lights and put the frames together, and `cleanhand.py`, with `cleanhand_cfg.json`, does the clean-up. They point at the working folder they ran in, and are kept as a record of the method.
+
+Known limits, not fixed:
+
+- **The wall:** the result's large mural frame stays as a blank lit panel where its painted group was, beside the memorial. In the last second the memorial shows only partly, at the top left. The far side of the spot keeps the result's alley, which has no approved design.
+- **Crackle at the end:** as the result drew it, the crackle fades out from about 5.25 seconds.
+- **Edges:** in a few frames around 1.6 to 2.1 seconds the arm's edge against the memorial is a little stepped, seen only close up.
+
+Its approval is the user's call.
