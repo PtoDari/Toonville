@@ -205,3 +205,11 @@ Known limits, not fixed:
 - **Edges:** in a few frames around 1.6 to 2.1 seconds the arm's edge against the memorial is a little stepped, seen only close up.
 
 Its approval is the user's call.
+
+## The charge-up orbit approved, 2026-12-12
+
+The user approved the hand-fixed orbit as canon on 2026-12-12, after seeing it with its known limits. That approves the exact video, for this shot only. A byte-identical canon copy sits beside this folder's drafts, which stay as they were:
+
+- **SHOT:** [`EP01_Generator_Charge_Orbit_HandFixed_V01_CANON_1280x720_60fps.mp4`](opening-generator-charge/EP01_Generator_Charge_Orbit_HandFixed_V01_CANON_1280x720_60fps.mp4), 1280×720 at 60 fps, 363 frames, 6.05 seconds, silent, SHA-256 `29e94dc451b851a3aad0ce0c28dff6e62d114dc51c27a7945515e7fbab9ac102`. Locked like any approved shot: no regeneration, repainting, relighting or retiming.
+- **Known exceptions, this shot only, where the written rules win elsewhere:** the blank lit panel left where the generated group mural was, beside the memorial; the memorial only partly in view in the last second; the far side of the spot as the result drew it, which has no approved design; the crackle fading out from about 5.25 seconds; a slightly stepped arm edge against the memorial around 1.6 to 2.1 seconds; and 24 drawn frames a second, each held at 60 fps. Its generated background was approved by the user on 2026-12-05 as an exception to the plate lock for this shot only.
+- **What it doesn't change:** the drained plate, `locations/midtown/midtown-generator-mural-drained-night.png`, the approved keyframes KF01 and KF02, his character style block, his sheets and his anatomy rules. The far side of the spot isn't canon as a location design. Where this 6-second shot sits in the scene's 30-second clip, and its sound, are still to be set.
