@@ -5,6 +5,8 @@
 
 This workflow takes Toonville from an idea through approved character, prop and location assets, storyboards, stills and finished 30-second video clips. Each clip follows the README's 30-second, 1280×720, 16:9, 60 fps specification. Longer installments are assembled from multiple clips and scenes; do not compress the long-form story into one clip.
 
+**Routine production authority (user reaffirmed 2026-12-12):** Proceed autonomously with routine canon checks, reference selection, organization, shot planning, prompt preparation, non-generative corrections consistent with locked assets, continuity checks and documentation of approved decisions. Do not request repeated permission for intermediate routine steps. Stop for each new image or video generation, retry or generative edit (show the complete prompt and obtain separate go-ahead), any project-wide discrepancy or proposed canon change requiring the user's decision, and required final asset/canon approvals. Do not silently resolve conflicts or treat this authority as permission to change approved source artwork, invent lore or spend generation credits. Existing plate lock and approval gates remain in force.
+
 Work through it top to bottom, because each stage needs the one before it. Tick every box: a character, object, location or shot isn't done until all of its boxes are ticked.
 
 [README.md](README.md) is the single source of truth for the style. Every prompt is built in its order: the subject, then each character's style block, then the job's style block, word for word. No prompt goes to OpenArt, Higgsfield or any other generator until it has been shown and given the go-ahead.
