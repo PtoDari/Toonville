@@ -1,5 +1,8 @@
 # Toonville workflow: from idea to finished clips
 
+**Mandatory Ozzy hand/wrist acceptance gate — 2026-12-12:** Before any generation, verify the README's Ozzy hand and wrist continuity lock is in the prompt; add the exclusions in a dedicated negative prompt only if the selected model supports it (otherwise explicitly in the main prompt). Inspect every relevant view and every visible hand/wrist during video playback: no watch or external wrist accessory; bare anatomical right hand; dollar-sign tattoo only on the anatomical left thumb-index web when visible, naturally hidden otherwise; governor chip flush inside the left wrist and concealed beneath the cuff where the shot calls for coverage; anatomically correct five-finger hands and contact. Reject misplaced tattoos, mirrored features, broken anatomy and watches. Do not automatically spend credits retrying; preserve the existing footage and obtain the user's separate go-ahead for any manual edit or new generation. The user declined another Orion generation on 2026-12-12; retain its [V04 prompt](shot-lists/opening-generator-charge/EP01_CL09_Orion_V04_PROMPT_ARCHIVE.md) for future use only.
+
+
 This workflow takes Toonville from an idea through approved character, prop and location assets, storyboards, stills and finished 30-second video clips. Each clip follows the README's 30-second, 1280×720, 16:9, 60 fps specification. Longer installments are assembled from multiple clips and scenes; do not compress the long-form story into one clip.
 
 Work through it top to bottom, because each stage needs the one before it. Tick every box: a character, object, location or shot isn't done until all of its boxes are ticked.
