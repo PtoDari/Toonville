@@ -1422,3 +1422,10 @@ User explicitly requires a verified downloadable link for every approved image, 
 
 - [x] Jab approved, archived and downloadable.
 - [ ] Cross, hook and evasion references; separate prompt and generation approval for each.
+
+## Dohani — Boxing cross approval (2026-12-15)
+
+**Boxing Cross V01 approved — 2026-12-15.** User explicitly approved the exact full-body unarmed cross artwork, generation ID `cb039b56-1e80-442c-a791-d38f04ff5d0a`. Original `Dohani_Boxing_Cross_V01_APPROVED.png`, 1024×1536, 1,872,950 bytes, SHA-256 `a180372bfbd5a1f793cee315a56402ba92c2ffedc0ea44ec4cb94080853fd986`, preserved byte-for-byte. Anatomical RIGHT fist extended toward viewer's left, LEFT fist guarding jaw, X-shaped crossed scar on LEFT cheek, circular Tree of Life tattoo on LEFT upper arm, sapphire bracelet on LEFT wrist; right wrist unmarked. Full body visible, bold ink, hard cel shadows and grey background; no spear or active supernatural effects. Image-specific exceptions: carry harness retained despite exclusion; wide stance and rear heel pivot/weight transfer not conclusively verifiable; ground shadow present, ordinary action speed lines absent; warmer skin, loc-like curls, skirt-like pelt silhouette and simplified tree geometry inherited from earlier sheets; closed fists limit individual finger-count verification. Approval covers exact artwork, not changes to written canon. Approval record `Dohani_Boxing_Cross_V01_Approval_Record.json`. Verified cumulative `Toonville_Dohani_Approved_Reference_Pack_R07.zip`, 16,233,796 bytes, SHA-256 `6fc1759422a2830b7f102d5de3f84832b7bfef4fb580485eb228b5a4046f2ad4`, contains 18 members, preserving every R06 member byte-for-byte and adding approved cross and approval record. Download links provided; remote binary upload and iCloud storage not verified. Intended folder `characters/dohani/poses/`. Boxing reference progress 3/5. Next: proposed lead-hand hook, then evasive slip, each requiring its own full prompt and separate generation approval. No additional generation authorized.
+
+- [x] Cross approved, archived and downloadable.
+- [ ] Hook and evasion references; separate prompt and generation approval for each.
