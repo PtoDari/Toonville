@@ -1,5 +1,12 @@
 # Toonville workflow: from idea to finished clips
 
+## Full-detail reference sheet acceptance gate (2026-12-15)
+
+- [ ] For every new character, object or location reference sheet, plan comprehensive visual coverage before showing the full prompt: required views plus useful enlarged details of approved features, materials, markings, accessories, attachments or architecture as applicable. Avoid tiny or redundant panels; use additional companion sheets if necessary to keep details legible.
+- [ ] Preserve approved design and cel-anime aesthetic; detail must not come from invented geometry, markings or decoration. Keep the canonical job block unchanged; specify extra coverage in the subject. Maintain exact approved originals.
+- [ ] Verify required views, consistent scale, legible details, correct anatomy and placement, and style continuity. Add confirmed dimensions, swatches and labels separately without changing clean artwork; mark working samples and unknown dimensions as such. Obtain separate generation go-ahead and final approval.
+- [ ] Dohani spear V03: V02's aesthetic is acceptable but its visual coverage is insufficient. V02 is not approved. Use the exact approved Equipped V01 artwork, 100 cm total length, and front/side/back/top plus cropped hand-grip reference; include enlarged spearhead, sapphire settings, bark, binding, harness and base views. No full-body regeneration or redesign. V03 prompt and final sheet require separate approvals.
+
 ## Universal approved asset lock — mandatory production gate (2026-12-15)
 
 - [ ] Identify every approved asset required by a new generation, edit, composite, keyframe or clip; obtain its exact approved source and approval record. All approved assets are immutable even as part of a new generation, unless the user explicitly specifies a change.
