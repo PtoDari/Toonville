@@ -1268,3 +1268,6 @@ This section consolidates the user's answers through question 267. The latest ex
 - Dohani is 17, not the same age as Ozzy (19); Squanto is his brother and caretaker, not unrelated. The tree tattoo is black on the anatomical left arm, the scar is above the left cheek, and the sapphire bracelet is on the left wrist. The latest eye colour #C3B421 is authoritative; ordinary, non-luminous. See README.md for full visual description.
 - Do not mistake the egg or Draco for the childhood predator; do not depict Dohani as already Dragon King or at light speed during Chapter 2. Do not reveal the adult dragon clearly in Chapter 2 or assume the egg hatches then. No new art, dialogue, locations, identities or plot events are approved by this consolidation beyond the user's recorded decisions.
 
+### Star tribe insignia — 2026-12-15
+
+User confirmed the Tree of Life (source IMG_1432.jpeg) as the official star tribe insignia, retaining its circular border, branching canopy, intertwined trunk and exposed roots. Dohani bears it as a solid black tattoo on his anatomical left upper arm, with no gold or glow. His approved V02 turnaround does not override the exact symbol source or written appearance.
