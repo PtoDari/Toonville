@@ -1,5 +1,12 @@
 # Toonville workflow: from idea to finished clips
 
+## Universal approved asset lock — mandatory production gate (2026-12-15)
+
+- [ ] Identify every approved asset required by a new generation, edit, composite, keyframe or clip; obtain its exact approved source and approval record. All approved assets are immutable even as part of a new generation, unless the user explicitly specifies a change.
+- [ ] Preserve original files unchanged. Reuse approved static assets directly by non-generative compositing/placement, never by AI reconstruction. Generate only new or explicitly authorized material, maintaining approved character/prop/environment identity, design and anatomical continuity. Retain existing pixel-for-pixel plate-lock tests. Do not silently replace a missing source or use a tool that cannot preserve required locked artwork.
+- [ ] Compare each reused asset to its approved source before presentation; record integrity checks (byte/hash checks for unchanged originals, pixel comparisons for locked plate regions and visual continuity for new motion/poses). Reject any unrequested change. Do not automatically spend credits on a retry.
+- [ ] Explicitly requested changes are limited to the specified scope, saved as a separate revision, and subject to the existing prompt/go-ahead and separate final approval gates. Never overwrite prior approved versions.
+
 **Mandatory Ozzy hand/wrist acceptance gate — 2026-12-12:** Before any generation, verify the README's Ozzy hand and wrist continuity lock is in the prompt; add the exclusions in a dedicated negative prompt only if the selected model supports it (otherwise explicitly in the main prompt). Inspect every relevant view and every visible hand/wrist during video playback: no watch or external wrist accessory; bare anatomical right hand; dollar-sign tattoo only on the anatomical left thumb-index web when visible, naturally hidden otherwise; governor chip flush inside the left wrist and concealed beneath the cuff where the shot calls for coverage; anatomically correct five-finger hands and contact. Reject misplaced tattoos, mirrored features, broken anatomy and watches. Do not automatically spend credits retrying; preserve the existing footage and obtain the user's separate go-ahead for any manual edit or new generation. The user declined another Orion generation on 2026-12-12; retain its [V04 prompt](shot-lists/opening-generator-charge/EP01_CL09_Orion_V04_PROMPT_ARCHIVE.md) for future use only.
 
 
