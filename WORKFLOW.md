@@ -1443,3 +1443,9 @@ User explicitly requires a verified downloadable link for every approved image, 
 
 - [x] Defensive guard, jab, cross, hook and evasive slip approved, archived and downloadable.
 - [ ] Spear combat references; weapon continuity check, full prompt and separate generation approval.
+
+## Dohani spear specification clarification — 2026-12-15
+
+- [x] User confirmed 100 cm overall length, left-shoulder spearhead/right-hip shaft carry, ambidextrous handling, no additional supernatural bark properties, decorative sapphires.
+- [x] Update active character block and object specifications in README and lore in STORY; historical carry-side inconsistency superseded, preserve approved Equipped V01 artwork.
+- [ ] Spear object sheet: use approved Equipped V01 design, same geometry and material appearance, with front/side/back/top and hand-scale view per object sheet block. Reference-derived colour samples are provisional until approval. Show full prompt and obtain separate generation go-ahead, then inspect and obtain final artwork approval. Provide downloadable original and updated cumulative backup. Proceed to weapon combat poses only after object sheet is locked.
