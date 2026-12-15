@@ -1275,3 +1275,7 @@ User confirmed the Tree of Life (source IMG_1432.jpeg) as the official star trib
 ### Dohani visual canon override — 2026-12-15
 
 The user explicitly approved Headshot V01 and stated that the crossed scar and weapon must remain as they are and are canon. The scar from the childhood predator encounter is X-shaped above the anatomical left cheek. The traditional spear's appearance and depicted length are established by Equipped V01, superseding the former slightly-longer-than-dagger specification. The weapon retains its gold head, sapphire-decorated dark enchanted bark shaft and diagonal back carry; inconsistent carry-side depiction is not an anatomical rule. See README.md for authoritative visual specifications. No other lore changes.
+
+### Dohani spear specification clarification — 2026-12-15
+
+Dohani's canon spear matches Equipped V01 and measures 100 cm overall. When stowed, its head extends above his anatomical left shoulder and the shaft descends toward his right hip. Dohani is ambidextrous with it. The enchanted tree bark has no additional supernatural properties and the sapphires are purely decorative. His innate supernatural speed can accelerate the thrown weapon; the weapon does not independently generate powers. All other character and story canon remains unchanged.
