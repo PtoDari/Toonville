@@ -424,6 +424,7 @@ Each main character has their own height, skin tone and one signature accent col
 | Dr. Erich Heyes, the doctor | 6'5" (196 cm) | Pale ivory `#EAD8C4` | Red | `#CC4747` |
 | Wave, the intergalactic patrol officer | 6'4" (193 cm) | Warm brown `#9C6C4E` | Dark goldenrod | `#8B6508` |
 | The bounty hunters | About 6' (183 cm) | Greyish blue `#537D90` | Copper | `#6D4F46` |
+| Dohani (Smurf) | 5'10" (178 cm) | Reddish bronze `#AA9173` | Blue | `#6089D5` |
 | _TBD_ | _TBD_ | _TBD_ | _TBD_ | `#______` |
 
 ## Characters
@@ -1075,6 +1076,33 @@ On 2026-11-06 every saved character sheet, object sheet and location sheet was b
 - **Dr. Heyes:** his warm tan skin recoloured to pale ivory `#EAD8C4` on both sheets, with the suit, hair, background and ink corrected on his turnaround. His expanded sheet keeps its dark design-sheet panels.
 - **Night locations:** rain added as thin straight white streaks, thin line work tinted toward dark teal `#031E1C`, large black areas toward navy `#09102E`, and pale areas pulled into night's mid-to-dark range, with neon and lamps kept bright.
 - **What a hand fix can't change:** line weight, hatching and how rendered a sheet looks. Those differences stay listed in each sheet's entry, and only a new generation with the full style block fixes them.
+
+### Dohani (Smurf) — written specifications, 2026-12-15
+
+The user completed the character questionnaire through question 267. Written decisions below are established; artwork, exact design geometry, asset IDs and reference sheets are not yet approved or assigned. See [STORY.md](STORY.md#dohani-smurf--chapter-2-and-future-canon-2026-12-15) for character history and dragon lore.
+
+- Height: 5'10" barefoot (approximately 178 cm); 4 inches shorter than Ozzy. Age 17. Athletic male star tribe Guardian recruit. Skin #AA9173; hair #302D08; eyes #C3B421 (ordinary, non-luminous; latest exact hex confirmed by user, supersedes #D0C123 and governs over earlier colour-name descriptions); signature accent #6089D5.
+- Long neck-length curls, broad nose, thick lips, diagonal scar above anatomical LEFT cheek from the childhood dragon-dinosaur encounter. Black tree tattoo on anatomical LEFT arm, exact tree geometry and position along arm not yet specified. Sapphire bracelet on anatomical LEFT wrist, no special properties.
+- Main/training outfit: open black rabbit-pelt half jacket with velociraptor skulls on shoulders, black rabbit-pelt shorts, leather boots. Gold-covered animal-bone necklace inherited from his father, a deceased Guardian commander. Gemstone pouch around waist; carries weed plants, but show only when relevant. No protective combat armour.
+- Supernatural speed effects: afterimages, blue energy trail #6089D5, heat, blur near maximum speed; sound like a fighter jet. No effects in neutral sheets. Ultimate lightspeed potential is future, not mastered now. 
+- Objects: inherited necklace; left-wrist sapphire bracelet; gemstone waist pouch; traditional short spear slightly longer than a dagger, gold spearhead, dark pewter-grey enchanted tree-bark shaft with sapphires embedded along shaft, carried diagonally across back. Exact prop sizes, additional material hexes, strap/attachment construction and decorative geometry TBD; no invented measurements or extra insignia. The black tree is a tribal tattoo, not his personal symbol.
+- First reference board: unarmed, main outfit, neutral five-view full-body turnaround, followed by separate equipped board, headshot, expressions, combat and speed-effect references. No existing approved Dohani artwork to attach for the initial design; approved first sheet will be used as reference thereafter. The size-chart image is unchanged until a turnaround is approved and footwear sole height measured.
+
+**Dohani's character style block — draft wording for the first prompt, based on the user's confirmed specifications; approve the wording before generation.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
+
+```
+Dohani, also known as Smurf, a 17-year-old male of the star tribe and Guardian recruit, 5'10" (178 cm) barefoot, athletic build, reddish-bronze skin #AA9173, long greenish-brown curls #302D08 extending to his neck, ordinary non-luminous eyes #C3B421, broad nose, thick lips, a diagonal scar above his anatomical left cheek, and a black tree tattoo on his anatomical left arm. He wears an open black rabbit-pelt half jacket with a velociraptor skull on each shoulder, black rabbit-pelt shorts and leather boots. His inherited necklace consists of gold-covered animal bones. His sapphire bracelet is on his anatomical left wrist only. A gemstone pouch sits around his waist. His signature accent is #6089D5. His everyday outfit and Guardian training outfit are the same; no protective combat armour. In the equipped state his traditional short spear, slightly longer than a dagger, has a dark pewter-grey enchanted tree-bark shaft with embedded sapphires and a gold spearhead, carried diagonally across his back when not in use; in the unarmed state the spear is absent. His supernatural speed produces blue #6089D5 energy trails, afterimages and heat; near maximum speed he becomes a blur. These effects are absent in neutral reference views.
+```
+
+**Sheet note — required for Dohani sheets:**
+
+```
+For sheets: all sides refer to Dohani's anatomy. In the front view the scar above his left cheek, left-arm black tree tattoo and left-wrist sapphire bracelet are on the viewer's right; in the back view the left arm and wrist are on the viewer's left. The scar must not appear on the right cheek or on the back of his head. Use both side profiles, with left-side features visible only when naturally unobstructed. Never mirror the views, duplicate the scar, tattoo or bracelet, or shift a feature to force visibility. Five anatomically correct fingers per hand, correct limbs and joints. Preserve the same physique, face, curls, colours, outfit and accessories throughout. No protective armour or power effects in neutral turnarounds.
+```
+
+**Short backup (only if explicitly requested or a generator cuts off the full prompt):** 17-year-old athletic male, 5'10", skin #AA9173, neck-length curls #302D08, ordinary eyes #C3B421, broad nose, thick lips, diagonal scar above LEFT cheek, black tree tattoo on LEFT arm, sapphire bracelet on LEFT wrist. Open black rabbit-pelt half jacket with velociraptor skulls on shoulders, black rabbit-pelt shorts, leather boots, gold-covered animal-bone necklace, waist gemstone pouch. Accent #6089D5. Traditional short spear with gold head and dark pewter-grey enchanted bark shaft set with sapphires, diagonal on back when equipped; absent when unarmed. No protective armour. Full job block and sheet note still required.
+
+**Other related visual assets — not yet designed:** Golden Ember Dragon (also Legendary Ember Dragon): enormous, two legs, wings, horns, black scales, red eyes, gold talons and wing tips, bluish-white fire, no glowing markings, supernatural flight speed and durability; telepathy. Its obsidian egg has gold chunks. Draco, its future offspring, shares the established appearance; age-stage dimensions and exact colours TBD. The childhood dragon-dinosaur predator is a descendant; its design TBD. Pyre Stone Archipelago / Volcanic Island: hostile, active volcanoes, rare wildlife, diamonds, sapphires, obsidian and gold, supernatural energy sources; exact location geometry, layouts, visual blocks and measurements TBD. Squanto and Yazzy require their own separate character profiles and style blocks; no invented looks. 
 
 ## Size chart
 
