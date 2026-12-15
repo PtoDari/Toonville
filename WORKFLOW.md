@@ -1429,3 +1429,10 @@ User explicitly requires a verified downloadable link for every approved image, 
 
 - [x] Cross approved, archived and downloadable.
 - [ ] Hook and evasion references; separate prompt and generation approval for each.
+
+## Dohani — Boxing hook approval (2026-12-15)
+
+**Boxing Hook V01 approved — 2026-12-15.** User explicitly approved the exact full-body unarmed hook artwork, generation ID `abdf267a-e755-461e-93f4-5ee2c6d36051`. Original `Dohani_Boxing_Hook_V01_APPROVED.png`, 1024×1536, 1,954,071 bytes, SHA-256 `b9d239c4875a2447b07a10bb84cbd1981c69df8619e20298c4c4086ff35ea2ec`, preserved byte-for-byte. Anatomical LEFT arm bent into hook, RIGHT fist near jaw, X-shaped crossed scar on LEFT cheek, circular Tree of Life tattoo on LEFT upper arm, sapphire bracelet on LEFT striking wrist; right wrist unmarked. Full body visible, bold black ink, hard-edged cel shadows, textured grey background; no spear or supernatural effects. Image-specific exceptions: left forearm slopes downward rather than nearly horizontal; wide stance and exact foot pivot/weight transfer not verifiable; harness retained despite exclusion; ground shadow present, ordinary action speed lines absent; inherited warmer skin, loc-like hair, skirt-like pelt silhouette and simplified tree geometry; closed fists obscure full finger counts. Approval covers exact artwork, not a change to written canon. Approval record `Dohani_Boxing_Hook_V01_Approval_Record.json`. Verified cumulative `Toonville_Dohani_Approved_Reference_Pack_R08.zip`, 18,060,524 bytes, SHA-256 `c28c91e2ac75a5bea8991cc5c991aa5914f73af7b29eb0d56c6bf7a0a0906b3c`, contains 20 members, preserves every R07 member byte-for-byte and adds approved hook and approval record. Download links provided; remote binary upload and iCloud storage not verified. Intended folder `characters/dohani/poses/`. Boxing reference progress 4/5. Next: proposed evasive slip, requiring its own full prompt and separate generation approval. No additional generation authorized.
+
+- [x] Hook approved, archived and downloadable.
+- [ ] Evasive slip reference; separate prompt and generation approval.
