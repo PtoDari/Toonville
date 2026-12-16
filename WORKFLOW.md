@@ -1428,6 +1428,21 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 Next step: review consecutive CL08, CL09, CL10 as a 90-second sequence, with no new generation or edits without separate approval. Archive canon copies in the user's iCloud backup manually; remote media links are not an iCloud backup.
 
+## Dohani — consolidated production audit (2026-12-16)
+
+Current checkpoint supersedes historical pending-status statements without altering any prior approvals. 21 primary artworks are approved: four present-day appearance/expression sheets (Unarmed V02, Equipped V01, Headshot V01, Expressions V01), five boxing poses, Spear Object Sheet V03, six spear combat poses and five standalone speed references. Approval applies to each exact artwork; documented image-specific continuity exceptions must not be propagated.
+
+- [x] Present-day character sheets, boxing 5/5, spear sheet, spear combat 6/6 and supernatural speed references 5/5 approved.
+- [x] Latest supplemental archive `Toonville_Dohani_Near_Maximum_Speed_Blur_V01_APPROVED_Backup.zip` independently rechecked: 27 members, CRC pass, SHA-256 `f5b43f9cac3b2aae8184225d149c49141cc400b6e09e8492c1fa34cad8a75195`; thirteen primary PNG hashes match their written approval records. Archive also contains spear detail, effect mask and twelve approval JSONs.
+- [ ] Recover exact R09 archive (`Toonville_Dohani_Approved_Reference_Pack_R09.zip`, recorded SHA-256 `e79c8e6981ef15b9138505cab95b04fad5039994374762884994feb1440ee242`). Eight earlier primary artworks (unarmed, headshot, expressions, five boxing poses), official insignia source and earlier approval records/crops are not in the current supplemental archive; their original binaries were not recovered in this audit. Do not regenerate them. Once available, verify hashes and merge into a new comprehensive reference archive without changing either source archive.
+- [ ] Separate full-detail inherited necklace, sapphire bracelet, gemstone pouch and anatomical tattoo references. Confirm any unestablished dimensions or hidden geometry before prompts; use exact approved appearance.
+- [ ] Childhood flashback design (approximately age 13 per existing checkpoint); do not infer look, height, colour or clothing changes.
+- [ ] Size-chart revision from exact approved unarmed front/side views; 5'10" (178 cm) barefoot, boot sole height not established. Existing chart remains locked; create separate revision, preserve prior figures and use existing 9 px/cm scale and ground line.
+- [ ] Confirm registry before assigning any new CHAR_, SKIN_, PROP_ IDs. Remote binary repository upload and iCloud storage unverified.
+- [ ] Related Chapter 2 asset and story work remains separate (Squanto, Yazzy, locations and relevant flashback creatures; adult dragon and Draco according to established story timing).
+
+Recommended immediate next step: recover R09, consolidate verified references, then resolve boot sole measurement before the size-chart revision. No new canon decisions, generation or artwork edits authorized by this audit.
+
 ## Chapter 2 — Dohani production checkpoint (2026-12-15)
 
 User completed Dohani's questionnaire through 267. Written visual and story decisions consolidated in README.md and STORY.md; new character style block wording awaits prompt approval. No artwork generated and no art approval inferred. No credits spent. Existing asset IDs, approved art, plates and prior records remain unchanged. Do not assign new IDs before confirming the registry.
