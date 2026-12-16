@@ -19,6 +19,13 @@
 - [ ] Verify required views, consistent scale, legible details, correct anatomy and placement, and style continuity. Add confirmed dimensions, swatches and labels separately without changing clean artwork; mark working samples and unknown dimensions as such. Obtain separate generation go-ahead and final approval.
 - [ ] Dohani spear V03: V02's aesthetic is acceptable but its visual coverage is insufficient. V02 is not approved. Use the exact approved Equipped V01 artwork, 100 cm total length, and front/side/back/top plus cropped hand-grip reference; include enlarged spearhead, sapphire settings, bark, binding, harness and base views. No full-body regeneration or redesign. V03 prompt and final sheet require separate approvals.
 
+## Fixed anatomical placement and natural visibility gate (2026-12-16)
+
+- [ ] Before every character generation or edit, inspect the authoritative reference for each marking's exact skin surface, anatomical landmarks, relative size, orientation and geometry, not merely left/right side. Determine which portions naturally face the camera and which are hidden by pose, anatomy, clothes, hair or objects; record shot-specific visibility in the subject prompt. Never force visibility or alter the requested pose or camera to display a marking.
+- [ ] After generation, compare markings with their source reference relative to the same anatomical landmarks. Correct natural partial/full concealment is a pass; a tattoo that moves around the correct limb, changes size/design, appears on the wrong skin surface or is unnaturally exposed fails. For motion, check continuity throughout the clip, including entry into and exit from occlusion. Reject the draft rather than propagate discrepancies.
+- [ ] Dohani's Tree of Life remains on the outer left upper arm (deltoid region immediately below the skull shoulder covering) as in approved Equipped V01. Do not move it to the front/inner biceps or other surfaces. Ozzy's tattoos and governor chip follow their exact written placement and natural visibility rules. This gate applies to all characters and fixed markings.
+- [ ] Preserve every prior approved original and approval record unchanged. Defensive Block V01 remains unapproved following the user's placement concern. Any revision requires a separate full prompt and go-ahead; do not automatically retry.
+
 ## Universal approved asset lock — mandatory production gate (2026-12-15)
 
 - [ ] Identify every approved asset required by a new generation, edit, composite, keyframe or clip; obtain its exact approved source and approval record. All approved assets are immutable even as part of a new generation, unless the user explicitly specifies a change.
