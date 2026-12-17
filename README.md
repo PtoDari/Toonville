@@ -3217,3 +3217,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — medical footwear colour lock (2026-12-17):** User explicitly approved medical grey #909BA8 uppers with navy #09102E soles for age-15 Ozzy's fitted medical slip-on shoes. Footwear remains separate from his testing suit. Footwear material, sole thickness, exact shoe geometry and condition remain TBD. The illustrative colour preview is not approved artwork. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — medical footwear material lock (2026-12-17):** User explicitly approved breathable futuristic synthetic mesh for the uppers of age-15 Ozzy's fitted medical slip-on shoes. Retain medical grey #909BA8 uppers and navy #09102E soles, separate from his medical testing suit. Exact mesh pattern, sole material and thickness, shoe geometry and condition remain TBD. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
