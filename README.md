@@ -3235,3 +3235,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — equipment lock (2026-12-17):** User explicitly approved no additional equipment or accessories for age-15 Ozzy following his escape from Lebensborn: medical testing suit and fitted medical slip-on shoes only, no golden staff or other weapons, no medical restraints, no stolen equipment or additional personal belongings. Preserve the previously approved two gold nose rings, three childhood tattoos, unmarked hands and flush governor chip inside the anatomical LEFT wrist. This is specific to the childhood escape-era reference, not a change to present-day Ozzy. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — physical condition lock (2026-12-17):** User explicitly approved minor scratches and abrasions for age-15 Ozzy during the Chapter 2 post-escape flashback. Exact injury placement remains pending visual approval and must be maintained across shots once approved. No severe injuries, bruising, blood or permanent scarring are established by this approval. Preserve all previously approved childhood anatomy, markings, clothing, footwear and equipment state. No new artwork or generation authorized.
