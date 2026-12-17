@@ -1174,6 +1174,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — shoulder covering lock (2026-12-17):** User explicitly approved smaller velociraptor skulls on both shoulders, proportionate to his younger lean athletic physique at approximately age 13. Childhood outfit remains similar to present-day attire; other garment and accessory details require separate confirmation. Present-day design remains unchanged. No generation or new asset ID authorized.
 
+**Childhood Dohani — inherited necklace lock (2026-12-17):** User explicitly approved the same original inherited gold-covered animal-bone necklace, unchanged at 60 cm circumference, for Dohani at approximately age 13. Preserve the approved necklace design and materials; its fit follows his smaller physique. Present-day design remains unchanged. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
