@@ -3163,3 +3163,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — piercings and outfit direction lock (2026-12-17):** User explicitly approved a gold nose ring in each nostril at age 15 and selected orphanage / escape-era clothing for his standard post-escape childhood reference outfit. Specific garments, colours, material, condition, footwear and equipment are not established by that selection; confirm them before drafting the childhood character style block. Existing age-15 height, physique, hair, clean-shaven face, three tattoos, unmarked hands and left-wrist governor chip remain locked. No generation authorized.
+
+
+**Childhood Ozzy — medical test-subject clothing (2026-12-17):** User explicitly selected medical test-subject clothing for Ozzy's age-15 post-Lebensborn-escape appearance in the Chapter 2 flashback. This narrows the previously approved escape-era outfit direction. Specific garment construction, colours, material, condition, footwear, insignia and equipment remain TBD; do not invent these details or generate artwork before confirmation and separate full-prompt approval.
