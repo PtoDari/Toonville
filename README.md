@@ -3148,3 +3148,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — height lock (2026-12-17):** User explicitly approved 5'9" (175.26 cm) barefoot at age 15, for the Chapter 2 rescue flashback after his escape from Lebensborn. Present-day height remains 6'2". Childhood appearance, physique, hair, clothing, markings, implant, weapon/accessories and footwear remain pending age-specific confirmation; no new design or generation authorized. Childhood Ozzy reference development precedes the childhood predator design at the user's request. Follow individual photo archive gate.
+
+
+**Childhood Ozzy — physique lock (2026-12-17):** User explicitly approved a lean athletic physique, toned with narrower shoulders, at age 15. Retain the previously approved barefoot height of 175.26 cm (5'9"). This establishes age-specific physique only; facial hair, hairstyle, clothing, tattoos, piercings, implant and equipment states require separate confirmation before finalizing the childhood style block. No new artwork or generation authorized.
