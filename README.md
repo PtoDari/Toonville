@@ -3169,3 +3169,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — testing suit design lock (2026-12-17):** User explicitly selected a fitted futuristic medical testing suit as Ozzy's age-15 escape-era medical test-subject clothing. Suit coverage, construction, colours, material, condition, insignia, footwear and equipment remain unconfirmed. Retain all previously approved childhood anatomy and markings, with visibility governed by the eventual suit coverage. No generation authorized.
+
+
+**Childhood Ozzy — testing suit coverage lock (2026-12-17):** User explicitly approved a fitted futuristic medical testing suit that is sleeveless with full-length legs for age-15 Ozzy. His anatomical left upper-arm leopard-print tattoo and flush left inner-wrist governor chip remain unobstructed by sleeves, subject to natural view and pose occlusion. Neckline, colours, materials, seam construction, footwear, insignia, condition and equipment remain TBD. No new artwork or generation authorized.
