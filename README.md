@@ -3205,3 +3205,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — testing suit barcode colour lock (2026-12-17):** User explicitly approved black #030308 for the barcode identification on age-15 Ozzy's medical testing suit, positioned centrally on the upper back between the shoulder blades. Preserve all previously approved childhood anatomy and suit specifications. Barcode dimensions, exact pattern, encoding, background treatment and accompanying text remain TBD. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — testing suit barcode dimensions lock (2026-12-17):** User explicitly approved barcode dimensions of 5 cm wide by 2 cm high on age-15 Ozzy's medical testing suit. Retain black #030308 and central upper-back placement between the shoulder blades. Exact barcode pattern, encoding, background treatment and accompanying text remain TBD. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
