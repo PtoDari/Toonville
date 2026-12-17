@@ -3241,3 +3241,36 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — default expression lock (2026-12-17):** User explicitly approved guarded, serious and observant as the default facial expression of age-15 Ozzy for the Chapter 2 post-Lebensborn-escape reference. Preserve the previously approved clean-shaven face, childhood proportions, hair, tattoos, nose rings, governor chip, medical outfit, footwear, physical condition and equipment state. This establishes expression direction only; exact facial rendering and expression references remain subject to visual approval. No artwork or generation authorized.
+
+
+**Childhood Ozzy — consolidated character style block approval (2026-12-17):** User explicitly approved the complete age-specific character description below, verbatim. It applies to CHAR_001 at age 15 in the Chapter 2 post-escape flashback, not present-day Ozzy. Exact panel geometry, barcode pattern and border, shoe geometry, scratches and clothing damage placement remain subject to visual approval. Outfit ID remains TBD. No artwork or generation authorized.
+
+**Childhood Ozzy character style block** (fills `[CHARACTER DESCRIPTION]`):
+
+```
+Oswald, known as Ozzy (CHAR_001), a 15-year-old Black male following his escape from Lebensborn; 5'9" (175.26 cm) barefoot, lean athletic toned physique, narrower shoulders, realistic youthful proportions; deep brown skin #9B7461; long face with high cheekbones and a defined jaw, warm brown eyes with dark lashes; guarded, serious and observant expression; completely clean-shaven; short deep indigo-violet locs #2F1958 with faded sides and back; a small gold #CEAF81 nose ring in each nostril.
+
+Face tattoo on the anatomical RIGHT temple only: six small hand-lettered characters stacked upright vertically, reading top to bottom "A", "l", "l", "$", "I", "n" in clean, thin, crisp, evenly spaced pure black ink #030308, running from eyebrow height to earlobe height in front of his right ear. Left temple bare.
+
+Leopard-print tattoo of open rosettes and spots in faded black ink covering his anatomical LEFT upper arm from the shoulder cap down, stopping above the elbow.
+
+"High Power" tattoo in large ornate cursive script with tall flourished capitals and swashes beneath, in faded grey-black ink across his upper chest just below the collarbones, "High" on his anatomical right pec and "Power" crossing the sternum toward his left pec. Visible only where naturally exposed by the neckline.
+
+Both hands unmarked. No dollar-sign hand tattoo or Eye of Horus tattoo at this age.
+
+A small round cybernetic governor chip set flush inside his anatomical LEFT wrist, level with the skin, approximately 3 cm across: black glass disc within a thin steel rim, glowing sky-blue #70B3F7 angular infinity symbol and faint lavender #8D8EDB ring of light. Never a wearable device.
+
+Minor scratches and abrasions.
+
+Escape-era outfit: fitted futuristic medical testing suit constructed from matte, flexible synthetic performance fabric; sleeveless, V-neck, full-length legs; medical grey #909BA8 base with geometric navy #09102E torso and leg panels; futuristic magnetic closure concealed along the centre front of the torso. Visibly worn with small tears and abrasions.
+
+A black #030308 barcode measuring 5 cm wide by 2 cm high, surrounded by a black outline, positioned centrally on the upper back between the shoulder blades. No duplicate barcode or accompanying visible identification number.
+
+Fitted medical slip-on shoes with breathable futuristic synthetic mesh uppers in medical grey #909BA8 and flexible, non-slip synthetic rubber soles in navy #09102E, 2 cm thick. Visibly worn, dirty and scuffed. No footwear identification markings.
+
+Signature accent: electric indigo #6F00FF.
+
+No golden staff, weapons, restraints, additional accessories or equipment.
+```
+
+**Sheet note — childhood Ozzy:** Use Ozzy's established viewer-relative face tattoo rule: front view right temple on viewer's left; three-quarter and side views face viewer's right. Anatomical left arm and inner wrist are viewer's right in front view and viewer's left in rear view. Show the leopard print and implant only where naturally visible; never move either feature. Both hands unmarked, five fingers per hand, no mirrored or duplicated markings. Rear view shows the single outlined barcode between the shoulder blades. Preserve the same provisional garment panel geometry, damage and scratches in every view, subject to visual approval.
