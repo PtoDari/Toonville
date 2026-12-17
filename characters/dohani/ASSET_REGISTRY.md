@@ -89,3 +89,8 @@ User confirms they do not have the last outstanding photograph, High-Speed Movem
 ## Generated integrated chart review — 2026-12-17
 
 User approval recorded for exact generated image `Toonville_Master_Size_Chart_Dohani_Generated_User_Approved_Review.png` (2170×725, 2341980 bytes, SHA-256 `0e8996b141129f9d41796799fe341152192c06742d358326ac5450613e2e1f5a`), archived in personal Library `/Toonville Archive/Dohani/Size charts/Review history/`; reopened hash verified. Production check failed: generative redraw, incorrect names and changed rulers/legend, not a pixel-preserving scale composite. Not a replacement for approved original master; recovery count remains 31/32. Adult canonical sole 4.0 cm, standing height 181.8 cm; next deterministic integration pending user go-ahead. See README for exact process exception. No new generation during approval archival.
+
+
+## Approved all-ages master chart — 2026-12-17
+
+`Toonville_Master_Size_Chart_Dohani_All_Ages_V01_APPROVED.png` | 2136×453 | 944673 bytes | SHA-256 `e33e8dddba43f5a7f24984fa76418cc816fa888df5280e9c190be6f7ce495866`. User explicitly approved manual composite as canon. Current authoritative available scale chart; prior childhood chart retained as approved historical predecessor. Individual photo and approval JSON archived in personal Library `/Toonville Archive/Dohani/Size charts/`, reopened and byte-compared successfully. All 831708 prior pixels preserved; no generation. Full-resolution 9 px/cm archival chart outstanding. Original 32-record recovery audit remains 31/32 closed with one unavailable original; successor chart is additional approved artwork, not recovery of missing High-Speed Movement V01. See README for detailed measurement and verification records.
