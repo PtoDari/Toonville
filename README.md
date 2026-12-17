@@ -3214,3 +3214,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — medical footwear lock (2026-12-17):** User explicitly approved fitted medical slip-on shoes for age-15 Ozzy following his escape from Lebensborn. Footwear is separate from the medical testing suit. His approved barefoot height remains 5'9" (175.26 cm). Footwear colours, material, sole thickness, exact design and condition remain TBD. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — medical footwear colour lock (2026-12-17):** User explicitly approved medical grey #909BA8 uppers with navy #09102E soles for age-15 Ozzy's fitted medical slip-on shoes. Footwear remains separate from his testing suit. Footwear material, sole thickness, exact shoe geometry and condition remain TBD. The illustrative colour preview is not approved artwork. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
