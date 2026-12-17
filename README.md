@@ -3238,3 +3238,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — physical condition lock (2026-12-17):** User explicitly approved minor scratches and abrasions for age-15 Ozzy during the Chapter 2 post-escape flashback. Exact injury placement remains pending visual approval and must be maintained across shots once approved. No severe injuries, bruising, blood or permanent scarring are established by this approval. Preserve all previously approved childhood anatomy, markings, clothing, footwear and equipment state. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — default expression lock (2026-12-17):** User explicitly approved guarded, serious and observant as the default facial expression of age-15 Ozzy for the Chapter 2 post-Lebensborn-escape reference. Preserve the previously approved clean-shaven face, childhood proportions, hair, tattoos, nose rings, governor chip, medical outfit, footwear, physical condition and equipment state. This establishes expression direction only; exact facial rendering and expression references remain subject to visual approval. No artwork or generation authorized.
