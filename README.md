@@ -3232,3 +3232,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — medical footwear identification lock (2026-12-17):** User explicitly approved no footwear identification for age-15 Ozzy's fitted medical slip-on shoes: no identification logos, barcodes, serial numbers or institutional markings. Preserve the approved footwear condition, material, colours and sole thickness. The medical testing suit's outlined black barcode remains centrally on the upper back between the shoulder blades. Exact shoe geometry, mesh pattern, tread and wear distribution remain pending visual approval. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — equipment lock (2026-12-17):** User explicitly approved no additional equipment or accessories for age-15 Ozzy following his escape from Lebensborn: medical testing suit and fitted medical slip-on shoes only, no golden staff or other weapons, no medical restraints, no stolen equipment or additional personal belongings. Preserve the previously approved two gold nose rings, three childhood tattoos, unmarked hands and flush governor chip inside the anatomical LEFT wrist. This is specific to the childhood escape-era reference, not a change to present-day Ozzy. No new artwork or generation authorized.
