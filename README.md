@@ -3157,3 +3157,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — facial hair lock (2026-12-17):** User explicitly approved completely clean-shaven at age 15: no mustache, beard, chin hair or stubble. Present-day facial hair remains unchanged. Previously approved childhood height 175.26 cm barefoot, lean athletic toned physique with narrower shoulders and short indigo-violet locs with faded sides and back remain unchanged. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — tattoos and governor chip lock (2026-12-17):** User explicitly confirmed that at age 15 Ozzy has only his vertical All $ In tattoo on anatomical RIGHT temple (A, l, l, $, I, n top to bottom), leopard print on anatomical LEFT upper arm, and High Power across upper chest (High on anatomical right pec). No dollar-sign hand tattoo yet; both hands are unmarked. User confirmed the governor chip is already implanted flush inside his anatomical LEFT wrist, using the established canonical implant design and visibility rules, never a wearable device. Present-day tattoos and implant unchanged. Piercings, age-specific outfit and weapon state still require confirmation. No new generation authorized.
