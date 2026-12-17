@@ -3175,3 +3175,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — testing suit colour lock (2026-12-17):** User explicitly approved medical grey #909BA8 as the base colour of the fitted futuristic sleeveless medical testing suit with full-length legs. No additional colours, trim, neckline, materials, seams, insignia, condition, footwear or equipment are established by this decision. All existing childhood visual locks remain unchanged. No generation authorized.
+
+
+**Childhood Ozzy — testing suit trim lock (2026-12-17):** User explicitly approved navy #09102E trim on the fitted futuristic sleeveless full-length medical testing suit with medical grey #909BA8 base. Exact trim placement, neckline, material, closures, condition, insignia, footwear and equipment remain TBD. No new artwork or generation authorized.
