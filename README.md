@@ -3178,3 +3178,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — testing suit trim lock (2026-12-17):** User explicitly approved navy #09102E trim on the fitted futuristic sleeveless full-length medical testing suit with medical grey #909BA8 base. Exact trim placement, neckline, material, closures, condition, insignia, footwear and equipment remain TBD. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — testing suit neckline lock (2026-12-17):** User explicitly approved a V-neck for the fitted futuristic sleeveless full-length medical testing suit, medical grey #909BA8 with navy #09102E trim. The High Power chest tattoo is visible only where the neckline naturally exposes the tattooed skin; do not relocate lettering or print it on clothing. Exact neckline depth, trim layout, material, closures, condition, insignia, footwear and equipment remain unconfirmed. No generation authorized.
