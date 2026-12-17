@@ -3220,3 +3220,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — medical footwear material lock (2026-12-17):** User explicitly approved breathable futuristic synthetic mesh for the uppers of age-15 Ozzy's fitted medical slip-on shoes. Retain medical grey #909BA8 uppers and navy #09102E soles, separate from his medical testing suit. Exact mesh pattern, sole material and thickness, shoe geometry and condition remain TBD. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — medical footwear sole thickness lock (2026-12-17):** User explicitly approved a 2 cm sole thickness for age-15 Ozzy's fitted medical slip-on shoes. Retain breathable futuristic synthetic mesh uppers in medical grey #909BA8 and navy #09102E soles. Barefoot height remains 175.26 cm (5'9"); nominal height with footwear is 177.26 cm, assuming the sole adds its full thickness. Exact mesh pattern, sole material, shoe geometry and condition remain TBD. Preserve all previously approved childhood anatomy and suit specifications. No new artwork or generation authorized.
