@@ -1176,6 +1176,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — inherited necklace lock (2026-12-17):** User explicitly approved the same original inherited gold-covered animal-bone necklace, unchanged at 60 cm circumference, for Dohani at approximately age 13. Preserve the approved necklace design and materials; its fit follows his smaller physique. Present-day design remains unchanged. No generation or new asset ID authorized.
 
+**Childhood Dohani — sapphire bracelet lock (2026-12-17):** User explicitly approved the same sapphire bracelet design fitted to his younger anatomical LEFT wrist only, at approximately age 13. Childhood dimensions remain TBD and must be confirmed before the age-specific visual block or object reference is finalized; do not assume present-day 19 cm internal circumference applies. Present-day bracelet remains unchanged. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
