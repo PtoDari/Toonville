@@ -485,6 +485,7 @@ Each main character has their own height, skin tone and one signature accent col
 | Wave, the intergalactic patrol officer | 6'4" (193 cm) | Warm brown `#9C6C4E` | Dark goldenrod | `#8B6508` |
 | The bounty hunters | About 6' (183 cm) | Greyish blue `#537D90` | Copper | `#6D4F46` |
 | Dohani (Smurf) | 5'10" (178 cm) | Reddish bronze `#AA9173` | Blue | `#6089D5` |
+| Dohani (Smurf), childhood (age 13) | 5'4" (162.56 cm) | Reddish bronze `#AA9173` | Blue | `#6089D5` |
 | _TBD_ | _TBD_ | _TBD_ | _TBD_ | `#______` |
 
 ## Characters
@@ -1268,6 +1269,8 @@ For sheets: all sides refer to Dohani's anatomy. In the front view the X-shaped 
 - **How the chart is made:** from each character's canon turnaround sheets, not generated, so the art and proportions stay exact. Each sheet is scaled so the character's height in their shoes, their barefoot height plus their soles, matches the rulers, at 9 px per cm. A sheet with a different hairstyle is scaled to the same eye height. The doctor's, Wave's and the bounty hunters' turnarounds are smaller than Ozzy's sheets, so their figures are scaled up about 1.8 to 2 times and read a little softer. Wave's sheet has a soft drop shadow under his sneakers, and the bounty hunters' sheet has one under their boots, so both were painted out before the views were cut. The bounty hunters' heads are hidden by their helmets, so their head line sits about 3.5 cm under the helmet's top, and their head-unit bar counts helmets, from the helmet's top to its lower edge.
 - **Adding a character:** once they have a height in the character table and a finished turnaround sheet, add their front and side views at their height, on the same scale and ground line, next to the others.
 - **Using it in film:** in every shot, characters' heights relative to each other match the chart. When characters are composited into a scene, scale each one by their chart height, not by how big they were drawn on their own sheet. The camera angle and shoes can change how tall someone looks on screen, never their height.
+
+**Childhood Dohani size-chart integration — draft (2026-12-17):** Approved barefoot height 162.56 cm added to the character table. `Dohani_Childhood_Size_Chart_Supplement_V01_DRAFT.png` (1920 × 2240, SHA-256 `6ffeed475412b5bfff029ea30676bc81bf590ada36e19e2e7e20e677d37d2848`) is a non-generative supplement from the checksum-verified approved Childhood Unarmed V01 front and anatomical left-profile crops, uniformly scaled at 9 px/cm. Estimated boot heel band 17 source pixels, approximately 2.9 cm sole thickness and 165.46 cm in boots; provisional only, not approved footwear canon. Original `characters/size-chart.jpg` remains unchanged; GitHub source exists but its image bytes could not be transferred into the editing workspace for full integration. Supplement is a local draft, not an approved master chart revision. No Higgsfield, external credits or new artwork generation. Tracker remains 8/10 pending footwear confirmation and master chart revision.
 
 ## LoRA training
 
