@@ -3190,3 +3190,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — testing suit closure lock (2026-12-17):** User explicitly approved a futuristic magnetic closure for the age-15 medical testing suit. Retain matte, flexible synthetic performance fabric, medical grey #909BA8 base, geometric navy #09102E torso and leg panels, fitted sleeveless construction, full-length legs and V-neck. Exact closure placement, visibility and operating mechanism, panel geometry, seam construction, condition, insignia, footwear and equipment remain TBD. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — testing suit closure placement lock (2026-12-17):** User explicitly approved the futuristic magnetic closure concealed along the centre of the torso (centre front) of the age-15 medical testing suit. No exposed zipper or buttons. Retain matte, flexible synthetic performance fabric, medical grey #909BA8 base, geometric navy #09102E torso and leg panels, fitted sleeveless construction, full-length legs and V-neck. Exact closure length and operating mechanism, panel geometry, seam construction, condition, insignia, footwear and equipment remain TBD. No new artwork or generation authorized.
