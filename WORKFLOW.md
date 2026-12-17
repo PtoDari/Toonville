@@ -1585,3 +1585,10 @@ User explicitly requires a verified downloadable link for every approved image, 
 - [x] User clarified that Dohani's existing approved appearance is canon, including the exact hairstyle in Headshot V01 and Unarmed V02. Preserve the character's face, physique, hair texture, length, volume and silhouette, costume and accessories. Historical hair-texture discrepancy notes are superseded. Established hex values and anatomical placement rules remain unchanged.
 - [x] Active README character block and sheet note updated to prevent unintended character redesigns.
 - [ ] Spear Object Sheet V01 is an unapproved draft: incorrect weapon scale, reversed carry direction, added end cap and character appearance drift. Next version focuses on the object and necessary hand-grip reference, without redundant character turnarounds or modifications to approved artwork. Preserve the 100 cm length, approved Equipped V01 weapon geometry and left-shoulder carry. Show full revised prompt and obtain a separate generation go-ahead, then inspect and obtain final artwork approval. No additional generation authorized.
+
+
+## Generation platform and credit authorization — 2026-12-17
+
+Use the existing native ChatGPT image generation workflow by default for Toonville. Never use Higgsfield unless the user expressly instructs it. Never spend external credits without explicit user authorization; approval of a prompt or image generation alone is not authorization to switch platforms or spend credits. Each generation, edit and retry still requires its own complete canonical prompt and user go-ahead.
+
+**Childhood Dohani checkpoint:** 5/10 stages complete: design specifications, character style block, unarmed turnaround, equipped turnaround and headshot V01. Headshot approved as-is; missing tattoo in anatomical left profile is an artwork-specific exception, not canon. Next: facial expressions. Supplemental three-artwork archive verified; full master backup remains pending.
