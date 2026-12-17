@@ -3166,3 +3166,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — medical test-subject clothing (2026-12-17):** User explicitly selected medical test-subject clothing for Ozzy's age-15 post-Lebensborn-escape appearance in the Chapter 2 flashback. This narrows the previously approved escape-era outfit direction. Specific garment construction, colours, material, condition, footwear, insignia and equipment remain TBD; do not invent these details or generate artwork before confirmation and separate full-prompt approval.
+
+
+**Childhood Ozzy — testing suit design lock (2026-12-17):** User explicitly selected a fitted futuristic medical testing suit as Ozzy's age-15 escape-era medical test-subject clothing. Suit coverage, construction, colours, material, condition, insignia, footwear and equipment remain unconfirmed. Retain all previously approved childhood anatomy and markings, with visibility governed by the eventual suit coverage. No generation authorized.
