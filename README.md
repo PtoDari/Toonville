@@ -1172,6 +1172,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — hairstyle and outfit direction (2026-12-17):** User explicitly approved the same curl texture, hairline and clump arrangement as present-day Dohani, shortened to shoulder length, retaining greenish-brown #302D08. User selected an outfit similar to his present-day outfit in response to the proposed simplified early Guardian training outfit; exact age-specific garment and adornment differences are not yet confirmed. Present-day design remains unchanged. No new generation or asset ID authorized.
 
+**Childhood Dohani — shoulder covering lock (2026-12-17):** User explicitly approved smaller velociraptor skulls on both shoulders, proportionate to his younger lean athletic physique at approximately age 13. Childhood outfit remains similar to present-day attire; other garment and accessory details require separate confirmation. Present-day design remains unchanged. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
