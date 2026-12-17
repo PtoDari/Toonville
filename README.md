@@ -1178,6 +1178,12 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — sapphire bracelet lock (2026-12-17):** User explicitly approved the same sapphire bracelet design fitted to his younger anatomical LEFT wrist only, at approximately age 13. Childhood dimensions remain TBD and must be confirmed before the age-specific visual block or object reference is finalized; do not assume present-day 19 cm internal circumference applies. Present-day bracelet remains unchanged. No generation or new asset ID authorized.
 
+**Childhood Dohani — bracelet dimensions lock (2026-12-17):** User approved 16 cm internal circumference and 1.7 cm sapphire diameter, same design on anatomical LEFT wrist only.
+
+**Childhood Dohani — pouch direction (2026-12-17):** User approved same gemstone waist pouch design scaled down to younger waist; exact dimensions TBD.
+
+**Childhood Dohani — V01 scar timing lock (2026-12-17):** User selected pre-rescue encounter appearance, with no X-shaped scar yet. The encounter causes the scar above his anatomical LEFT cheek; post-encounter appearance is separate. No generation authorized. Present-day canon unchanged.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
