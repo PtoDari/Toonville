@@ -1188,6 +1188,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — gemstone pouch dimensions lock (2026-12-17):** User explicitly approved 15 × 12.5 × 5 cm for his age-13 gemstone waist pouch, retaining the original approved design and materials. Present-day pouch remains 18 × 15 × 6 cm. No generation or new asset ID authorized.
 
+**Childhood Dohani — weapon direction lock (2026-12-17):** User explicitly approved a smaller traditional spear fitted to his younger physique for the age-13 pre-encounter design. Exact dimensions remain TBD, to be approved separately; preserve established traditional spear design unless user specifies changes. Present-day 100 cm spear remains unchanged. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
