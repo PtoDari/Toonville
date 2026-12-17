@@ -1279,3 +1279,6 @@ The user explicitly approved Headshot V01 and stated that the crossed scar and w
 ### Dohani spear specification clarification — 2026-12-15
 
 Dohani's canon spear matches Equipped V01 and measures 100 cm overall. When stowed, its head extends above his anatomical left shoulder and the shaft descends toward his right hip. Dohani is ambidextrous with it. The enchanted tree bark has no additional supernatural properties and the sapphires are purely decorative. His innate supernatural speed can accelerate the thrown weapon; the weapon does not independently generate powers. All other character and story canon remains unchanged.
+
+
+**Childhood Ozzy — height lock (2026-12-17):** Ozzy is 15 and 5'9" (175.26 cm) barefoot at the Chapter 2 childhood rescue encounter, shortly after escaping Lebensborn. User explicitly approved this height. No changes to story events or present-day height.
