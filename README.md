@@ -1168,6 +1168,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — height lock (2026-12-17):** User explicitly approved 5'4" (162.56 cm) barefoot for Dohani at approximately age 13, during the Chapter 2 rescue flashback. Present-day height remains 5'10" (177.8 cm, approximately 178 cm). Childhood appearance, proportions, hairstyle, outfit, accessories and age-specific visual block remain pending separate confirmation. No generation or new asset ID authorized.
 
+**Childhood Dohani — physique lock (2026-12-17):** User explicitly approved a lean athletic build, narrower shoulders and youthful proportions for approximately age 13, at 5'4" (162.56 cm) barefoot. Present-day design remains unchanged. Other childhood visual details require separate confirmation. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
