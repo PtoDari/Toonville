@@ -3151,3 +3151,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — physique lock (2026-12-17):** User explicitly approved a lean athletic physique, toned with narrower shoulders, at age 15. Retain the previously approved barefoot height of 175.26 cm (5'9"). This establishes age-specific physique only; facial hair, hairstyle, clothing, tattoos, piercings, implant and equipment states require separate confirmation before finalizing the childhood style block. No new artwork or generation authorized.
+
+
+**Childhood Ozzy — hairstyle lock (2026-12-17):** User explicitly approved short locs with faded sides and back at age 15. Retain the established character hair colour, deep indigo-violet #2F1958, unless the user explicitly specifies an age-specific colour change. Exact loc arrangement, facial hair, clothing, markings, piercings, implant and equipment states remain to be confirmed where needed. Previously approved height 175.26 cm (5'9") barefoot and lean athletic toned physique with narrower shoulders remain unchanged. No artwork or generation authorized.
