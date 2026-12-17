@@ -1186,6 +1186,8 @@ The user completed the character questionnaire through question 267. Written dec
 
 **Childhood Dohani — Tree of Life tattoo lock (2026-12-17):** User explicitly approved the same official Star Tribe Tree of Life insignia in solid black ink on his anatomical LEFT deltoid, proportionate to his younger physique at approximately age 13. Preserve official symbol geometry, established anatomical location and skin-surface projection rules; no gold or glow, no mirrored or duplicated mark. Right deltoid remains bare. V01 is pre-encounter and has no facial scar. No generation or new asset ID authorized.
 
+**Childhood Dohani — gemstone pouch dimensions lock (2026-12-17):** User explicitly approved 15 × 12.5 × 5 cm for his age-13 gemstone waist pouch, retaining the original approved design and materials. Present-day pouch remains 18 × 15 × 6 cm. No generation or new asset ID authorized.
+
 **Dohani's character style block — approved character specifications, updated to include the official Tree of Life insignia. Every new generation still requires a separate full prompt and go-ahead.** It fills [CHARACTER DESCRIPTION] and precedes the job block. Do not shorten it or change the established appearance.
 
 ```
