@@ -3154,3 +3154,6 @@ User explicitly approved the reviewed exact CL03 render. Approved byte-identical
 
 
 **Childhood Ozzy — hairstyle lock (2026-12-17):** User explicitly approved short locs with faded sides and back at age 15. Retain the established character hair colour, deep indigo-violet #2F1958, unless the user explicitly specifies an age-specific colour change. Exact loc arrangement, facial hair, clothing, markings, piercings, implant and equipment states remain to be confirmed where needed. Previously approved height 175.26 cm (5'9") barefoot and lean athletic toned physique with narrower shoulders remain unchanged. No artwork or generation authorized.
+
+
+**Childhood Ozzy — facial hair lock (2026-12-17):** User explicitly approved completely clean-shaven at age 15: no mustache, beard, chin hair or stubble. Present-day facial hair remains unchanged. Previously approved childhood height 175.26 cm barefoot, lean athletic toned physique with narrower shoulders and short indigo-violet locs with faded sides and back remain unchanged. No new artwork or generation authorized.
