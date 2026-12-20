@@ -2550,6 +2550,17 @@ Further differences, found when the user approved it again in this project on 20
 - **Approved establishing images:** interior establishing image approved by the user as canon; exterior establishing image approved by the user as canon. These are approved visual references, not a completed multi-view location sheet.
 - **Location sheets:** remaining views still to be made: reverse angle, entrances, hover-bike bay, tech bench, meditation area and stream/platform views. Record known differences against the written specification during review.
 
+#### Early hideout — original natural root shelter
+
+**Creator-approved development stage:** Ozzy's earliest hideout was simpler and developed over time into the present-day sanctuary. It was at the base of the same two enormous trees at the hidden entrance to the Forbidden Foliage, rather than suspended between them. The established modern sanctuary design and approved establishing images remain unchanged.
+
+- **Structure and materials:** one natural shelter formed by enormous exposed roots, earth and surrounding vegetation. Entirely natural and unmodified; no constructed walls, artificial roofing or built structural reinforcement.
+- **Interior:** a spacious natural chamber beneath the roots, with enough room to sleep, rest, exercise, meditate and store a small number of belongings.
+- **Technology:** minimal portable scavenged utility items; a flashlight, bag and small tools are illustrative examples, not separately approved object designs. No installed systems or integrated equipment.
+- **Security:** natural concealment only, using thick roots and surrounding vegetation. No alarms, active defences or reactive forest security systems at this stage.
+- **Lighting:** natural daylight and naturally bioluminescent vegetation, including after dark. No installed lighting.
+- **Production status:** eight design decisions approved; early hideout artwork remains pending generation and final artwork approval. Exact chamber geometry, specific portable object designs, development chronology and shot staging are not locked.
+
 ### The Forbidden Foliage
 
 - **What happens there:** the southernmost region of Daiya, a wild coastal region beyond the mountain, being colonized by the Tall Whites, a species of alien: tall, pale, emotionless corporate businessmen, who aren't villains as a species (see [STORY.md](STORY.md)). A tribe lives there, with its hunters, healers and tribal leader, and the Guardians live with them. It is unknown to the public: apart from the people who live there, only the Tall Whites and the doctor know of it, and Ozzy finds out later. Amethyst Path and the hidden routes through the mountain lead toward it.
