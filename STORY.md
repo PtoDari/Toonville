@@ -278,6 +278,10 @@ The interior is one open-plan home, with a raised sleeping area, a natural sofa 
 
 The private washing area contains a natural-stone shower with concealed heating coils and a concealed toilet. Water is drained and filtered naturally before returning to the forest. A compact refrigerator integrated into the wood holds a few essentials. These details, and the full visual design, are recorded in the README's [Locations](README.md#locations) section.
 
+### Early hideout stage
+
+Ozzy's original hideout was a simpler refuge at the base of the same two enormous trees at the hidden entrance to the Forbidden Foliage. It gradually developed into his present-day sanctuary. The original refuge was a spacious natural chamber formed beneath the enormous exposed roots, entirely natural and unmodified. It provided room for sleeping, resting, exercising, meditating and storing a few belongings. Ozzy relied on minimal portable scavenged utility items and the natural concealment of the roots and vegetation. There were no constructed walls, artificial roofing, built reinforcement, installed technological systems, alarms or active defences. Natural daylight and bioluminescent vegetation provided light. The exact chronology of its development remains unresolved; the existing present-day sanctuary lore remains unchanged.
+
 ## How it's filmed
 
 Not stills and transitions: the camera moves. And each video breathes. A storyboard isn't crammed with beats: its shots take their time, so the environment and the characters both have room on screen, as the user set on 2026-11-21. A scene may run longer than 30 seconds: it isn't condensed to fit, and what doesn't fit goes into the next storyboard, as the user set the same day.
