@@ -2576,6 +2576,16 @@ Further differences, found when the user approved it again in this project on 20
 - **Reactive surfaces:** TBD.
 - **Style note:** the environment rules ask for slightly desaturated colour, so how vibrant this side gets is still to decide.
 
+**Childhood rescue encounter — interior forest reference (creator-approved design specifications):** These six decisions apply to this particular reference, not all Forbidden Foliage locations or scenes.
+- **Time of day:** daytime.
+- **Main light:** predominantly diffused daylight filtered through dense foliage, with stronger sun shafts penetrating selected canopy openings.
+- **Vegetation density:** semi-open forest; towering trees, scattered undergrowth and natural openings.
+- **Terrain:** open stretches of forest floor interrupted by large exposed roots, rocks and gradual elevation changes.
+- **Reactive surfaces:** dry pathways, damp shaded ground, moss, shallow pools and localized moisture reflections; preserve the established environment reaction rules.
+- **Colour intensity:** balanced vividness; rich natural colours with selective emphasis, while retaining the master style's slightly desaturated environment palette and character readability.
+- **Status:** design specifications approved; first environment artwork pending separate full prompt authorization and final artwork approval. Exact character staging and shot-specific camera placement remain unapproved. No new flora or fauna designs, story events or other location details established.
+
+
 ## Night environment block
 
 Reference copy of the night rules. Prompts use the all-in-one block, which already contains them.
