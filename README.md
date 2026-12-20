@@ -94,6 +94,8 @@ Every prompt is built in this order:
 | Single medium shots on a plain background | Medium shot block | Fill the description, pose and expression, and hex slots. |
 | Single action medium shots on a plain background, with a glowing power | Action medium shot block | Fill the description, pose and expression, glow source and hex slots. |
 | Single full-body action poses on a plain background, without a glowing power | Full-body action pose block | Fill the description, pose and expression, and hex slots. |
+| Multi-view anatomical ability references and ability-state comparison sheets | Ability reference sheet block | Fill the description, reference views and ability states, glow source and hex slots. |
+| Single full-body action poses on a plain background, with a glowing power | Full-body active ability block | Fill the description, pose and expression, active ability state, glow source and hex slots. |
 | Characters made on their own, to composite onto a locked plate | Compositing block | Fill the description, pose and expression, the plate's main light with its colour and direction, the plate's camera angle and lens, and the hex slots. |
 | Glowing things that aren't characters, such as the comet, made on their own to add to a locked plate | Glowing-element block | Fill the element's description, its direction and size in the frame, and the plate's camera angle and lens. |
 | Object sheets for a character's objects | Object sheet block | Fill the object description, character name and hex slots. For a vehicle, or any object too big to hold, swap the hand view for the block's [vehicle line](#object-sheet-block). |
@@ -389,6 +391,32 @@ Lighting: even light from upper left, identical in every view, no bloom.
 Camera: eye level, long lens, no perspective distortion; full figure kept inside the frame.
 ```
 
+## Ability reference sheet block
+
+Approved Ability Reference Sheet Block V01. Replace `[CHARACTER DESCRIPTION]`, `[REFERENCE VIEWS AND ABILITY STATES]`, `[GLOW SOURCE]`, `[SKIN HEX]` and `[ACCENT HEX]` only.
+
+```
+Ability reference sheet of [CHARACTER DESCRIPTION]. [REFERENCE VIEWS AND ABILITY STATES]. Corresponding anatomical views shown at the same scale and camera angle for direct comparison. Keep all required anatomical features and ability effects fully visible, with clear separation between views. Flat mid grey #808080 background, no scenery, no labels or captions.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Character: bold black ink #030308, thick tapered contours, thin interiors, hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Lighting: even light from upper left; [GLOW SOURCE] is the only glowing source, with bloom, and its colour becomes the character's rim light on the side facing it.
+Camera: eye level, long lens, no perspective distortion.
+Continuity: preserve established anatomy, proportions, pigmentation, materials and feature placement in every view. Ability effects follow the character's approved ability specifications without altering underlying anatomy. Inactive views have no ability glow, bloom or ability-generated rim light.
+```
+
+## Full-body active ability block
+
+Approved Full-Body Active Ability Block V01. Replace `[CHARACTER DESCRIPTION]`, `[POSE AND EXPRESSION]`, `[ACTIVE ABILITY STATE]`, `[GLOW SOURCE]`, `[SKIN HEX]` and `[ACCENT HEX]` only.
+
+```
+Full-body action pose of [CHARACTER DESCRIPTION]. Single figure, shown head to feet, [POSE AND EXPRESSION]. [ACTIVE ABILITY STATE]. Flat mid grey #808080 background, no scenery, no labels or captions.
+Style: 90s cel anime with comic-book inking, fine film grain. Core palette: navy #09102E, deep teal #084558, cobalt #2F91DB, violet #5251B9, cloud white #DEE7E8.
+Character: bold black ink #030308, thick tapered contours, thin interiors, hatched shadows; flat cel colour, one or two hard-edged shadow tones, solid spotted blacks; skin [SKIN HEX]; signature accent [ACCENT HEX].
+Lighting: even light from upper left; [GLOW SOURCE] is the only glowing source, with bloom, and its colour becomes the character's rim light on the side facing it.
+Camera: eye level, long lens, no perspective distortion; full figure kept inside the frame.
+Continuity: preserve established anatomy, proportions, pigmentation, materials and feature placement. Ability effects follow the character's approved ability specifications without altering underlying anatomy. Keep the entire figure, all appendages and all ability effects inside the frame.
+```
+
 ## Compositing block
 
 For a character made on their own, to be composited onto a locked plate under the plate lock, as the user chose on 2026-11-16. Replace `[CHARACTER DESCRIPTION]`, `[POSE AND EXPRESSION]`, `[PLATE'S MAIN LIGHT AND COLOUR]`, `[DIRECTION]`, `[PLATE'S CAMERA ANGLE AND LENS]`, `[SKIN HEX]` and `[ACCENT HEX]`.
@@ -486,6 +514,7 @@ Each main character has their own height, skin tone and one signature accent col
 | The bounty hunters | About 6' (183 cm) | Greyish blue `#537D90` | Copper | `#6D4F46` |
 | Dohani (Smurf) | 5'10" (178 cm) | Reddish bronze `#AA9173` | Blue | `#6089D5` |
 | Dohani (Smurf), childhood (age 13) | 5'4" (162.56 cm) | Reddish bronze `#AA9173` | Blue | `#6089D5` |
+| Hōgyoku | 250 cm standing head height | Obsidian black `#24272B` | Metallic gold | `#D4AF37` |
 | _TBD_ | _TBD_ | _TBD_ | _TBD_ | `#______` |
 
 ## Characters
@@ -1129,6 +1158,151 @@ Character: bold black ink #030308, thick tapered contours, thin crisp interiors,
 An alien bounty hunter: a humanoid about 6 ft tall, every part of the body covered by battle-worn armour; a full armoured helmet that hides the face, with weathered copper #6D4F46 side panels around a blue-grey #395869 crown panel, a dark X-shaped visor slit across the face, round respirator fittings at each side of the jaw, a padded collar around the neck, and a thin antenna with a small grille at its tip rising from the helmet's left side (the viewer's right in a front view); a scuffed olive chest plate #423F36 over a grey padded undersuit #747681 with cargo pockets on the thighs; weathered copper shoulder plates; a plain armoured guard on the right forearm, and grey wraps with a copper cuff on the left forearm; copper gloves; a crimson #BE0032 belt with a silver buckle, holsters and crimson pouches, and a crimson holster strapped to the right thigh with a pistol in it; olive armoured knee guards; tall armoured boots with olive shin plates strapped over dark boots; a domed metal canister on the back, above the left shoulder, with a ribbed hose looping down the back
 ```
 
+### Hōgyoku
+
+Design 01 — Character Authority V01. The approved character has obsidian black skin `#24272B` and metallic gold signature accent `#D4AF37`. No `CHAR_` ID is assigned here because no approved ID has been established in the recovered record. Use the complete block below, not an invented short backup. The master style line and job-specific block remain mandatory for every prompt. Written authority supersedes every visual discrepancy. Adolescent male, wingless bipedal dragon-dinosaur predator; see [STORY.md](STORY.md#hōgyoku).
+
+**Character style block (complete Character Authority V01):**
+
+```
+Hōgyoku, an adolescent male dragon-dinosaur predator descended from the Golden Ember Dragon; a wingless bipedal creature with grounded, physically coherent anatomy, standing head height 250 cm, hip height 180 cm, overall length 500 cm from snout to extended tail tip, body weight 350 kg.
+
+BODY AND SILHOUETTE:
+Lean, elongated dinosaur-like body with a slender torso held nearly parallel to the ground; medium neck with a horizontally oval cross-section; moderately defined shoulders and musculature, slightly visible ribcage and slightly raised spinal structure. Two moderately developed forelimbs shorter than the two powerful hindlimbs. Perfect bilateral skeletal and muscular symmetry.
+
+PRIMARY SKIN:
+Obsidian black #24272B skin covered in fine, tightly arranged reptilian scales with a satin surface finish. Uniform fine facial and hindfoot scales. Preserve the lean organic silhouette without additional armour, appendages or wings.
+
+HEAD AND SKULL:
+Narrow elongated skull with a slender extended snout and rounded snout tip; slightly raised nasal bridge; moderately defined cheekbones; moderately developed jaw with an angular lower contour. Paired narrow, angled, medium-sized nostril slits positioned on the upper anterior snout near its tip. Pronounced projecting brow ridges with rounded smooth contours. No additional facial markings.
+
+EYES:
+Small, deeply recessed, forward-facing eyes with almond-shaped openings. Muted gold #B59650 sclera, crimson #DC143C irises and black vertical slit pupils of medium thickness under neutral lighting. Sparse, individually distinguishable dark crimson #8E1028 radial iris patterns. Subtle internal crimson #DC143C eye glow most visible under dim lighting.
+
+CRANIAL HORNS:
+Exactly two symmetrical backward-sweeping horns, each measuring 15 cm from base to tip. Horns originate on the upper rear crown of the skull near the neck. Naturally grown solid biological gold #D4AF37 with rough, naturally weathered surfaces and a reflective metallic finish.
+
+EXTERNAL EARS:
+Exactly two pointed, backward-facing organic external ears attached high on either side of the skull, behind the eyes and beneath the cranial horns. Each measures 8 cm long and 2 cm at its widest point. Obsidian black #24272B exterior, muted gold #B59650 tips and smooth dark crimson #650D20 inner membranes without pronounced ridges or folds.
+
+DENTAL ANATOMY:
+Exactly 48 naturally grown ivory #EAD8C4 crystalline teeth, 24 in the upper jaw and 24 in the lower jaw. Dense, perfectly bilateral dental arrangement. Fine needle-like teeth with slight backward curvature, polished reflective surfaces and sharply pointed tips.
+
+Central dominant tooth size progression, with the longest central teeth measuring 8 cm and the shortest anterior and posterior teeth measuring 2 cm from gumline to tip. Upper and lower teeth interlock naturally without intersecting or obstructing jaw closure. Exactly six teeth remain partially exposed on each side of the fully closed jaw, twelve visible teeth total.
+
+Dark crimson #650D20 gums, obsidian black #24272B mouth interior and a single naturally tapered, pointed dark crimson #650D20 organic tongue with a pronounced rough granular surface. The tongue is undivided and never forked.
+
+FORELIMBS:
+Two moderately muscular forelimbs, bent and extended slightly forward in their resting position. Exactly four articulated digits on each forelimb, eight total. Central digits are longest. Pronounced knuckles, dark crimson #650D20 palms and smooth gripping pads.
+
+HINDLIMBS:
+Two moderately muscular hindlimbs with medium thigh proportions and medium lower hindlimb proportions. Plantigrade foot posture with exactly three forward-facing weight-bearing toes per hindfoot, six total. Uniform fine scales and smooth obsidian black #24272B foot pads. Preserve anatomically coherent joints, balance and ground contact.
+
+BIOLOGICAL GOLD CLAWS:
+Exactly fourteen naturally grown solid biological gold #D4AF37 claws: eight foreclaws and six hindclaws. Each foreclaw measures 4 cm; each hindclaw measures 8 cm. Equal claw lengths within each limb. Strongly curved talon-like profiles, smooth surfaces, mirror-polished metallic finish and seamless organic attachment.
+
+DORSAL SPIKES:
+Exactly sixteen ivory #EAD8C4 biological bone spikes arranged in two symmetrical rows of eight, one row on either side of the spine. Sparse, widely spaced arrangement extending along the back and tail only. The neck remains free of dorsal spikes. Every spike sweeps backward. The largest pair near the shoulders measures 15 cm; the smallest pair near the tail tip measures 2 cm. Gradual anatomical size reduction between these extremes. Longitudinal surface grooves and matte bone finish.
+
+VENTRAL ARMOUR:
+Continuous muted gold #B59650 pigmentation extending from the throat down the ventral neck, belly and tail underside. Exactly eighteen broad, elongated, overlapping biological gold ventral plates with sparse segmentation: four on the throat and neck, six across the belly and eight along the tail underside.
+
+Low-profile armour-like structure nearly flush with surrounding scales. Hammered organic gold texture with shallow irregular facets and a satin finish. Smaller plates near the throat, larger plates along the neck, largest across the belly and progressively smaller toward the tail tip. Irregular interlocking pigmentation boundaries follow the surrounding scales.
+
+TORSO MARKINGS:
+Exactly six muted gold #B59650 vertical tiger-like stripes, three on each side of the torso. Medium thickness. Naturally corresponding bilateral positions with subtle organic shape variation. Every stripe remains disconnected from the ventral pigmentation by obsidian black scales. No additional stripes on the head, neck, limbs or tail.
+
+TAIL:
+Long tail considerably longer than the torso, with medium base thickness and gradual uniform taper. Downward-sweeping neutral posture without ground contact. The lowest point of the terminal spear-shaped tip sits 30 cm above level ground in the neutral standing pose.
+
+The terminal spear-shaped structure measures 35 cm long, 10 cm maximum width and 8 cm maximum vertical thickness, included within the 500 cm overall body length. Diamond-shaped cross-section with four sharp longitudinal ridges. Organic obsidian black #24272B fine reptilian scales with satin finish. Gradual seamless attachment, never a separate metallic weapon.
+
+PERMANENT SCARS:
+Exactly two permanent raised healed scars, each 5 cm long, with lighter grey #969AA0 pigmentation.
+
+LEFT torso: one scar near the hip, diagonally ascending toward the head.
+
+RIGHT torso: one vertical scar behind the shoulder.
+
+Both scars remain entirely within obsidian black regions and never intersect the gold torso stripes. Scar placement is anatomically asymmetrical and never mirrored or exchanged.
+
+EXPRESSION:
+Naturally threatening default expression appropriate to an aggressive solitary predator. Preserve the established skull proportions, eye anatomy and dental alignment across all expressions and poses.
+
+CONTINUITY:
+Preserve exact anatomical counts, physical dimensions, materials, pigmentation, bilateral skeletal symmetry, naturally varied torso markings and asymmetric scar placement.
+
+Signature accent: metallic gold #D4AF37.
+```
+
+#### Ember Talons — complete approved ability authority
+
+```
+Energy source: Geothermal and volcanic heat.
+
+Energy storage: Moderate capacity.
+
+Activation trigger: Heightened aggression.
+
+Affected anatomy: All fourteen biological gold claws, comprising eight foreclaws and six hindclaws.
+
+Duration: Continuous while necessary conditions permit.
+
+Energy deprivation: Disables Ember Talons and causes a 10% reduction in physical strength.
+
+Canonical flame colour: Deep crimson #9E102B.
+
+Flame coverage: Flames surround the entire length of every biological gold claw from base to tip without extending onto adjacent digits or limbs.
+
+Flame appearance: Sharp, angular silhouettes with jagged contours and pointed tips.
+
+Flame opacity: Semi-transparent, allowing the underlying biological gold claws to remain visually distinguishable.
+
+Intensity progression: Flame size increases as aggression rises. Colour, density, semi-transparency and sharp angular contours remain consistent.
+
+Particle emissions: Occasional detached deep crimson #9E102B embers. Sparse rather than continuous.
+
+Physical continuity: No alteration to claw length, curvature, thickness, pigmentation, material, attachment or anatomical digit count.
+```
+
+The metallic gold accent remains unchanged; the crimson eye colour and flame colour are distinct. Use Ability Reference Sheet Block V01 for anatomical ability comparisons and Full-Body Active Ability Block V01 for isolated full-body active poses. No additional power tier, projectile, numerical temperature, flame opacity, duration of stored energy or flame-size multiplier is established. Do not infer these from artwork. Full activation is all fourteen claws active simultaneously, not a new transformation. In neutral reference lighting, eye pigmentation is retained without separate external eye bloom, consistent with the approved ABL_03 prompt.
+
+#### Approved visual references
+
+23/23 planned references approved by the creator. The anatomy sheets control their respective regions subject to the text. Tail Anatomy V01, EXP_03, all eight action poses and all three ability sheets are supplementary. The archive uses the paths below; anatomy/expression/action subfolders are organizational choices for the backup, not a verified existing GitHub layout. Use the images with the manifest; never inherit errors from a supplementary reference. Known discrepancies include the recorded inspection findings and conservative final visual review; unobservable features remain unverified, not passed.
+
+| Approved reference (backup path) | Authority / known limitations |
+|---|---|
+| [hogyoku-design-01-turnaround-left-v04.png](characters/hogyoku/anatomy/hogyoku-design-01-turnaround-left-v04.png) | Primary left-side and overall turnaround guidance; front/profile head-height discrepancy prevents unqualified scale transfer. Exact bilateral counts, neutral clearance and dimensional compliance remain subject to the written authority. |
+| [hogyoku-design-01-turnaround-right-v02.png](characters/hogyoku/anatomy/hogyoku-design-01-turnaround-right-v02.png) | Primary right-side and bilateral turnaround guidance; preserve the written asymmetric scars rather than infer mirrored placements. Exact counts and physical dimensions are not established by the rendered sheet. |
+| [hogyoku-design-01-headshot-right-v01.png](characters/hogyoku/anatomy/hogyoku-design-01-headshot-right-v01.png) | Head shape and expression guidance; long horns and ears, visible neck spines and tooth depiction must not override written size, placement and count rules. |
+| [hogyoku-design-01-dental-anatomy-v02.png](characters/hogyoku/anatomy/hogyoku-design-01-dental-anatomy-v02.png) | Open/closed jaw and tooth arrangement guidance; exact 48-tooth count, 6 visible per closed side, lengths and interlock require verification rather than assumptions. Horn and ear dimensions are governed by text. |
+| [hogyoku-design-01-eye-ear-reference-v01.png](characters/hogyoku/anatomy/hogyoku-design-01-eye-ear-reference-v01.png) | Eye and ear pigmentation and shapes; exact size, radial pattern, pupil and colour compliance remain subject to written values. Neck protrusions are not authorized. |
+| [hogyoku-design-01-horn-dorsal-spike-reference-v02.png](characters/hogyoku/anatomy/hogyoku-design-01-horn-dorsal-spike-reference-v02.png) | Horn and dorsal-spike arrangement guidance; exact lengths and paired rows of eight must be checked in shots; no spikes on neck. |
+| [hogyoku-design-01-limb-claw-reference-v02.png](characters/hogyoku/anatomy/hogyoku-design-01-limb-claw-reference-v02.png) | Primary digit, toe, claw-root and pad authority: four foredigits, three hind toes, crimson palms and black foot pads. Side/profile supports plantigrade contact; exact physical dimensions not measurable without a reliable ruler. |
+| [hogyoku-design-01-ventral-plate-reference-v02.png](characters/hogyoku/anatomy/hogyoku-design-01-ventral-plate-reference-v02.png) | Primary ventral plate geometry and material guidance; four throat/neck, six belly and eight tail plates required by text; check actual segmentation per shot. |
+| [hogyoku-design-01-tail-anatomy-reference-v01.png](characters/hogyoku/anatomy/hogyoku-design-01-tail-anatomy-reference-v01.png) | Supplementary tail geometry only; faceted/metallic-looking tip must remain organic scaled obsidian, not a separate weapon. Exact dimensions and neutral clearance remain unverified. |
+| [hogyoku-design-01-exp-01-default-threatening-v01.png](characters/hogyoku/expressions/hogyoku-design-01-exp-01-default-threatening-v01.png) | Default expression guidance; oversize-looking cranial features and scar near thigh must not override anatomical canon. |
+| [hogyoku-design-01-exp-02-focused-predator-v01.png](characters/hogyoku/expressions/hogyoku-design-01-exp-02-focused-predator-v01.png) | Focused expression guidance; oversized-looking horns/ears and thigh-region scar, exact tooth count unverified. |
+| [hogyoku-design-01-exp-03-aggressive-roar-v01.png](characters/hogyoku/expressions/hogyoku-design-01-exp-03-aggressive-roar-v01.png) | Supplementary roar expression; enlarged teeth/cranial details and ventral segmentation differ visually, exact counts unverified; do not use as dental authority. |
+| [hogyoku-design-01-act-01-predatory-stalking-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-01-predatory-stalking-v01.png) | Supplementary stalking pose; thigh-region scar, stylized claw visibility, large dorsal spikes and metallic-looking tip are not anatomy authority. |
+| [hogyoku-design-01-act-02-walking-stride-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-02-walking-stride-v01.png) | Supplementary stride pose; same recurring scar, spike, horn and tail-tip differences; obscured claw counts not automatically passed. |
+| [hogyoku-design-01-act-03-full-speed-sprint-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-03-full-speed-sprint-v01.png) | Supplementary sprint pose; exact claw/spike counts and physical dimensions unverified; do not adopt thigh scar or altered tail tip. |
+| [hogyoku-design-01-act-04-combat-ready-stance-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-04-combat-ready-stance-v01.png) | Supplementary grounded combat pose; apparent claw occlusion, bulky hands, oversized cranial features, thigh scar and angular tail tip are not canon. |
+| [hogyoku-design-01-act-05-forward-pounce-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-05-forward-pounce-v01.png) | Supplementary airborne pounce; prior inspection recorded all fourteen claws; visual review does not independently establish every dimension or hidden count. Thigh scar, large cranial features and tail-tip appearance are not canon. |
+| [hogyoku-design-01-act-06-foreclaw-strike-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-06-foreclaw-strike-v01.png) | Supplementary foreclaw strike; prior inspection identified reversed striking laterality and anatomy discrepancies; do not inherit strike side or thigh scar. |
+| [hogyoku-design-01-act-07-tail-sweep-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-07-tail-sweep-v01.png) | Supplementary tail sweep; prior inspection: tight curvature, four foredigits each, five hindclaws visible, oversized horns/ears, unauthorized black protrusions, excess plates, wrong scars and metallic-looking oversized tip. |
+| [hogyoku-design-01-act-08-landing-recovery-v01.png](characters/hogyoku/actions/hogyoku-design-01-act-08-landing-recovery-v01.png) | Supplementary landing/recovery: prior inspection four far foreclaws, three near visible (fourth unverified), three per hindfoot, crimson palms and three visible stripes; oversized horns/ears, excess spikes, unverified paired rows, unauthorized black protrusions, excess plates, incorrect scars and metallic-looking tail tip; ability inactive. |
+| [hogyoku-design-01-abl-01-claw-activation-v02.png](characters/hogyoku/abilities/hogyoku-design-01-abl-01-claw-activation-v02.png) | Supplementary activation: second V02 image, 14 comparative claws; reinterpreted limb/scale geometry, oversized claws, flames onto digits, bright scarlet/pink highlights, excessive rim lighting and unauthorized heel flame; exact dimensions and pad geometry unverified. |
+| [hogyoku-design-01-abl-02-aggression-intensity-v01.png](characters/hogyoku/abilities/hogyoku-design-01-abl-02-aggression-intensity-v01.png) | Supplementary intensity: first V01 image, 21 comparative claws; reinterpreted anatomy/scales, flames beyond roots, bright scarlet highlights, heightened density, excessive rim light, nonuniform background, dimensions and pad anatomy unverified. |
+| [hogyoku-design-01-abl-03-full-activation-v01.png](characters/hogyoku/abilities/hogyoku-design-01-abl-03-full-activation-v01.png) | Supplementary full-body activation: 12 visible active claws, fourth on each forehand unverified. Oversized horns/ears, wrong skull/snout, coarser scales, unauthorized skull/neck protrusions and spikes, raised heels, four visible left stripes, thigh scar, excess ventral segmentation, metallic-looking tip, incomplete/uncertain claw coverage, flame spread, scarlet highlights, excessive bloom/rim light, nonuniform background. Exact hidden counts and dimensions unverified. |
+
+
+Rejected ABL_01 V01 and first V02 output, and second ABL_02 V01 output, are noncanonical technical studies. Approval of the selected images does not approve their flaws. Original approved image files remain unchanged.
+
+
+**Canon consolidation V01 — creator approved:** The preceding Hōgyoku authority, two ability blocks and 23 reference entries are the current approved design. See [Final Continuity Audit V01](Hogyoku_Final_Continuity_Audit_V01.md) and [approved asset manifest](Hogyoku_Approved_Asset_Manifest_V01.json). The archive paths listed here identify backup assets; GitHub PNG upload and iCloud save are not verified. The illustrated size chart remains pending. Earlier predator design TBD and no-artwork statements are historical and superseded by this registration; no CHAR_ ID is assigned. No other character or lore changes.
+
 ## Restyled images
 
 On 2026-11-06 every saved character sheet, object sheet and location sheet was brought back toward the master style by hand, without regenerating anything, so every hand fix on them stays. The LoRA training set (not used) was left as it was. The golden staff's design reference became canon afterwards and was restyled the same way, with its panel backgrounds brought to `#808080`.
@@ -1239,7 +1413,7 @@ For sheets: all sides refer to Dohani's anatomy. In the front view the X-shaped 
 
 **Short backup (only if explicitly requested or a generator cuts off the full prompt):** 17-year-old athletic male, 5'10", skin #AA9173, hair #302D08 with exact approved Headshot V01 and Unarmed V02 texture, silhouette, length and clump arrangement, ordinary eyes #C3B421, broad nose, thick lips, X-shaped crossed scar above LEFT cheek, black circular Tree of Life tattoo on LEFT upper arm, sapphire bracelet on LEFT wrist. Open black rabbit-pelt half jacket with velociraptor skulls on shoulders, black rabbit-pelt shorts, leather boots, gold-covered animal-bone necklace, waist gemstone pouch. Accent #6089D5. Traditional spear matching Equipped V01 length, shape, gold head, dark pewter-grey enchanted bark shaft set with sapphires and harness, 100 cm long, diagonal on back with head above LEFT shoulder and shaft toward RIGHT hip when stowed; ambidextrous handling, decorative sapphires, no additional supernatural properties. Absent when unarmed. No protective armour. Full job block and sheet note still required.
 
-**Other related visual assets — not yet designed:** Golden Ember Dragon (also Legendary Ember Dragon): enormous, two legs, wings, horns, black scales, red eyes, gold talons and wing tips, bluish-white fire, no glowing markings, supernatural flight speed and durability; telepathy. Its obsidian egg has gold chunks. Draco, its future offspring, shares the established appearance; age-stage dimensions and exact colours TBD. The childhood dragon-dinosaur predator is a descendant; its design TBD. Pyre Stone Archipelago / Volcanic Island: hostile, active volcanoes, rare wildlife, diamonds, sapphires, obsidian and gold, supernatural energy sources; exact location geometry, layouts, visual blocks and measurements TBD. Squanto and Yazzy require their own separate character profiles and style blocks; no invented looks. 
+**Other related visual assets — not yet designed:** Golden Ember Dragon (also Legendary Ember Dragon): enormous, two legs, wings, horns, black scales, red eyes, gold talons and wing tips, bluish-white fire, no glowing markings, supernatural flight speed and durability; telepathy. Its obsidian egg has gold chunks. Draco, its future offspring, shares the established appearance; age-stage dimensions and exact colours TBD. The childhood dragon-dinosaur predator is a descendant; its design TBD. (Historical design status; superseded by [Hōgyoku](#hōgyoku), Design 01.) Pyre Stone Archipelago / Volcanic Island: hostile, active volcanoes, rare wildlife, diamonds, sapphires, obsidian and gold, supernatural energy sources; exact location geometry, layouts, visual blocks and measurements TBD. Squanto and Yazzy require their own separate character profiles and style blocks; no invented looks. 
 
 **V02 approved turnaround — 2026-12-15.** User explicitly approved the corrected five-view unarmed main-outfit sheet. Exact original PNG preserved as `Dohani_Main_Outfit_Unarmed_V02_APPROVED.png` (1717×916, 2,419,467 bytes, SHA-256 `7a6d9ba1eea1aacbf00e8abc52af23222abf6f5fce4562ea3b622a5e2a7efcd6`). Generation ID `d90131d0-e690-425c-988c-2fc89557bd60`. Intended folder `characters/dohani/`. Original approved Tree of Life reference `IMG_1432.jpeg` also preserved as `Star_Tribe_Tree_of_Life_Reference.jpeg` (736×1105, SHA-256 `fab6a3e9861fd8bf6b3b98f4fabcc9a871f2d760bdc33bc3e9fb9a4684001644`); official insignia for entire star tribe, circular border required. Dohani wears the symbol on his left upper arm in solid black ink, without gold or glow. Verified local backup `Toonville_Dohani_V02_APPROVED_Backup.zip` (SHA-256 `9de633fbb200d59a336fde24731c3831d043ede7e0fd79ba93f4ab5a10bcff9d`) includes exact PNG, insignia source, two user-supplied inspiration images, and approval JSON. Binary repository upload and iCloud save not verified. V01 is superseded, not canon. Five neutral views, cel inking, grey background, no spear or speed effects. Front, three-quarter and left profile show scar, tattoo and bracelet on correct side; right profile lacks them; rear left bracelet correct, tattoo naturally hidden. Individual fingers not fully verifiable. Known drawing deviations: warmer skin, loc-like rather than curls, crossed rather than single diagonal scar in some views, lower garment reads as pelt skirt rather than distinct shorts, added small earrings, simplified tree geometry relative to exact source. User approved this exact art; written specifications retain priority, these are not new design rules. No further generation authorized. Next: equipped turnaround, using the approved unarmed sheet and insignia source, subject to separate prompt approval. Size chart and object design geometry remain pending.
 
@@ -1277,6 +1451,8 @@ For sheets: all sides refer to Dohani's anatomy. In the front view the X-shaped 
 **Dohani master asset registry V01 — archival audit (2026-12-17):** See [`characters/dohani/ASSET_REGISTRY.md`](characters/dohani/ASSET_REGISTRY.md) for the consolidated filename, SHA-256, approval source and current recovery status of 32 active approved artworks (25 present-day, six childhood, one integrated scale chart), plus the historical approved Expressions V01. Only the approved chart and its backup were accessible and checksum-verified in the current workspace; 31 active artwork binaries and historical Expressions V01 remain to be restored. Both GitHub main trees had no Dohani binary paths; iCloud status unverified. Registry completion is an inventory milestone, not a claim of restored artwork or full archival readiness. Childhood reference tracker remains 10/10. Original master chart stays unchanged. No new canon, generation, or credits.
 
 **Dohani individual photo archive checkpoint — 2026-12-17:** 20 active approved original PNGs and historical Expressions V01 recovered, SHA-256 matched to ledger, individual copies successfully saved in personal Library `/Toonville Archive/Dohani/` (Childhood, Present-day, Size charts, Historical). Three checksum-verified historical recovery ZIPs also saved internally. Twelve original active PNGs remain unavailable: present-day spear object V03, six spear combat poses, five speed references. The earlier 1/32 availability snapshot is superseded. See [asset registry](characters/dohani/ASSET_REGISTRY.md). User requires individual photo archiving after each approval, not user-managed ZIPs; mandatory gate recorded in WORKFLOW.md. No deletion, generation or credits. No change to approved artwork or canon; iCloud and GitHub binary upload remain unverified.
+
+**Hōgyoku scale registration (illustrated integration pending):** Standing head height 250 cm, hip height 180 cm, extended snout-to-tail-tip length 500 cm, body mass 350 kg; neutral tail-tip ground clearance 30 cm. At 9 px/cm these are 2250 px, 1620 px, 4500 px extended length and 270 px clearance respectively. Horn length 15 cm is not a 15 cm vertical height addition. Use the approved front and true side turnaround views, one ground line and uniform scaling; do not stretch the artwork to force a secondary measurement. Front/profile head heights differ visually; verify crown and ground landmarks. The projected curved tail length is not the extended 500 cm dimension. The existing chart remains unchanged and does not yet include Hōgyoku. Original master JPEG transfer into the editing workspace and approval of the integrated chart remain outstanding.
 
 ## LoRA training
 
@@ -3302,3 +3478,5 @@ Expressions V02 (`Childhood_Ozzy_Expressions_V02_Eye_Removal_APPROVED.png`) rema
 **CHAR_001 — Childhood Ozzy hairstyle integration suspension (2026-12-18):** User approved final ALT_03 retention-boundary assessment and formally suspended non-generative integration under current constraints. Stages A and B complete (2/5; 40% workflow progress); Stage C suspended, D and E pending. Whole-hairstyle uniform registration, ALT_01 individual loc registration and ALT_02 localized mesh registration closed under tested constraints; ALT_03 selective retention is partial only, with RET_01–05 fade/nape preservation candidates, RET_06–07 unresolved hairline/attachment seams and RET_08–10 incompatible longer locs/crown. No complete compliant solution established; no hybrid hairstyle approved. Short-Locs Reference V01 remains canonical hairstyle authority; V05 remains approved outfit reference with older hairstyle discrepancy; all existing component authority and SKIN_011 final approval unchanged. Preserve immutable approved assets, locked V06 masks, C1 approved technical donor layers, technical findings and rejected Pilot Attempt 01. Pilot Attempt 02 must not execute under this workflow. Outstanding hairstyle correction requires a separately approved method and continuity audit before final character approval. No artwork modification, mask expansion or generation authorized. Return to main production checklist; do not mark full Childhood Ozzy turnaround complete. Archive completeness and binary backups not independently verified by this registration.
 
 **Childhood dragon-dinosaur predator — basic anatomy lock (2026-12-18):** User selected bipedal, wingless anatomy (two hind legs and two forelimbs, predominantly dinosaur-like body structure). Descendant of the Golden Ember Dragon; distinct from the adult dragon and Draco. Dimensions, posture, detailed anatomy, colours and abilities remain TBD. No artwork or asset ID approved.
+
+**Childhood dragon-dinosaur predator — Hōgyoku consolidation V01:** The design TBD and no-artwork status in the preceding anatomy-lock record is superseded by the creator-approved Hōgyoku Character Authority V01 and 23 approved reference assets. Existing encounter lore remains unchanged. The illustrated size chart is outstanding. See [Hōgyoku](#hōgyoku) and the [Final Continuity Audit V01](Hogyoku_Final_Continuity_Audit_V01.md).

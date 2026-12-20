@@ -180,6 +180,18 @@ Dr. Erich Heyes, the doctor, has a name, colours and a full look so far: pale iv
   - **Leadership challenges:** a Guardian who loses a leadership challenge is permanently barred from challenging for command again. That loss does not make them ineligible for appointment; they may still be appointed commander by the serving commander.
 - **The hunters:** the group the Guardian recruits train alongside. They live in the Forbidden Foliage, together with healers and a tribal leader. They're a different group from the bounty hunters who raided the royal convoy. More about them is TBD.
 
+## Hōgyoku
+
+Hōgyoku is an adolescent male evolved prehistoric dragon-dinosaur predator, descended from the Golden Ember Dragon. He is wingless, bipedal, naturally threatening and an aggressive solitary predator. His established physical design and visual continuity are in [README.md](README.md#hōgyoku).
+
+### Ember Talons
+
+- Hōgyoku draws energy from geothermal and volcanic heat and has moderate energy-storage capacity.
+- Heightened aggression triggers Ember Talons. Crimson flames surround all fourteen biological gold claws (eight foreclaws and six hindclaws), continuously while the necessary conditions permit.
+- Flame size increases with aggression; flame colour, density, semi-transparency and characteristic sharp angular contours do not change. Sparse detached crimson embers occur occasionally. The effect covers each claw from base to tip without extending onto the digits or limbs, and does not change his anatomy.
+- Energy deprivation disables Ember Talons and reduces his physical strength by 10%. No numeric temperature, storage duration, intensity multiplier or other ability is established here.
+- The visual flame colour is deep crimson `#9E102B`; the written ability specifications and approved visual authorities are in README.md.
+
 ## The world
 
 Geographic canon clarification (2026-11-28, explicitly set by the user): Lepus is the planet; Daiya is a continent, not a city. Midtown, Sunnymead and the Diamond District are cities on Daiya, not districts of a single city. Existing relative locations, visual designs, story events and approved artwork remain unchanged. Older references calling Daiya a city or these cities districts are superseded in that geographic sense. No new boundaries, coordinates, distances or regional names are established. The supplied planetary maps retain their provisional scale and geography details. The control-room hologram must follow the corrected planet-to-continent-to-region-to-city hierarchy, ending in Midtown. Regional and city map references and shot-specific hologram framing still need review.

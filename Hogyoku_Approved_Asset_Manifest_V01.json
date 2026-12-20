@@ -1,0 +1,213 @@
+{
+  "status": "23 approved Hōgyoku reference images; not a full Toonville project backup",
+  "note": "Archive directory groupings anatomy/expressions/actions are proposed organizational groupings, not verified original repository paths. Ability path previously established. Original approved image bytes unchanged. Known visual discrepancies remain subject to written canon.",
+  "assets": [
+    {
+      "filename": "hogyoku-design-01-turnaround-left-v04.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 1970625,
+      "sha256": "cd5951aade8553acd7a0aefb1bdb089437d0e2bc661df8e90ebdcaddd65b1ab1",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-turnaround-right-v02.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2019775,
+      "sha256": "77fdfc5be69c440e39486f61c69ced39718b48d8ba3711cf2c5d2d7a75829ec6",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-headshot-right-v01.png",
+      "group": "anatomy",
+      "width_px": 1671,
+      "height_px": 941,
+      "bytes": 1983962,
+      "sha256": "1d507f508eaee05fd0e174535ca7a165ac258e8938bf7dbeed25feaf6be75c08",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-dental-anatomy-v02.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2190519,
+      "sha256": "9750c9804d7ad07ad50417a6ec9f0e15f71ba53828a832ee896f6c15cbb09cb2",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-eye-ear-reference-v01.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2480216,
+      "sha256": "ad4f08ffb1816b63605a37625e8aa5f4e09e8712f8424e6fc0cfaf4383ad6dc3",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-horn-dorsal-spike-reference-v02.png",
+      "group": "anatomy",
+      "width_px": 1671,
+      "height_px": 941,
+      "bytes": 1756303,
+      "sha256": "417ee72f00e7bf01dda74f2da96607c171225de1c3a211fddd79739ff4bafb42",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-limb-claw-reference-v02.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2149359,
+      "sha256": "a666156ddd22bd360203f36aa1f3bc9b0321bc26fac6784a69a2829064569d5a",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-ventral-plate-reference-v02.png",
+      "group": "anatomy",
+      "width_px": 1671,
+      "height_px": 941,
+      "bytes": 2052673,
+      "sha256": "302c0e4ca26ee3c09caf44c854ba99f4fe9626e6f52f2a5e68fe61433a1f9448",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-tail-anatomy-reference-v01.png",
+      "group": "anatomy",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2005895,
+      "sha256": "44fbb05163bf3d08b5316ba624f3a3921951d972b13d86bd54185259249ea50f",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-exp-01-default-threatening-v01.png",
+      "group": "expressions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2332886,
+      "sha256": "ffe8b6e40ea723369be5edfb16be779eb9ddbefc1ab9b43cbdc264d491f06e96",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-exp-02-focused-predator-v01.png",
+      "group": "expressions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2520054,
+      "sha256": "388daf33489918f16c326117d367b45922f8ebf9ee010a08d77886f61b20b3fa",
+      "approval": "creator-approved"
+    },
+    {
+      "filename": "hogyoku-design-01-exp-03-aggressive-roar-v01.png",
+      "group": "expressions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2657367,
+      "sha256": "3b9d24a1d416ff64ad81e3a54db505d11cdade9946b5c602d051d8de16e1f0a7",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-01-predatory-stalking-v01.png",
+      "group": "actions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2199837,
+      "sha256": "ad030f0a9e7b544068b1af1f4d996334d7ededec312431dbfcbf6ff8404fe6d4",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-02-walking-stride-v01.png",
+      "group": "actions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2249844,
+      "sha256": "24fc40159f5603ac2eb33a2d99cab87c26ae110008aa23c5e4f75921c796ce0a",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-03-full-speed-sprint-v01.png",
+      "group": "actions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2195811,
+      "sha256": "14865b28cf98e67232a8acf0d08ad9b25b6af0ddac39e1912718cd22abd16797",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-04-combat-ready-stance-v01.png",
+      "group": "actions",
+      "width_px": 1671,
+      "height_px": 941,
+      "bytes": 2284631,
+      "sha256": "3e0b5c0446152362802e66bc0d34cc659edcb800128f1596b70eb396cac6ddc4",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-05-forward-pounce-v01.png",
+      "group": "actions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2205445,
+      "sha256": "f65f6f6fd7bebd11609f4dac945ea8986274e7135d35ff1a760ece4fdd804b43",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-06-foreclaw-strike-v01.png",
+      "group": "actions",
+      "width_px": 1671,
+      "height_px": 941,
+      "bytes": 2241231,
+      "sha256": "45d160bad596632e3a08c4149153a89c2d9d5ddd5b3676b9ff342c65472b5d0a",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-07-tail-sweep-v01.png",
+      "group": "actions",
+      "width_px": 1670,
+      "height_px": 941,
+      "bytes": 2317491,
+      "sha256": "1a9998fa1e082d2d1901d6e147da782af43019811dda6f5e15d2c1e018c627c9",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-act-08-landing-recovery-v01.png",
+      "group": "actions",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2270403,
+      "sha256": "bf46685ab60a3070aa5039d48986b0ceda6d95369d1d55072599b6f3943caa13",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-abl-01-claw-activation-v02.png",
+      "group": "abilities",
+      "width_px": 1536,
+      "height_px": 1024,
+      "bytes": 2388415,
+      "sha256": "8910d868a86ae8be5ba7a01bb811f7d3c53ccb2fcc0d91cb40a3e3b9dd9ff8dd",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-abl-02-aggression-intensity-v01.png",
+      "group": "abilities",
+      "width_px": 1536,
+      "height_px": 1024,
+      "bytes": 2319194,
+      "sha256": "d1ed63ce3c4d2b73e31c6e71753334461e25202933f2f48ae40cbcd8e241e5c1",
+      "approval": "creator-approved supplementary"
+    },
+    {
+      "filename": "hogyoku-design-01-abl-03-full-activation-v01.png",
+      "group": "abilities",
+      "width_px": 1672,
+      "height_px": 941,
+      "bytes": 2395535,
+      "sha256": "2329ade6aa1ece5d35988f0e861fd168516a72394ea97c97e61f63f77d672e46",
+      "approval": "creator-approved supplementary"
+    }
+  ]
+}
