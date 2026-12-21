@@ -1634,7 +1634,12 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 
 ### EP01 CL12 SH002 — FX01 blue speed trail approved (Q271A, 2026-12-21)
 - [x] FX01 V02 isolated speed-trail effect locked: `EP01_CL12_SH002_FX01_Dohani_Blue_Speed_Trail_Element_V02_APPROVED_1920x1080.png`, 1920×1080 RGB PNG, SHA-256 `010c42cb3f19ae08f590cc672f0f2699852eb56217ef651ca2e7ee8ff984a336`. Exact core-colour correction verified; black surround and tonal/bloom geometry preserved. Not a finished screen-blend composite. FX01 and FX02 are independently approved.
-- [ ] Resolve K01 equipped approach element without misrepresenting the scar-only V02 intermediate or bypassing the suspended COR02 occlusion blocker. Review alternatives and present a complete style-compliant prompt before any new image; obtain a separate generation go-ahead. Preserve all prior source files. Plate-lock and motion approval remain separate.
+- [x] Historical K01 recovery requirement resolved by separately approved V04 (Q274A); prior COR02 remains suspended, not used. Historical task: resolve K01 equipped approach element without misrepresenting the scar-only V02 intermediate or bypassing the suspended COR02 occlusion blocker. Review alternatives and present a complete style-compliant prompt before any new image; obtain a separate generation go-ahead. Preserve all prior source files. Plate-lock and motion approval remain separate.
+
+### EP01 CL12 SH002 — K01 character element approved (Q274A, 2026-12-21)
+- [x] K01 V04 isolated equipped approach element locked: `EP01_CL12_SH002_KF01_Dohani_Equipped_Running_Element_V04_APPROVED_1920x1080.png`, 1920×1080 RGB PNG, SHA-256 `f67e2901859c535be282d167f7ffbfbecd0a633fad468cc454388a5c8a8f9cc8`. Exact approved V04 copy individually archived; see README for COR03 protection and limitations. Earlier K01 V02 and suspended COR02 not used.
+- [x] All six SH002 source assets approved: locked background, three equipped character elements and two independent FX elements. Q274A directs proceeding with non-generative assembly using only these sources. No generation or render permission.
+- [ ] Review plate-locked K01–K03 composite stills, scale, placement, effects, edge quality and continuity. Final approval of assembled frames, sound and motion pending.
 
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
