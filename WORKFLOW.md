@@ -1649,6 +1649,10 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 - [x] Verified R03 12-PNG cumulative archive includes all nine earlier approved originals unchanged and the three approved composites; see README for hashes and plate-lock audit. No new motion, audio or video.
 - [ ] SH003 00:15–00:25: prepare and approve exact new camera plate for medium low-angle left three-quarter view before character elements, partial unidentified impressions, and composite stills. K01 00:15:00 (f0900), K02 00:17:00 (f1020), K03 00:20:00 (f1200), K04 00:24:59 (f1499). Speed dissipates; crouched uncertain; no confirmed dragon tracks or new lore. Separate prompt/go-ahead required for each generation.
 
+### EP01 CL12 SH003 — inspection background plate approved (Q277A, 2026-12-21)
+- [x] Exact V01 stationary medium low-angle inspection plate locked: `EP01_CL12_SH003_Forbidden_Foliage_Inspection_Plate_V01_APPROVED_1920x1080.png`, 1920×1080 RGB PNG, SHA-256 `d28bac597b1699b64c4a99cb01d491c26667dc42ebeda58a29409feb09194351`. Creator approved the four deeper, rounded unidentified impressions as depicted; no confirmed dragon tracks. Verified 13-PNG R04 backup; all 12 preceding approved originals unchanged. See README for detailed record.
+- [ ] Prepare K01 00:15:00 (f0900) deceleration equipped character element, K02 00:17:00 crouch, K03 00:20:00 inspection/line, K04 00:24:59 uncertainty. Separate FX from figure and plate; check anatomical laterality, canonical 100 cm stowed spear, skin-surface markings, camera/light continuity, final composites and motion. Show each full style-compliant prompt before generation; no approval of new image or video implied.
+
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
 Creator directive: applies without exception for the entire Toonville project, across every episode, chapter, clip, asset family and production session; not a one-time reporting preference.
