@@ -1269,7 +1269,83 @@ This section consolidates the user's answers through question 267. The latest ex
 
 ### Chapter 2 — Dohani's introduction
 - First seen independently in the Forbidden Foliage, running through the forest checking for tracks of the Golden Ember Dragon; reveals supernatural speed and humor. He is alone and has not found the dragon yet. His initial motivation is treasure; later clarification: the dragon protects treasure, rather than deliberately leading people to it. He wants to befriend it and has not encountered it before.
-- Failure to locate the dragon is his personal setback; impulsiveness, lack of focus and inebriation contribute. Ozzy helps him. Dohani visits Ozzy's hideout, bringing weed and food. He participates in training with Ozzy, receives independent screen time, and does not yet introduce other tribe members to the audience. A flashback shows Ozzy rescuing him as a child. By the chapter's conclusion the audience learns that Dohani also has supernatural powers. The adult dragon is not clearly shown during Chapter 2. Exact scene order and runtime allocation remain open.
+- Failure to locate the dragon is his personal setback; impulsiveness, lack of focus and inebriation contribute. Ozzy helps him. Dohani visits Ozzy's hideout, bringing weed and food. He participates in training with Ozzy, receives independent screen time, and does not yet introduce other tribe members to the audience. A flashback shows Ozzy rescuing him as a child. Dohani’s supernatural speed is established during his opening forest search. The adult Golden Ember Dragon is not clearly shown during Chapter 2. The creator-approved written order is CL12–CL34, 23 consecutive 30-second clips (11:30), detailed below; exact visual frames, physical blocking and voice/sound performance remain subject to separate review.
+
+### EP01 Chapter 2 — approved written sequence, CL12–CL34
+Continuation after CL11 Appleberry departure; Chapter 2 opens the following early morning. The edit occupies story-animation elapsed 05:30–17:00 (excluding the 120-second intro), not an in-world time measurement. This is an approved written shot/scene order and dialogue; no completed animation or new reference artwork approval is implied. No adult Golden Ember Dragon reveal, egg/Draco event, other tribe member, tribe settlement, royal identity reveal or new place is established here. Future developments remain as recorded elsewhere.
+
+| Clip | Chapter edit interval | Approved sequence / constraints |
+|---|---|---|
+| CL12 | 00:00:00–00:30:00 | Present-day Dohani alone at early morning: aerial canopy, low stationary left-to-right supernatural-speed pass (#6089D5), crouches over partial unidentified impressions; no confirmed dragon tracks. He resumes the search. |
+| CL13 | 00:30:00–01:00:00 | Continues left-to-right forest exploration, runs vertically up an established trunk, traverses branches, slows to elevated survey. No new power or dialogue. |
+| CL14 | 01:00:00–01:30:00 | Ground search continues after descending via a different existing trunk farther along the same forward canopy route. Crouches, finds no conclusive evidence, frustration. No dialogue. |
+| CL15 | 01:30:00–02:00:00 | Frustration becomes enthusiastic laughter. He walks toward Ozzy’s present-day sanctuary, then accelerates; exact route not established. No dialogue. |
+| CL16 | 02:00:00–02:30:00 | Present-day suspended two-tree sanctuary exterior and interior establishing references; Ozzy unmasked, hair up, jacket on, reading seated on existing natural sofa. Gentle indigo plasma pulse through a living root activates visitor entrance; Dohani enters with food and weed from unseen foreground relative to interior view, roots close. No exact entrance geometry established. Ozzy has not acquired golden staff. |
+| CL17 | 02:30:00–03:00:00 | Ozzy closes and places book on existing low natural table beside sofa, stands; Dohani sets provisions on existing natural shelf before conversation. Playful exchange and reaction. Exact prop placement and read timing remain technical review. |
+| CL18 | 03:00:00–03:30:00 | Dohani asks for help finding dragon; Ozzy advises not rushing, offers help; Dohani challenges him. Jacket left at sanctuary, removal off-screen, jacket-off in CL19. Book and provisions stay. |
+| CL19 | 03:30:00–04:00:00 | Forest shared search, Ozzy screen-left and Dohani screen-right, alongside; Dohani makes brief speed burst then rejoins Ozzy; tracking advice, no evidence confirmed. Optional second brief burst only as approved; no invented place. |
+| CL20 | 04:00:00–04:30:00 | Survey without result, Dohani’s ambition and Ozzy’s reassurance, invitation to training. Direct cut to existing training clearing in CL21; no invented route. |
+| CL21 | 04:30:00–05:00:00 | Natural boxing in clearing, Ozzy left and Dohani right. Dohani sets single 100 cm spear against established tree on his side outside training area near future seats; no new tree geometry. Controlled sparring, Ozzy initiates, Dohani evades/counters, light contact, no power effects, no injury or winner. |
+| CL22 | 05:00:00–05:30:00 | Supernatural boxing round: Dohani brief speed evasions and repositioning around Ozzy on alternating camera-facing/far sides; blue trail/afterimages, Ozzy blocks/dodges; no electricity/plasma, no new technique or winner. |
+| CL23 | 05:30:00–06:00:00 | Reaction drills, Ozzy uses feints and controlled punches; Dohani reacts/evades. Recovery breathing, no new named technique or injury. |
+| CL24 | 06:00:00–06:30:00 | Dohani separate speed exercise, horizontal/diagonal path combination; Ozzy separate hands-apart waist-height controlled light-blue #7DF9FF finger electricity, no plasma. They laugh and lower into side-by-side seated forest-floor positions facing horizon. Spear remains at tree. |
+| CL25 | 06:30:00–07:00:00 | Rest seated, Dohani references scar above anatomical left cheek. Left three-quarter present-day scar close-up pushes subtly toward matched framing. Direct match cut at CL26 first frame, not a morph. |
+| CL26 | 07:00:00–07:30:00 | Childhood Dohani (approximately 13), scarless, 85 cm spear stowed; guarded face then cautious natural walk with listening stops. Obscured Hōgyoku silhouette (wingless bipedal predator), no adult Golden Ember Dragon. Correct childhood proportions; no new confirmed track or animal. |
+| CL27 | 07:30:00–08:00:00 | Partially obscured creature then clear reveal: Dohani left, Hōgyoku right, established encounter axis. He defends with his single 85 cm spear in both hands, first brief sideways evasion toward camera, then backward; Ember Talons activate on claws only as approved energy/aggression permits. No new ability or outcome. |
+| CL28 | 08:00:00–08:30:00 | Tail contact entirely obscured by foreground vegetation, non-graphic. Dohani stumbles, fresh muted reddish-brown X above anatomical left cheek; retains spear. Childhood Ozzy (15), post-Lebensborn escape, unarmed, enters from Dohani’s side and stands between him and predator. Keep hair/outfit authorities separate; no adult hand tattoo. |
+| CL29 | 08:30:00–09:00:00 | Brief defense: Ozzy evades, strikes predator forelimb defensively, open hands arms extended forward, uncontrolled light-blue #7DF9FF electricity around hands/arms only with approved cry; no plasma or new power. Hōgyoku recoils but remains threatening; escape opening, no defeat/death asserted. |
+| CL30 | 09:00:00–09:30:00 | Ozzy and Dohani flee side by side through opening, Dohani slightly ahead, retains 85 cm spear in his hand. Rear follow, then front three-quarter at quieter area, stop/look back and settle. No new geography. |
+| CL31 | 09:30:00–10:00:00 | Both standing, Ozzy left/Dohani right; Dohani’s fresh X persists, spear lowered at side. First introduction; Ozzy assesses visually from position. On-screen childhood spear stow around SH003 00:26:00, complete before departure, exact grip/clearance pending. |
+| CL32 | 10:00:00–10:30:00 | Dohani leads Ozzy toward tribe with spear already stowed; no tribe members or settlement shown. Frontal age match direct cut at SH003 00:26:00 (chapter frame 37560; last childhood frame 37559); scar continuity, present-day face smiles silently. Return to same seated clearing, not a new place. |
+| CL33 | 10:30:00–11:00:00 | Same seated positions: they discuss planets, treasure guarded by dragon and Ozzy’s wish to leave planet. Dohani insists he is not left behind. No dragon/treasure image, no staff/royal identity reveal, no actual departure. |
+| CL34 | 11:00:00–11:30:00 | Both seated for final lines; Dohani stands first, retrieves same 100 cm spear from CL21 tree and stows above anatomical left shoulder, shaft toward right hip, Ozzy rises. Same standing layout Ozzy left/Dohani right, rear three-quarter slightly toward Ozzy’s side looking at distant mountains, gradually warmer daylight/backlight, continuous horizon hold without new pose/glance or fade/reset. No sunset invented. Exact reach, geography and timing pending. |
+
+#### Approved chapter dialogue in chronological shot order
+Only the following lines are approved; no further spoken dialogue is added. Laughter in CL15 and CL24 and Ozzy’s nonverbal discharge cry in CL29 are approved actions, not new spoken words. Q221A places Dohani’s immediate CL17 SH002 reply in the provisional clip-local 00:10:06–00:12:06 window; the unchanged 00:15:30 picture anchor is a silent reverse/reaction. Exact performed timing and emotional delivery remain production review.
+
+| Clip / shot | Speaker | Exact line |
+|---|---|---|
+| CL12 SH003 | Dohani | “Found you! ...At least, I think I did.” |
+| CL16 SH004 | Dohani | “What’s good, Oz?” |
+| CL17 SH001 | Ozzy | “You come to visit, or you just got hungry?” |
+| CL17 SH002 | Dohani | “Can’t it be both?” |
+| CL18 SH001 | Dohani | “Man, that dragon’s harder to find than I thought.” |
+| CL18 SH001 | Dohani | “Think you can help me track him down?” |
+| CL18 SH002 | Ozzy | “Being fast doesn’t mean you have to rush everything.” |
+| CL18 SH003 | Ozzy | “Come on, I’ll help you.” |
+| CL18 SH003 | Dohani | “Try to keep up.” |
+| CL19 SH002 | Ozzy | “Take your time. Look around.” |
+| CL20 SH002 | Dohani | “One day, I’m gonna find that thing.” |
+| CL20 SH002 | Ozzy | “There’s always tomorrow.” |
+| CL20 SH003 | Ozzy | “Come on. Let’s get some training in.” |
+| CL20 SH003 | Dohani | “Hope you’re ready.” |
+| CL21 SH002 | Dohani | “You’re gonna have to do better than that, Oz.” |
+| CL21 SH003 | Ozzy | “Don’t get comfortable.” |
+| CL22 SH002 | Dohani | “Keep up!” |
+| CL22 SH003 | Ozzy | “I’m working on it.” |
+| CL23 SH001 | Ozzy | “Again.” |
+| CL23 SH001 | Dohani | “Bet.” |
+| CL24 SH002 | Dohani | “You getting better with that?” |
+| CL24 SH002 | Ozzy | “Little by little.” |
+| CL25 SH002 | Dohani | “You remember how I got this?” |
+| CL25 SH002 | Ozzy | “Hard to forget.” |
+| CL26 SH002 | Dohani (13) | “I know something’s out there.” |
+| CL27 SH003 | Dohani (13) | “Come on, then!” |
+| CL28 SH003 | Ozzy (15) | “Move!” |
+| CL30 SH001 | Ozzy (15) | “Run!” |
+| CL30 SH001 | Dohani (13) | “This way!” |
+| CL31 SH001 | Ozzy (15) | “You alright?” |
+| CL31 SH001 | Dohani (13) | “Yeah... thanks.” |
+| CL31 SH002 | Dohani (13) | “I’m Dohani. What’s your name?” |
+| CL31 SH002 | Ozzy (15) | “Ozzy.” |
+| CL32 SH001 | Dohani (13) | “You got somewhere to go? You can come with me.” |
+| CL33 SH001 | Dohani | “Imagine all the planets we haven’t explored yet.” |
+| CL33 SH001 | Ozzy | “We’ll get there.” |
+| CL33 SH002 | Dohani | “I’m still gonna find that dragon. Imagine all the treasure it’s protecting.” |
+| CL33 SH003 | Ozzy | “I’m getting off this planet someday.” |
+| CL33 SH003 | Dohani | “You ain’t leaving me behind.” |
+| CL34 SH001 | Dohani | “Think we’ll make it out there?” |
+| CL34 SH001 | Ozzy | “One day.” |
 
 ### Golden Ember Dragon, stolen egg and Draco
 - Golden Ember Dragon and Legendary Ember Dragon are names for the same creature. Native to the Pyre Stone Archipelago; enormous, two-legged, winged, horned, black-scaled, red eyes, gold talons and wing tips, bluish-white fire, no glowing markings. It has supernatural flight speed and durability, senses precious gemstones, protects treasure, communicates telepathically, and is aggressive toward humans. Star tribe legends mention it. Only one is known at present; its offspring appears later. No exact size, colour hexes or body geometry have been established.
