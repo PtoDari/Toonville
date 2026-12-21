@@ -1629,8 +1629,12 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 
 ### EP01 CL12 SH002 — FX02 afterimage element approved (Q270A, 2026-12-21)
 - [x] FX02 V01 isolated afterimage effect approved: `EP01_CL12_SH002_KF02_FX02_Dohani_Afterimage_Element_V01_APPROVED_1920x1080.png`, 1920×1080 RGBA PNG, SHA-256 `138f2527af67e4f8072860423c0214871a511ee6cd6d900086a4057087fbae80`. Three fading equipped echoes, exact approved character sources unchanged; transparent surrounding layer; no primary runner or trail included. See README for provisional layout and limitations.
-- [ ] Present existing FX01 V02 speed-trail colour-corrected review for separate final creator approval; source and COR01 mask checksums verified, exact approved LUT audit 454,030 RGB pixels changed, zero outside mask and no nonzero-support geometry changes, median core #6089D5. No automatic regeneration or colour cleanup. FX01 remains unapproved until separate final approval.
+- [x] Present existing FX01 V02 speed-trail colour-corrected review; Q271A explicitly approves exact V02 as a separate effect. Source and COR01 mask checksums verified, exact approved LUT audit 454,030 changed RGB pixels, zero outside mask, unchanged nonzero-support geometry, median core #6089D5.
 - [ ] Revisit suspended K01 COR02/equipped approach element before final K01–K03 plate-locked composites, effect masks, calibrated placement/occlusion, sound or rendered motion. No new generation authorized by Q270A.
+
+### EP01 CL12 SH002 — FX01 blue speed trail approved (Q271A, 2026-12-21)
+- [x] FX01 V02 isolated speed-trail effect locked: `EP01_CL12_SH002_FX01_Dohani_Blue_Speed_Trail_Element_V02_APPROVED_1920x1080.png`, 1920×1080 RGB PNG, SHA-256 `010c42cb3f19ae08f590cc672f0f2699852eb56217ef651ca2e7ee8ff984a336`. Exact core-colour correction verified; black surround and tonal/bloom geometry preserved. Not a finished screen-blend composite. FX01 and FX02 are independently approved.
+- [ ] Resolve K01 equipped approach element without misrepresenting the scar-only V02 intermediate or bypassing the suspended COR02 occlusion blocker. Review alternatives and present a complete style-compliant prompt before any new image; obtain a separate generation go-ahead. Preserve all prior source files. Plate-lock and motion approval remain separate.
 
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
