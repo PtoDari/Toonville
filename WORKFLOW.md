@@ -1625,7 +1625,12 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 
 ### EP01 CL12 SH002 — K03 character element approved (Q268A, 2026-12-21)
 - [x] K03 V02 isolated equipped Dohani character element locked: `EP01_CL12_SH002_KF03_Dohani_Equipped_Departure_Element_V02_APPROVED_1920x1080.png`, 1920×1080 PNG, SHA-256 `02e760b475ce034058239e5834e7a05a351ba83e68d9614a8ac6f6a75968001c`. One non-generative COR01 execution; 1,726,453 eligible pixels #00B140 and all 347,147 protected pixels unchanged. See README approval ledger for limitations. K02/K03 isolated elements approved; no finished composite or motion approved.
-- [ ] Review the existing FX01 V02 color-corrected effect independently for final approval; no automatic regeneration. Prepare FX02 afterimages with full style-compliant non-generative compositing instructions and reference verification, derived only from compliant approved equipped character elements; K01 intermediate remains excluded pending suspended COR02 resolution. Separate go-ahead for each operation and final approval before use. Keep each effect independent of the locked plate and primary character; no final plate-locked keyframe, motion or video until outstanding gates are resolved.
+- [x] Prepare FX02 afterimages via full style-compliant non-generative instruction and checksum-verified compliant K02/K03 equipped sources; Q269A prepared, Q270A final exact artwork approved. Existing FX01 V02 still requires independent final approval. K01 COR02 remains suspended.
+
+### EP01 CL12 SH002 — FX02 afterimage element approved (Q270A, 2026-12-21)
+- [x] FX02 V01 isolated afterimage effect approved: `EP01_CL12_SH002_KF02_FX02_Dohani_Afterimage_Element_V01_APPROVED_1920x1080.png`, 1920×1080 RGBA PNG, SHA-256 `138f2527af67e4f8072860423c0214871a511ee6cd6d900086a4057087fbae80`. Three fading equipped echoes, exact approved character sources unchanged; transparent surrounding layer; no primary runner or trail included. See README for provisional layout and limitations.
+- [ ] Present existing FX01 V02 speed-trail colour-corrected review for separate final creator approval; source and COR01 mask checksums verified, exact approved LUT audit 454,030 RGB pixels changed, zero outside mask and no nonzero-support geometry changes, median core #6089D5. No automatic regeneration or colour cleanup. FX01 remains unapproved until separate final approval.
+- [ ] Revisit suspended K01 COR02/equipped approach element before final K01–K03 plate-locked composites, effect masks, calibrated placement/occlusion, sound or rendered motion. No new generation authorized by Q270A.
 
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
