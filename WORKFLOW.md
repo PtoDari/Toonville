@@ -1639,7 +1639,15 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 ### EP01 CL12 SH002 — K01 character element approved (Q274A, 2026-12-21)
 - [x] K01 V04 isolated equipped approach element locked: `EP01_CL12_SH002_KF01_Dohani_Equipped_Running_Element_V04_APPROVED_1920x1080.png`, 1920×1080 RGB PNG, SHA-256 `f67e2901859c535be282d167f7ffbfbecd0a633fad468cc454388a5c8a8f9cc8`. Exact approved V04 copy individually archived; see README for COR03 protection and limitations. Earlier K01 V02 and suspended COR02 not used.
 - [x] All six SH002 source assets approved: locked background, three equipped character elements and two independent FX elements. Q274A directs proceeding with non-generative assembly using only these sources. No generation or render permission.
-- [ ] Review plate-locked K01–K03 composite stills, scale, placement, effects, edge quality and continuity. Final approval of assembled frames, sound and motion pending.
+- [x] Q275A approves exact plate-locked V01 K01–K03 composite stills together, including disclosed provisional placement and visual limitations. Sound and motion remain pending.
+
+### EP01 CL12 SH002 — three composite keyframes approved (Q275A, 2026-12-21)
+- [x] Exact individual V01 APPROVED 1920×1080 RGB PNGs archived; checksums and Library entries verified.
+  - K01 00:05:00 (f0300): `EP01_CL12_SH002_KF01_Plate_Locked_Composite_V01_APPROVED_1920x1080.png`, 4,071,950 bytes, SHA-256 `2a4bc05e8a7b16e589e9599a85a547a2b8804ca838c909bfa94ef64516a8b0fc`, Library `libfile_67c98d35adcc8191bf2d6a8be7b105f8`.
+  - K02 00:09:30 (f0570): `EP01_CL12_SH002_KF02_Plate_Locked_Composite_V01_APPROVED_1920x1080.png`, 4,072,404 bytes, SHA-256 `58a1656a796be434f0df6bd78bb7a27dc49a4384ee1ff8faeb1706e94697b360`, Library `libfile_a9c027f4b618819182ceff439b35df26`.
+  - K03 00:14:59 (f0899): `EP01_CL12_SH002_KF03_Plate_Locked_Composite_V01_APPROVED_1920x1080.png`, 4,073,240 bytes, SHA-256 `090dbafcdf35d8f71cce18f4726f8f68e488f83283ad39e0a92f5b3b42ca95e0`, Library `libfile_eca8fc73ce948191b35548a931d40eb3`.
+- [x] Verified R03 12-PNG cumulative archive includes all nine earlier approved originals unchanged and the three approved composites; see README for hashes and plate-lock audit. No new motion, audio or video.
+- [ ] SH003 00:15–00:25: prepare and approve exact new camera plate for medium low-angle left three-quarter view before character elements, partial unidentified impressions, and composite stills. K01 00:15:00 (f0900), K02 00:17:00 (f1020), K03 00:20:00 (f1200), K04 00:24:59 (f1499). Speed dissipates; crouched uncertain; no confirmed dragon tracks or new lore. Separate prompt/go-ahead required for each generation.
 
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
