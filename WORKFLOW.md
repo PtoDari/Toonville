@@ -1619,6 +1619,10 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 - [ ] Separate sound planning approval, actual source audio rights, natural read/lip-sync/contact synchronization, continuous episode stems, joined boundary check, technical mix and accessibility approval. Silent visuals first only if separately authorized; audio not generated now.
 - [ ] Production remains suspended. Only after storyboard approval and separate user authorization, show full word-for-word master style and job/character blocks, verify references and credit cost, get one go-ahead per generation/edit/retry. No credits spent at this checkpoint.
 
+### EP01 CL12 SH002 — K02 character element approved (Q264A, 2026-12-21)
+- [x] K02 V03 isolated equipped Dohani character element locked: `EP01_CL12_SH002_KF02_Dohani_Equipped_Pass_Element_V03_APPROVED_1920x1080.png`, 1920×1080 PNG, SHA-256 `40ceac8b10a02a14eb9fa7696e85e2e8237bb2d84dacba6f25984b0fa63d58ce`. See README approved shot asset register for checksum, exact-pixel preservation and artwork-only limitations. No finished composite or motion is approved.
+- [ ] Prepare K03 outgoing equipped character element at 00:14:59 (f0899) using the same locked SH002 ground plate camera/lighting and canonical character/equipment references. Show full style-compliant prompt and obtain separate one-generation approval. Do not recreate or bake in the plate, speed trails or afterimages. K01 COR02 remains suspended, FX01 review still needs final approval, and FX02 and final plate-locked composites remain pending. No further generation authorized by the K02 approval.
+
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
 Creator directive: applies without exception for the entire Toonville project, across every episode, chapter, clip, asset family and production session; not a one-time reporting preference.
