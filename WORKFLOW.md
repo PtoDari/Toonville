@@ -1621,7 +1621,11 @@ Next unfinished Chapter 2 assets: Forbidden Foliage and early hideout location r
 
 ### EP01 CL12 SH002 — K02 character element approved (Q264A, 2026-12-21)
 - [x] K02 V03 isolated equipped Dohani character element locked: `EP01_CL12_SH002_KF02_Dohani_Equipped_Pass_Element_V03_APPROVED_1920x1080.png`, 1920×1080 PNG, SHA-256 `40ceac8b10a02a14eb9fa7696e85e2e8237bb2d84dacba6f25984b0fa63d58ce`. See README approved shot asset register for checksum, exact-pixel preservation and artwork-only limitations. No finished composite or motion is approved.
-- [ ] Prepare K03 outgoing equipped character element at 00:14:59 (f0899) using the same locked SH002 ground plate camera/lighting and canonical character/equipment references. Show full style-compliant prompt and obtain separate one-generation approval. Do not recreate or bake in the plate, speed trails or afterimages. K01 COR02 remains suspended, FX01 review still needs final approval, and FX02 and final plate-locked composites remain pending. No further generation authorized by the K02 approval.
+- [x] Prepare K03 outgoing equipped character element at 00:14:59 (f0899) using the same locked SH002 ground plate camera/lighting and canonical character/equipment references. Completed under Q265A–Q268A; see K03 checkpoint below.
+
+### EP01 CL12 SH002 — K03 character element approved (Q268A, 2026-12-21)
+- [x] K03 V02 isolated equipped Dohani character element locked: `EP01_CL12_SH002_KF03_Dohani_Equipped_Departure_Element_V02_APPROVED_1920x1080.png`, 1920×1080 PNG, SHA-256 `02e760b475ce034058239e5834e7a05a351ba83e68d9614a8ac6f6a75968001c`. One non-generative COR01 execution; 1,726,453 eligible pixels #00B140 and all 347,147 protected pixels unchanged. See README approval ledger for limitations. K02/K03 isolated elements approved; no finished composite or motion approved.
+- [ ] Review the existing FX01 V02 color-corrected effect independently for final approval; no automatic regeneration. Prepare FX02 afterimages with full style-compliant non-generative compositing instructions and reference verification, derived only from compliant approved equipped character elements; K01 intermediate remains excluded pending suspended COR02 resolution. Separate go-ahead for each operation and final approval before use. Keep each effect independent of the locked plate and primary character; no final plate-locked keyframe, motion or video until outstanding gates are resolved.
 
 ## Permanent approved asset identification and delivery checkpoint — mandatory for all Toonville production
 
